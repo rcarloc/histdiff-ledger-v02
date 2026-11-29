@@ -9,6 +9,7 @@
 
 ## Fresh detected changes
 
+- [Railway Pricing](changes/railway-pricing-2026-11-29.html) — 2026-11-26 to 2026-11-29. On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Cohere Pricing](changes/cohere-pricing-2026-11-28.html) — 2026-11-27 to 2026-11-28. On 2026-11-28, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
 - [Slack Pricing](changes/slack-pricing-2026-11-28.html) — 2026-11-27 to 2026-11-28. On 2026-11-28, Slack Pricing changed wording from "Contact sales for pricing" to "per user / month, when paying annually".
 - [Cloudflare Pages Limits](changes/cloudflare-pages-limits-2026-11-28.html) — 2026-11-26 to 2026-11-28. On 2026-11-28, Cloudflare Pages Limits changed wording from "Below are limits observed by the Cloudflare Free plan. For more details on removing these " to "The following limits apply to Cloudflare Pages by plan type. For more details on plans, re".
