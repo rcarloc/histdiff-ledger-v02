@@ -9,6 +9,7 @@
 
 ## Fresh detected changes
 
+- [Railway Pricing](changes/railway-pricing-2026-11-29-e920fd.html) — 2026-11-29 to 2026-11-29. On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Railway Pricing](changes/railway-pricing-2026-11-29.html) — 2026-11-26 to 2026-11-29. On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Cohere Pricing](changes/cohere-pricing-2026-11-28.html) — 2026-11-27 to 2026-11-28. On 2026-11-28, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
 - [Slack Pricing](changes/slack-pricing-2026-11-28.html) — 2026-11-27 to 2026-11-28. On 2026-11-28, Slack Pricing changed wording from "Contact sales for pricing" to "per user / month, when paying annually".
