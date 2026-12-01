@@ -1,5 +1,85 @@
 [
   {
+    "slug": "openai-deprecations",
+    "name": "OpenAI Deprecations",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "file": "changes/openai-deprecations-2026-12-01-ea7bcd.html",
+    "summary": "On 2026-12-01, OpenAI Deprecations changed wording from \"Dec 1, 2026 | gpt-image-1-mini | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flar\" to \"Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026\".",
+    "timestamp_a": "2026-12-01T03:31:08+00:00",
+    "timestamp_b": "2026-12-01T16:46:26+00:00",
+    "sha256_a": "c8ac64bb0734a0574bb500a0123a3f8c7e9ac1f31820819a5770fca6766432a0",
+    "sha256_b": "ea7bcd0df0ee753b85685b7dd5b1f59d12963b3e05be02cb261f71a1bf997dc3",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 3290,
+    "change_ratio": 0.1068,
+    "unified_diff": "--- a\n+++ b\n@@ -13,13 +13,10 @@\n ## Upcoming deprecations\n Shutdown date | Affected model | Status | Recommended replacement | Notice date\n-Dec 1, 2026 | gpt-image-1-mini | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n-Dec 1, 2026 | gpt-image-1.5 , gpt-image-1.5-2025-12-16 | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n-Dec 1, 2026 | chatgpt-image-latest | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n-Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.1-sol | Jun 11, 2026\n+Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026\n Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | Deprecated | gpt-6.1-terra | Jun 11, 2026\n Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | Deprecated | gpt-6-luna | Jun 11, 2026\n-Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026\n-Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.1-sol | Jun 11, 2026\n-Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026\n+Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026\n+Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.2-sol | Jun 11, 2026\n+Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026\n Jan 6, 2027 | tts-1 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026\n Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026\n@@ -44,7 +41,7 @@\n Feb 26, 2027 | gpt-4o-mini-transcribe , gpt-4o-mini-transcribe-2025-12-15 | Deprecated | gpt-live-transcribe or gpt-transcribe | Aug 26, 2026\n Feb 26, 2027 | gpt-4o-transcribe-diarize | Deprecated | gpt-live-transcribe or gpt-transcribe | Aug 26, 2026\n-Apr 1, 2027 | gpt-5.3-codex | Deprecated | gpt-6-sol | Oct 1, 2026\n+Apr 1, 2027 | gpt-5.3-codex | Deprecated | gpt-6.2-sol | Oct 1, 2026\n Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026\n-Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6-sol | Oct 1, 2026\n+Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026\n Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.\n For speech migrations, see the Realtime API guide and the transcription guide .\n@@ -77,4 +74,7 @@\n ## Past deprecations\n Shutdown date | Affected model or feature | Listed replacement | Notice date\n+Dec 1, 2026 | gpt-image-1-mini | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n+Dec 1, 2026 | gpt-image-1.5 , gpt-image-1.5-2025-12-16 | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n+Dec 1, 2026 | chatgpt-image-latest | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026\n Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2026\n Nov 30, 2026 | Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows | Promptfoo . Fine-tuning | Jun 3, 2026\n@@ -120,6 +120,6 @@\n Jul 23, 2026 | o4-mini-deep-research-2025-06-26 , o4-mini-deep-research | gpt-5.6-sol | Apr 22, 2026\n Jul 23, 2026 | gpt-5.2-codex | gpt-5.6-sol | Apr 22, 2026\n-May 12, 2026 | dall-e-2 | gpt-image-2 , gpt-image-1 , or gpt-image-1-mini | Nov 14, 2025\n-May 12, 2026 | dall-e-3 | gpt-image-2 , gpt-image-1 , or gpt-image-1-mini | Nov 14, 2025\n+May 12, 2026 | dall-e-2 | Image generation guide | Nov 14, 2025\n+May 12, 2026 | dall-e-3 | Image generation guide | Nov 14, 2025\n May 12, 2026 | OpenAI-Beta: realtime=v1 | Realtime API migration guide | Sep 15, 2025\n May 7, 2026 | gpt-4o-realtime-preview | gpt-realtime-1.5 | Sep 15, 2025"
+  },
+  {
+    "slug": "posthog-pricing",
+    "name": "PostHog Pricing",
+    "category": "Dev Pricing",
+    "url": "https://posthog.com/pricing",
+    "file": "changes/posthog-pricing-2026-12-01-81aa20.html",
+    "summary": "On 2026-12-01, PostHog Pricing changed wording from \"Add a product 12 more\" to \"Add a product 13 more\".",
+    "timestamp_a": "2026-12-01T03:31:08+00:00",
+    "timestamp_b": "2026-12-01T16:46:26+00:00",
+    "sha256_a": "c4a2e4d6f74960663ee50edb9ed1e47eb901122ab438bc98f63a4b058233f642",
+    "sha256_b": "81aa20b98edfc50cf6d73ca1f3e9c792693438e3821275a068099fe7608ea196",
+    "wayback_a": {
+      "timestamp": "20261117221354",
+      "archive_url": "https://web.archive.org/web/20261117221354id_/https://posthog.com/pricing",
+      "cdx_digest": "LM3IO5OAI6E5WBDQSNLIYO4H6ZCS7P7K"
+    },
+    "wayback_b": null,
+    "word_count_b": 2594,
+    "change_ratio": 0.0075,
+    "unified_diff": "--- a\n+++ b\n@@ -148,5 +148,5 @@\n PostHog AI\n $0\n-Add a product 12 more\n+Add a product 13 more\n Platform packages $0\n See all products and per-unit rates"
+  },
+  {
+    "slug": "notion-pricing",
+    "name": "Notion Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://www.notion.com/pricing",
+    "file": "changes/notion-pricing-2026-12-01.html",
+    "summary": "On 2026-12-01, Notion Pricing changed wording from \"AI Meeting Notes\" to \"Notion Notetaker\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-01T16:46:26+00:00",
+    "sha256_a": "a9d0105d22de2a0114cd4eae9dbfc661f27e2d7a95740292eee3bbbd69dae01c",
+    "sha256_b": "532a6f10751ed8db74e83396e5dd5ce26c5d4730507fb5476c62b635778fa880",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261201164643",
+      "archive_url": "https://web.archive.org/web/20261201164643id_/https://www.notion.com/pricing",
+      "cdx_digest": "SJLT74JVPMYLHEFAHNTXTT7JSBTONHD5"
+    },
+    "word_count_b": 3504,
+    "change_ratio": 0.0158,
+    "unified_diff": "--- a\n+++ b\n@@ -72,5 +72,5 @@\n -\n Automate your meeting notes and follow-ups, no bot needed\n-AI Meeting Notes\n+Notion Notetaker\n -\n Search across connected apps like Slack, Github & more\n@@ -197,5 +197,5 @@\n Notion Agent (chat, generate, autofill, translate)\n Automatically transcribes your meetings, along with a helpful summary.\n-Meeting notes\n+Notetaker\n Reusable instructions for agents, shared with your teams.\n Skills library\n@@ -313,5 +313,5 @@\n Custom data retention settings\n Admins can auto-delete AI meeting transcripts on a customizable schedule to meet your data retention policies.\n-AI Meeting Notes transcript deletion\n+Notetaker transcript deletion\n Support\n We're always around to help. Just click the ( ? ) button at the bottom left on desktop, or tap \"Help & support\" if you're on mobile."
+  },
+  {
+    "slug": "vercel-limits",
+    "name": "Vercel Limits",
+    "category": "Dev Docs",
+    "url": "https://vercel.com/docs/limits",
+    "file": "changes/vercel-limits-2026-12-01.html",
+    "summary": "On 2026-12-01, Vercel Limits added: \"Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby |\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-01T16:46:26+00:00",
+    "sha256_a": "6d3f0e3479d532bd665e65ddf19b1294198eb31b38ba3733be84e4a3cc307bc5",
+    "sha256_b": "a0a1f68ddd93e1ae182b46ea02437c840e2f1835e3b2b5a74aba96f6f9657c9c",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261201164633",
+      "archive_url": "https://web.archive.org/web/20261201164633id_/https://vercel.com/docs/limits",
+      "cdx_digest": "5XT2ER5GIM35DASXFF35NX6YURO5B2V4"
+    },
+    "word_count_b": 8086,
+    "change_ratio": 0.0053,
+    "unified_diff": "--- a\n+++ b\n@@ -516,4 +516,7 @@\n Drive filesystem reads per minute for Pro plan. Each read starts a drive cell. | api-drives-fs-read-pro | 30 | 60 | owner\n Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell. | api-drives-fs-read-enterprise | 60 | 60 | owner\n+Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby | 60 | 60 | owner\n+Drive filesystem writes per minute for Pro plan. A drive takes one write at a time. | api-drives-fs-write-pro | 300 | 60 | owner\n+Drive filesystem writes per minute for Enterprise plan. A drive takes one write at a time. | api-drives-fs-write-enterprise | 600 | 60 | owner\n Drive and drive snapshot deletions per second. | api-drives-control-plane-delete | 20 | 1 | owner\n Sandbox, snapshot and drive deletions per second. | api-sandboxes-control-plane-delete | 20 | 1 | owner"
+  },
+  {
     "slug": "tailscale-pricing",
     "name": "Tailscale Pricing",
     "category": "Dev Pricing",
