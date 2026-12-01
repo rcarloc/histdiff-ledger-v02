@@ -9,6 +9,12 @@
 
 ## Fresh detected changes
 
+- [Tailscale Pricing](changes/tailscale-pricing-2026-12-01.html) — 2026-11-26 to 2026-12-01. On 2026-12-01, Tailscale Pricing changed wording from "Add users and devices." to "Add users and devices.".
+- [OpenAI Deprecations](changes/openai-deprecations-2026-12-01.html) — 2026-11-26 to 2026-12-01. On 2026-12-01, OpenAI Deprecations changed wording from "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content " to "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2".
+- [Anthropic Release Notes](changes/anthropic-release-notes-2026-12-01.html) — 2026-11-26 to 2026-12-01. On 2026-12-01, Anthropic Release Notes changed wording from "You can now create personal keys and service account keys in the Claude Console. They act " to "November 30, 2026".
+- [PostHog Pricing](changes/posthog-pricing-2026-12-01.html) — 2026-11-26 to 2026-12-01. On 2026-12-01, PostHog Pricing changed wording from "We have an open source product too. It is MIT licensed if you want to use it in a big orga" to "We have an open source product too. It is MIT licensed if you want to use it in a big orga".
+- [Apify Pricing](changes/apify-pricing-2026-12-01.html) — 2026-11-27 to 2026-12-01. On 2026-12-01, Apify Pricing changed wording from "We're live on x402" to "x402, MPP, and card payments".
+- [Anthropic Pricing](changes/anthropic-pricing-2026-12-01.html) — 2026-11-26 to 2026-12-01. On 2026-12-01, Anthropic Pricing changed wording from "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task." to "Claude for Google Workspace (beta)".
 - [Railway Pricing](changes/railway-pricing-2026-11-29-e920fd.html) — 2026-11-29 to 2026-11-29. On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Railway Pricing](changes/railway-pricing-2026-11-29.html) — 2026-11-26 to 2026-11-29. On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Cohere Pricing](changes/cohere-pricing-2026-11-28.html) — 2026-11-27 to 2026-11-28. On 2026-11-28, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".

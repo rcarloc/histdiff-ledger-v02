@@ -4,6 +4,211 @@
 
 ## Fresh detected changes
 
+### Tailscale Pricing (2026-11-26 to 2026-12-01)
+- URL: https://tailscale.com/pricing
+- Receipt: changes/tailscale-pricing-2026-12-01.html
+- Summary: On 2026-12-01, Tailscale Pricing changed wording from "Add users and devices." to "Add users and devices.".
+
+```diff
+--- a
++++ b
+@@ -212,16 +212,24 @@
+ For 14 days, you have access to the full Enterprise experience, including all Enterprise features and no limits on users, devices, or usage.
+ You can use this time to:
+-- Add users and devices.
+-- Configure your tailnet.
+-- Try advanced networking and security features.
+-- Evaluate Tailscale with your team before choosing the plan that fits your needs.
++-
++Add users and devices.
++-
++Configure your tailnet.
++-
++Try advanced networking and security features.
++-
++Evaluate Tailscale with your team before choosing the plan that fits your needs.
+ You can choose a plan at any time during or after the trial from the Plans page.
+ What happens when the trial ends?
+ If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network.
+ Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to:
+-- New users and devices cannot become active.
+-- Pending users and devices cannot be approved.
+-- New auth keys cannot be created.
+-- Some device configuration and tailnet settings cannot be changed.
++-
++New users and devices cannot become active.
++-
++Pending users and devices cannot be approved.
++-
++New auth keys cannot be created.
++-
++Some device configuration and tailnet settings cannot be changed.
+ You can still view your configuration, remove users or devices, update Tailscale clients, and make security-related changes.
+ Choosing a plan restores full access to tailnet changes. Any users or devices that joined while your trial was inactive will remain pending until an administrator approves them.
+```
+
+### OpenAI Deprecations (2026-11-26 to 2026-12-01)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-01.html
+- Summary: On 2026-12-01, OpenAI Deprecations changed wording from "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content " to "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2".
+
+```diff
+--- a
++++ b
+@@ -51,7 +51,4 @@
+ ## Feature and endpoint deprecations
+ Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
+-Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content into your application code. Migration guide | Jun 3, 2026
+-Nov 30, 2026 | Evals dashboard, API, and graders for eval workflows | Read-only | Migrate to Promptfoo . For fine-tuning graders, see the fine-tuning timeline . | Jun 3, 2026
+-Nov 30, 2026 | Agent Builder | Deprecated | Agents SDK or ChatGPT Workspace Agents. Migration guide . ChatKit remains available. | Jun 3, 2026
+ Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline . | May 7, 2026
+ Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
+@@ -80,4 +77,7 @@
+ ## Past deprecations
+ Shutdown date | Affected model or feature | Listed replacement | Notice date
++Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2026
++Nov 30, 2026 | Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows | Promptfoo . Fine-tuning | Jun 3, 2026
++Nov 30, 2026 | Agent Builder | Agents SDK or ChatGPT Workspace Agents | Jun 3, 2026
+ Oct 23, 2026 | gpt-3.5-turbo-0125 , gpt-3.5-turbo , gpt-3.5-turbo-completions | gpt-5.6-terra | Apr 22, 2026
+ Oct 23, 2026 | gpt-4-0613 , gpt-4 , gpt-4-0613-completions , gpt-4-completions | gpt-5.6-sol | Apr 22, 2026
+```
+
+### Anthropic Release Notes (2026-11-26 to 2026-12-01)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-01.html
+- Summary: On 2026-12-01, Anthropic Release Notes changed wording from "You can now create personal keys and service account keys in the Claude Console. They act " to "November 30, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,11 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### November 30, 2026
++- The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .
++- We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .
++- The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_ , and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects' IDs. See The new projects experience .
++- We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .
++- In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics ). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired .
++- If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.
+ ### November 23, 2026
+ - A fix is live for an undercount of web searches in the List User Activity Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. endpoint of the Claude Enterprise Analytics API . The top-level web_search_count did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from Chat and Cowork unified .
+@@ -47,4 +54,6 @@
+ - Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic's text watermark on supported platforms. How Claude marks AI-generated content lists those platforms. If a request to one of these models sets temperature , top_p , or top_k to a non-default value, the text might not carry the watermark. See Text watermark .
+ - We've added two event types to organization webhooks , which are in beta. We send external_key.failed when your key management service keeps refusing a customer-managed encryption key, and external_key.recovered when the key works again.
++### November 13, 2026
++- The Compliance API Activity Feed no longer records activities that belong to a member's account for every member. It records them only when the member's email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.
+ ### November 12, 2026
+ - We've launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.
+@@ -168,5 +177,5 @@
+ ### August 27, 2026
+ - In Python SDK 1.2.0, TypeScript SDK 0.122.0, Go SDK 1.68.0, Java SDK 2.59.0, Ruby SDK 1.67.0, and C# SDK 12.44.0, client.beta.files and client.beta.skills no longer send the files-api-2025-04-14 and skills-2025-10-02 beta headers and return the same shapes as client.files and client.skills . With this change, client.beta.skills.delete() deletes a Skill together with all of its versions, and the beta Messages type BetaSkill (the container Skill reference) is renamed BetaContainerSkill . Requests that still send the beta headers keep receiving the beta shapes. See Migrate from files-api-2025-04-14 and Migrate from skills-2025-10-02 .
+-- You can now create personal keys and service account keys in the Claude Console. They act as you or as a service account , with the same permissions, and stop working when the linked account is removed from an organization. This lets organization admins more easily track usage for each account, and ensure key usage is legitimate. These API keys can be scoped to a specific workspace or work on admin endpoints and across any workspace the account has access to. Workspace API keys remain supported as a legacy option. See API keys in Authentication for more information.
++- You can now create personal keys and service account keys in the Claude Console. They act as you or as a service account , with that account's permissions. They stop working when you leave the organization or the service account is archived. These keys let organization admins more easily track usage for each account and ensure key usage is legitimate. You can scope one of these keys to a single workspace or to the organization. A key scoped to the organization works on admin endpoints and in any workspace where its account is a member and can use the API. Workspace API keys remain supported as a legacy option. See Key types on the Developer API keys page.
+ ### August 26, 2026
+ - The Compliance API session endpoints are out of beta for Cowork and Claude Code sessions. See Retrieve session transcripts .
+@@ -192,5 +201,5 @@
+ ### August 11, 2026
+ - The Compliance API now returns transcripts of Cowork and Claude Code sessions that run on your users' machines, in beta for Claude Enterprise organizations. GET /v1/compliance/apps/sessions/local lists sessions across your organization, GET /v1/compliance/apps/sessions/local/{session_id} retrieves one session's metadata, and GET /v1/compliance/apps/sessions/local/{session_id}/messages returns its transcript, all with your existing Compliance Access Key and the read:compliance_user_data scope. See Sessions on users' machines .
+-- We've added the anthropic-workspace-id response header to the Claude API. It carries the wrkspc_ -prefixed ID of the workspace that the request's API key or access token resolved to, including your organization's Default Workspace. See Identify the workspace behind an API response .
++- We've added the anthropic-workspace-id response header to the Claude API. It carries the wrkspc_ -prefixed ID of the workspace that the request's API key or access token resolved to, including your organization's default workspace. See Identify the workspace behind an API response .
+ ### August 10, 2026
+ - The introductory pricing for Claude Sonnet 5 ($2 / $10 USD per MTok) is now the standard price: the previously scheduled increase to $3 / $15 USD per MTok on September 1, 2026, will not occur. See Pricing .
+@@ -231,5 +240,5 @@
+ - We've expanded the Access Transparency documentation of cmek_preserve events with a filter example, an example event payload, and two preservation reason codes ( policy_violation_investigation , csae_report ). The documentation now also clarifies that a preservation event is written whether the preservation was initiated by a human reviewer or an automated safety pipeline. See CMEK content preservation .
+ ### July 8, 2026
+-- You can now set an expiration when you create an API key or an Admin API key in the Claude Console . Choose a preset, a custom duration, or Never . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key's expiration in the expires_at Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. field. See Key expiration in Authentication .
++- You can now set an expiration when you create an API key or an Admin API key. You create them on the Claude Console's API keys and Admin keys pages. Choose a preset, a custom duration, or Never . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key's expiration in the expires_at field of List API Keys Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. . See Key expiration in the Developer API keys guide.
+ ### July 2, 2026
+ - We've added the agent-memory-2026-07-22 beta header, which changes how listing memories ( GET /v1/memory_stores/{memory_store_id}/memories ) behaves: results are returned in a stable, server-defined order and the order_by and order parameters are ignored; depth accepts only 0 , 1 , or being omitted (other values return a 400 error); and path_prefix must end with / and matches whole path segments instead of a substring. Page cursors issued without the header aren't valid with it, so restart from the first page when you adopt it. On memory store endpoints, agent-memory-2026-07-22 replaces managed-agents-2026-04-01 ; sending both returns a 400 error. On July 22, 2026, the managed-agents-2026-04-01 header adopts the same list behavior. See Beta headers .
+```
+
+### PostHog Pricing (2026-11-26 to 2026-12-01)
+- URL: https://posthog.com/pricing
+- Receipt: changes/posthog-pricing-2026-12-01.html
+- Summary: On 2026-12-01, PostHog Pricing changed wording from "We have an open source product too. It is MIT licensed if you want to use it in a big orga" to "We have an open source product too. It is MIT licensed if you want to use it in a big orga".
+
+```diff
+--- a
++++ b
+@@ -177,5 +177,5 @@
+ - We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
+ - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
+-- We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Web yet.
++- We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
+ If this makes you happy, just start here:
+ Get started - free No credit card required
+```
+
+### Apify Pricing (2026-11-27 to 2026-12-01)
+- URL: https://apify.com/pricing
+- Receipt: changes/apify-pricing-2026-12-01.html
+- Summary: On 2026-12-01, Apify Pricing changed wording from "We're live on x402" to "x402, MPP, and card payments".
+
+```diff
+--- a
++++ b
+@@ -1,6 +1,6 @@
+ New
+-We're live on x402
++x402, MPP, and card payments
+ New
+-We're live on x402. Agents can now run Actors and pay per run
++Agents can now pay for Actor runs with x402, MPP, or a card
+ # Flexible plan + pay as you go
+ Bill monthly
+@@ -306,5 +306,5 @@
+ For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
+ ### Can an AI agent pay for Actor runs without an Apify account?
+-Yes. An autonomous agent with a crypto wallet can pay through the agentic payment protocols x402 and MPP , with no account and no human sign-up. The agent pays once at agi.apify.com , receives a temporary Apify API token with a fixed spend cap, and calls the Apify API with it like any other token. Each Actor run is metered against that prepaid balance, and unused balance expires with the token.
++Yes. An autonomous agent can pay with stablecoins over the agentic payment protocols x402 and MPP , or with a card, with no account and no human sign-up. The agent pays once at agi.apify.com , receives a temporary Apify API token with a fixed spend cap, and calls the Apify API with it like any other token. Each Actor run is metered against that prepaid balance, and unused balance expires with the token.
+ Agents find the complete, current instructions, including supported chains, terms, and balance checks, at agi.apify.com/AGENTS.md .
+ ### Can I upgrade, downgrade or cancel my plan?
+```
+
+### Anthropic Pricing (2026-11-26 to 2026-12-01)
+- URL: https://www.anthropic.com/pricing
+- Receipt: changes/anthropic-pricing-2026-12-01.html
+- Summary: On 2026-12-01, Anthropic Pricing changed wording from "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task." to "Claude for Google Workspace (beta)".
+
+```diff
+--- a
++++ b
+@@ -119,4 +119,9 @@
+ Yes
+ Yes
++Claude for Google Workspace (beta)
++No
++Yes
++Yes
++Yes
+ Claude for Microsoft 365
+ No
+@@ -365,5 +370,5 @@
+ Get Enterprise plan Chat about your plan
+ Seat price + usage at API rates
+-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
++US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
+ All Team plan features, plus:
+ - Admins set user and org spend limits
+@@ -441,4 +446,8 @@
+ Yes
+ Yes
++Claude for Google Workspace (beta)
++Yes
++Yes
++Yes
+ Claude for Microsoft 365
+ Yes
+@@ -884,5 +893,5 @@
+ Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .
+ How much does the Claude Enterprise plan cost?
+-The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
++The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
+ ### Billing and payments
+ Can I pay annually? Does it cost less than if I pay monthly?
+```
+
 ### Railway Pricing (2026-11-29 to 2026-11-29)
 - URL: https://railway.com/pricing
 - Receipt: changes/railway-pricing-2026-11-29-e920fd.html
@@ -457,183 +662,6 @@
 +The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only after 15 minutes with no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
  ### A Discord bot or background worker running 24/7
  Item | Monthly cost
-```
-
-### Apify Pricing (2026-11-26 to 2026-11-27)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-11-27.html
-- Summary: On 2026-11-27, Apify Pricing changed wording from "For a full breakdown of both models, see Actors in Apify Store . If you need advice, pleas" to "For a full breakdown of both models, see Apify Store . If you need advice, please contact ".
-
-```diff
---- a
-+++ b
-@@ -304,5 +304,5 @@
- Both models draw on the platform usage credits included in your plan, and excess usage is charged to your next invoice. Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
- The exact platform usage depends on the specific Actor, the type of job it performs, how often it runs, and for how long. The easiest way to find out the platform usage of an Actor is to perform a test run. You can then review your platform usage in your Billing settings and figure out the best subscription plan for your needs.
--For a full breakdown of both models, see Actors in Apify Store . If you need advice, please contact us .
-+For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
- ### Can an AI agent pay for Actor runs without an Apify account?
- Yes. An autonomous agent with a crypto wallet can pay through the agentic payment protocols x402 and MPP , with no account and no human sign-up. The agent pays once at agi.apify.com , receives a temporary Apify API token with a fixed spend cap, and calls the Apify API with it like any other token. Each Actor run is metered against that prepaid balance, and unused balance expires with the token.
-```
-
-### Slack Pricing (2026-11-26 to 2026-11-27)
-- URL: https://slack.com/pricing
-- Receipt: changes/slack-pricing-2026-11-27.html
-- Summary: On 2026-11-27, Slack Pricing changed wording from "per user / month, when paying annually" to "Contact sales for pricing".
-
-```diff
---- a
-+++ b
-@@ -106,6 +106,5 @@
- Enterprise+
- Maximize performance on the most comprehensive work OS
--$45 USD
--per user / month, when paying annually
-+Contact sales for pricing
- Contact Sales
- Unlimited message history
-```
-
-### Supabase Pricing (2026-11-26 to 2026-11-27)
-- URL: https://supabase.com/pricing
-- Receipt: changes/supabase-pricing-2026-11-27.html
-- Summary: On 2026-11-27, Supabase Pricing changed wording from "Supports AWS PrivateLink" to "Supports AWS PrivateLink".
-
-```diff
---- a
-+++ b
-@@ -83,6 +83,4 @@
- Priority email support & SLAs
- -
--Supports AWS PrivateLink
---
- Daily backups stored for 14 days
- -
-@@ -101,4 +99,6 @@
- -
- Private Slack channel
-+-
-+Supports AWS PrivateLink
- -
- Custom Security Questionnaires
-```
-
-### Upstash Pricing (2026-11-26 to 2026-11-26)
-- URL: https://upstash.com/pricing
-- Receipt: changes/upstash-pricing-2026-11-26.html
-- Summary: On 2026-11-26, Upstash Pricing changed wording from "If your usage exceeds the budget cap, your database will be rate limited and your total co" to "If your usage exceeds the budget cap, your total cost will not exceed the chosen budget. F".
-
-```diff
---- a
-+++ b
-@@ -127,5 +127,5 @@
- Budget is only available for the pay-as-you-go plan.
- You can set a maximum monthly budget for your database so you won't be charged beyond that limit. We send email notifications when you reach 70% and 90% of your monthly budget so you can adjust the limit or upgrade to a Fixed plan.
--If your usage exceeds the budget cap, your database will be rate limited and your total cost will not exceed the chosen budget.
-+If your usage exceeds the budget cap, your total cost will not exceed the chosen budget. For budgets under $1,000 the database is also rate limited.
- If you change from a Fixed plan to pay-as-you-go mid-month, your budget only tracks your pay-as-you-go spending.
- ### Do Fixed plans have command count pricing or limits?
-@@ -165,5 +165,5 @@
- Bandwidth pricing depends on the cloud provider's traffic fees, so it may change over time. If it changes, we will notify you by email.
- ### Can I purchase Prod Pack for any plan?
--Yes. You can purchase Prod Pack for any plan except the Free tier. You can enable it from your Upstash dashboard database details page.
-+Yes. You can purchase Prod Pack for any paid plan (Pay as You Go or Fixed) on a global database. You can enable it from your Upstash dashboard database details page.
- ### What is included in Prod Pack?
- Prod Pack includes uptime SLA, SOC 2 Type 2 report, advanced monitoring with Prometheus, Grafana, and Datadog, Insights in the console, multi-zone high availability, and encryption at rest.
-```
-
-### Clerk Pricing (2026-11-26 to 2026-11-26)
-- URL: https://clerk.com/pricing
-- Receipt: changes/clerk-pricing-2026-11-26.html
-- Summary: On 2026-11-26, Clerk Pricing changed wording from "All features included for subscription billing (usage and per seat billing coming soon)" to "All features included for subscription billing, including per-seat plans (usage-based bill".
-
-```diff
---- a
-+++ b
-@@ -191,5 +191,5 @@
- Stripe 2.9% + Stripe transaction charge $0.30 + Clerk Billing 0.7%
- -
--All features included for subscription billing (usage and per seat billing coming soon)
-+All features included for subscription billing, including per-seat plans (usage-based billing coming soon)
- -
- No payment integration code, UI work, or webhook management required.
-@@ -461,5 +461,5 @@
- Included | Included
- Custom roles and role sets
--Create unlimited custom roles and organize them into RoleSets for advanced access control hierarchies.
-+Create up to 10 custom roles per instance (contact support for more) and organize them into RoleSets for advanced access control hierarchies.
- Not included | Included
- Auto join / request to join
-```
-
-### Together AI Pricing (2026-11-26 to 2026-11-26)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-11-26.html
-- Summary: On 2026-11-26, Together AI Pricing changed wording from "Displayed prices refer to the lowest resolution/duration settings. Actual prices might var" to "$0.075 (cached)".
-
-```diff
---- a
-+++ b
-@@ -57,5 +57,4 @@
- Qwen3.8 Flash
- $0.15
--(cached)
- $0.47
- Muse Spark Open 816B A42B
-@@ -106,5 +105,4 @@
- Tev1 4B Experimental
- $0.042
--(cached)
- $0.00
- DeepSeek V4 Pro 0813
-@@ -120,5 +118,4 @@
- Qwen3.7-Plus
- $0.32
--(cached)
- $1.28
- GLM-5.2
-@@ -129,5 +126,4 @@
- Ternary Bonsai 27B
- Free
--(cached)
- Free
- Kimi K3
-@@ -148,15 +144,11 @@
- gpt-oss-120B
- $0.15
--(cached)
- $0.60
- Qwen3.5 9B
- $0.17
--(cached)
- $0.25
- Qwen3.6-Plus
- $0.50
--(cached)
- $3.00
--Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
- Price per 1M tokens
- Model
-@@ -188,5 +180,5 @@
- Qwen4 Max
- $1.50
--$0.0525 (cached)
-+$0.075 (cached)
- $4.50
- Tencent Hy4
-@@ -406,4 +398,5 @@
- Vidu Q1
- $0.22
-+Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.
- Price per audio minute
- Batch API price
-@@ -568,5 +561,5 @@
- Code Interpreter
- Execute LLM-generated code securely using our API.
--Duration?
-+Duration
- Price/Session
- Session (60 minutes)
 ```
 
 

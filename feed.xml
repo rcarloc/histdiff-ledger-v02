@@ -4,7 +4,49 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-11-30T09:10:29+00:00</updated>
+  <updated>2026-12-01T03:31:08+00:00</updated>
+  <entry>
+    <title>Tailscale Pricing changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/tailscale-pricing-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/tailscale-pricing-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, Tailscale Pricing changed wording from &quot;Add users and devices.&quot; to &quot;Add users and devices.&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Deprecations changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, OpenAI Deprecations changed wording from &quot;Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content &quot; to &quot;Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, Anthropic Release Notes changed wording from &quot;You can now create personal keys and service account keys in the Claude Console. They act &quot; to &quot;November 30, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>PostHog Pricing changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, PostHog Pricing changed wording from &quot;We have an open source product too. It is MIT licensed if you want to use it in a big orga&quot; to &quot;We have an open source product too. It is MIT licensed if you want to use it in a big orga&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Apify Pricing changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, Apify Pricing changed wording from &quot;We&#x27;re live on x402&quot; to &quot;x402, MPP, and card payments&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Pricing changed (2026-12-01)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-pricing-2026-12-01.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-pricing-2026-12-01.html</id>
+    <updated>2026-12-01T03:31:08+00:00</updated>
+    <summary>On 2026-12-01, Anthropic Pricing changed wording from &quot;US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.&quot; to &quot;Claude for Google Workspace (beta)&quot;.</summary>
+  </entry>
   <entry>
     <title>Railway Pricing changed (2026-11-29)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29-e920fd.html"/>
@@ -102,19 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-11-26.html</id>
     <updated>2026-11-26T22:05:44+00:00</updated>
     <summary>On 2026-11-26, Clerk Pricing changed wording from &quot;All features included for subscription billing (usage and per seat billing coming soon)&quot; to &quot;All features included for subscription billing, including per-seat plans (usage-based bill&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing changed (2026-11-26)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-11-26.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-11-26.html</id>
-    <updated>2026-11-26T22:05:44+00:00</updated>
-    <summary>On 2026-11-26, Together AI Pricing changed wording from &quot;Displayed prices refer to the lowest resolution/duration settings. Actual prices might var&quot; to &quot;$0.075 (cached)&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing changed (2026-11-26)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-11-26.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-11-26.html</id>
-    <updated>2026-11-26T22:05:44+00:00</updated>
-    <summary>On 2026-11-26, Fly.io Pricing removed: &quot;Unsupported Products&quot;.</summary>
   </entry>
 </feed>
