@@ -4,6 +4,218 @@
 
 ## Fresh detected changes
 
+### Clerk Pricing (2026-11-26 to 2026-12-02)
+- URL: https://clerk.com/pricing
+- Receipt: changes/clerk-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Clerk Pricing changed wording from "A user is counted as retained when they return 24+ hours after signing up." to "A user counts as retained when they return at least 24 hours after signing up.".
+
+```diff
+--- a
++++ b
+@@ -232,5 +232,5 @@
+ Unlimited | Unlimited | Unlimited
+ Included MRUs
+-A user is counted as retained when they return 24+ hours after signing up.
++A user counts as retained when they return at least 24 hours after signing up.
+ 50,000 per app
+ 50,000 MRUs included per app
+@@ -492,7 +492,7 @@
+ All of our Pro tier features are available to try in the development instance of your application, allowing you to test the full functionality of Clerk without being constrained by a traditional trial period. All features are properly tagged in the Dashboard, so you'll know if a specific feature requires an upgrade to use in production.
+ Is Clerk pricing based on MAU or something else?
+-Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user only counts as retained if they return to your app at least 24 hours after signing up, so someone who signs up and never comes back does not count toward MRU billing. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk's effective cost lower than a simple MAU-to-MAU comparison would suggest.
++Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user counts as retained when they return at least 24 hours after signing up, so users who sign up and never return aren't billed. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk's effective cost lower than a simple MAU-to-MAU comparison would suggest.
+ What is considered a monthly retained user?
+-A monthly retained user is a user who visits your app in a given month at least one day after signing up. This is our First Day Free policy: a user's first day never counts toward MRU billing, so signups who don't come back aren't billed as MRUs.
++A monthly retained user is a user who returns to your app in a given month at least 24 hours after signing up. This is our First Day Free policy: a user's first 24 hours never count toward MRU billing, so users who sign up and never return aren't billed.
+ Does every workspace in my app count toward Organization billing?
+ No. Only Clerk Organizations count, and only once they qualify as a monthly retained organization (MRO): an organization with at least two members, where at least one of those members is a monthly retained user that month. A workspace that exists only in your own database isn't a Clerk Organization, so it's never billed as one.
+@@ -506,5 +506,5 @@
+ It depends on the type of B2C app. Clerk can be a strong fit for paid consumer apps, prosumer tools, marketplaces, communities, and subscription products where retained users are valuable and polished auth/user management matters. But if you're building a free, ad-supported, or very low-ARPU consumer app, Clerk's per-MRU model may feel expensive once you outgrow the free tier. In those cases, alternatives like Supabase Auth, which includes 100K MAU on Pro/Team, or Firebase Auth for basic email/social auth may be cheaper. The simple rule: Clerk is easiest to justify when retention maps to revenue; for massive free audiences, run the unit economics first.
+ What happens to my Clerk bill if my app goes viral?
+-Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of users who sign up and never return after the first day does not count toward your MRU bill. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
++Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of sign-ups counts toward your MRU bill only for users who return at least 24 hours after signing up. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
+ Does Clerk offer migration assistance?
+ Migration assistance is included with our enterprise plan. If you have questions about how to migrate your user data, consult our migration guide or reach out to support any time.
+```
+
+### Stripe API Upgrades (2026-11-26 to 2026-12-02)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-02.html
+- Summary: On 2026-12-02, Stripe API Upgrades changed wording from "Activity logs Stripebot web crawler" to "Activity logs Stripebot web crawler Handling customer deletion requests".
+
+```diff
+--- a
++++ b
+@@ -40,6 +40,6 @@
+ Security and privacy
+ Security
+-Activity logs Stripebot web crawler
+-Privacy
++Activity logs Stripebot web crawler Handling customer deletion requests
++Redact personal data
+ Partners
+ Partner ecosystem
+```
+
+### OpenAI Deprecations (2026-12-01 to 2026-12-02)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-02.html
+- Summary: On 2026-12-02, OpenAI Deprecations changed wording from "For speech migrations, see the Realtime API guide and the transcription guide ." to "Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026".
+
+```diff
+--- a
++++ b
+@@ -44,6 +44,8 @@
+ Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026
+ Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026
++Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026
++Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026
+ Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.
+-For speech migrations, see the Realtime API guide and the transcription guide .
++For speech migrations, see the Realtime API guide , the GPT-Live guide , and the transcription guide .
+ ## Feature and endpoint deprecations
+ Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
+```
+
+### Anthropic Release Notes (2026-12-01 to 2026-12-02)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-02.html
+- Summary: On 2026-12-02, Anthropic Release Notes changed wording from "We've launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and lo" to "December 1, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,6 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 1, 2026
++- We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .
+ ### November 30, 2026
+ - The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .
+@@ -59,12 +61,7 @@
+ - We've launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.
+ ### November 9, 2026
+-- We've launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 ( claude-mythos-5-2 ) offers the same capabilities only to organizations verified through Anthropic's verification programs, such as the Cyber Verification Program . Both models have a 1M token context window , 128k max output tokens, and always-on adaptive thinking . They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What's new in Claude Fable 5.2 for API changes and migration guidance. For model-specific prompting patterns, see Prompting Claude Fable 5.2 .
+-- Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see When prefix_mismatch_behavior is unset ). If your code edits the system prompt, tools , or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch, check whether your code edits the prefix .
+-- Claude Fable 5.2 and Claude Mythos 5.2 read other models' thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.
+-- No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation .
+-- Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See Migrate from computer_20251124 .
+-- With the advisor tool , which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor's model to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See Model compatibility .
+-- Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren't available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements .
+-- Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See Preserved thinking .
++- We've launched Claude Fable 5.2 ( claude-fable-5-2 ) and Claude Mythos 5.2 ( claude-mythos-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic's verification programs, such as the Cyber Verification Program . Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What's new in Claude Fable 5.2 , the Claude Fable 5.2 and Claude Mythos 5.2 migration guide , and Prompting Claude Fable 5.2 .
++- Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system , tools , or earlier messages . No other model reads their thinking blocks, so the API drops those blocks on a switch , with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset . As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.
++- Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren't available under zero data retention unless expressly authorized by Anthropic.
+ - Dreams (research preview) now supports Claude Fable 5.2. See Supported models .
+ - We've launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: "fast" on your request, with no beta header.
+@@ -155,5 +152,5 @@
+ ### September 14, 2026
+ - The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary. On models with preserved thinking, the thinking in those kept turns can stay valid.
+-- With the thinking-binding-controls-2026-08-01 beta header, the input_transformations response field gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check on a request where the API doesn't enforce that check: on Claude Fable 5.1, for example, a request from an account created before August 31, 2026, with prefix_mismatch_behavior unset. The block still reaches the model unchanged. Log these entries to find history edits in production traffic before you opt into enforcement. See Set the mismatch behavior and read input_transformations .
++- With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn't enforce the check on that request. Log these entries to find edits to system , tools , or earlier messages before you enforce the check with prefix_mismatch_behavior . See Watch production traffic .
+ ### September 10, 2026
+ - Claude Managed Agents permission policies now include auto : the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval. agent.tool_use and agent.mcp_tool_use events report how each call was evaluated in an evaluation field alongside evaluated_permission . See Let the server evaluate each call with auto .
+@@ -168,5 +165,5 @@
+ - Prompt cache reads on Claude Fable 5.1 and Claude Mythos 5.1 cost $0.25 USD per million tokens: 0.025x the base input price, compared with 0.1x on other models. Cache writes are unchanged. See Prompt caching pricing .
+ - On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren't supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs .
+-- Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can't read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models. On Claude Fable 5.1, the API also checks that nothing before a block has changed : for new accounts created on or after August 31, 2026, replaying one after the system prompt, tools , or an earlier message changed returns a 400 error. With the thinking-binding-controls-2026-08-01 beta header, dropped blocks are reported in an input_transformations response field, and thinking.block_binding.prefix_mismatch_behavior chooses between rejecting and dropping blocks whose history changed. See Preserved thinking .
++- Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are preserved across turns only for the model that produced them or a newer one. The API drops a block replayed to an earlier model. On Claude Fable 5.1, the API also checks that nothing before a block has changed . If system , tools , or an earlier message changed, replaying the block returns a 400 error for accounts that are new on or after August 31, 2026. On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, that goes by first use of any Claude model there . The thinking-binding-controls-2026-08-01 beta header reports dropped blocks in an input_transformations response field. It also lets you set prefix_mismatch_behavior to reject or drop blocks that fail the check.
+ - Per-message effort changes are in beta on Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5 on the Claude API. Add a role: "system" message with output_config.effort inside messages to change effort for later turns while preserving the prompt cache. Include the mid-conversation-output-config-2026-07-01 beta header in your requests. See Per-message effort .
+ - Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: "next_user_message" on a mid-conversation role: "system" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don't accumulate and don't invalidate the prompt cache or later thinking blocks.
+```
+
+### Notion Pricing (2026-12-01 to 2026-12-02)
+- URL: https://www.notion.com/pricing
+- Receipt: changes/notion-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Notion Pricing added: "How do AI credits work?".
+
+```diff
+--- a
++++ b
+@@ -337,4 +337,12 @@
+ If you're using a Free Plan workspace, you'll be able to add a limited number of blocks before you have to upgrade.
+ When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won't be able to add new content blocks.
++How do AI credits work?
++Every Business and Enterprise seat comes with two types of monthly credits for each seat:
++-
++Standard credits cover work where Notion picks the model with "Auto": Notion Agent, Database Autofill, and AI features like writing and translation
++-
++Select credits cover work where you pick the model, and Custom Agents you own
++Admins can buy Notion credits for the workspace and can be used for shared Custom Agents, Workers, high credit consumption models, and anything beyond the included credits.
++Learn more→
+ Do you offer student discounts?
+ The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you'll be able to add more guests, have access to more version history, and upload larger files.
+```
+
+### Figma Pricing (2026-11-26 to 2026-12-02)
+- URL: https://www.figma.com/pricing/
+- Receipt: changes/figma-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Figma Pricing added: "Check designs".
+
+```diff
+--- a
++++ b
+@@ -249,4 +249,6 @@
+ Approved libraries
+ Designate admin-recommended libraries at the workspace or organization level.
++Check designs
++Quickly find and fix inconsistencies with your design system with one click.
+ Default libraries by workspace
+ Enable libraries by default for all files in the workspace.
+```
+
+### Vercel Limits (2026-12-01 to 2026-12-02)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-02.html
+- Summary: On 2026-12-02, Vercel Limits added: "Rate limit headers".
+
+```diff
+--- a
++++ b
+@@ -22,4 +22,5 @@
+ - Reserved variables
+ - Rate limits
++- Rate limit headers
+ - Rate limit examples
+ - Domain deletion
+@@ -126,4 +127,13 @@
+ - team - Rate limit applies to the team.
+ - project - Rate limit applies to an individual project.
++### Rate limit headers
++When the Vercel REST API checks a rate limit for your request, the response includes three headers. On HTTP 429 , the API also sends Retry-After . Check that a header is present before you read it.
++This table describes the headers for the limits in the rate limits table.
++Header | Unit | Example | Description
++X-RateLimit-Limit | Requests (integer) | 60 | Maximum number of requests you can make in the current window.
++X-RateLimit-Remaining | Requests (integer) | 59 | Number of requests left in the current window after this request.
++X-RateLimit-Reset | Unix timestamp in seconds (integer) | 1735689660 | Time when the rate limit window resets.
++Retry-After | Seconds (integer) | 60 | Wait this many seconds before you retry the request. The API sends this header only on HTTP 429 responses.
++Dynamic quotas send the same header names. X-RateLimit-Limit is the current allowed rate per minute as a whole number, in the unit of that quota. X-RateLimit-Remaining is the remaining allowance as a whole number, in the same unit. X-RateLimit-Reset is the Unix timestamp in seconds when the allowance is full again. On HTTP 429 , Retry-After is the number of seconds until a request of the same size fits.
+ ### Rate limit examples
+ Below are six examples that provide further information on how rate limits work.
+```
+
+### GitHub Copilot Plans (2026-11-26 to 2026-12-02)
+- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
+- Receipt: changes/github-copilot-plans-2026-12-02.html
+- Summary: On 2026-12-02, GitHub Copilot Plans removed: "Claude Opus 4.8 (fast mode) (preview)".
+
+```diff
+--- a
++++ b
+@@ -77,5 +77,4 @@
+ Claude Haiku 5.5
+ Claude Opus 4.8
+-Claude Opus 4.8 (fast mode) (preview)
+ Claude Opus 5.5
+ Claude Fable 5 2
+@@ -169,5 +168,4 @@
+ Claude Haiku 5.5
+ Claude Opus 4.8
+-Claude Opus 4.8 (fast mode) (preview)
+ Claude Opus 5.5
+ Claude Fable 5 2
+```
+
 ### OpenAI Deprecations (2026-12-01 to 2026-12-01)
 - URL: https://platform.openai.com/docs/deprecations
 - Receipt: changes/openai-deprecations-2026-12-01-ea7bcd.html
@@ -242,393 +454,6 @@
 +- You can now set an expiration when you create an API key or an Admin API key. You create them on the Claude Console's API keys and Admin keys pages. Choose a preset, a custom duration, or Never . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key's expiration in the expires_at field of List API Keys Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. . See Key expiration in the Developer API keys guide.
  ### July 2, 2026
  - We've added the agent-memory-2026-07-22 beta header, which changes how listing memories ( GET /v1/memory_stores/{memory_store_id}/memories ) behaves: results are returned in a stable, server-defined order and the order_by and order parameters are ignored; depth accepts only 0 , 1 , or being omitted (other values return a 400 error); and path_prefix must end with / and matches whole path segments instead of a substring. Page cursors issued without the header aren't valid with it, so restart from the first page when you adopt it. On memory store endpoints, agent-memory-2026-07-22 replaces managed-agents-2026-04-01 ; sending both returns a 400 error. On July 22, 2026, the managed-agents-2026-04-01 header adopts the same list behavior. See Beta headers .
-```
-
-### PostHog Pricing (2026-11-26 to 2026-12-01)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-01.html
-- Summary: On 2026-12-01, PostHog Pricing changed wording from "We have an open source product too. It is MIT licensed if you want to use it in a big orga" to "We have an open source product too. It is MIT licensed if you want to use it in a big orga".
-
-```diff
---- a
-+++ b
-@@ -177,5 +177,5 @@
- - We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
- - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
--- We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Web yet.
-+- We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
- If this makes you happy, just start here:
- Get started - free No credit card required
-```
-
-### Apify Pricing (2026-11-27 to 2026-12-01)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-12-01.html
-- Summary: On 2026-12-01, Apify Pricing changed wording from "We're live on x402" to "x402, MPP, and card payments".
-
-```diff
---- a
-+++ b
-@@ -1,6 +1,6 @@
- New
--We're live on x402
-+x402, MPP, and card payments
- New
--We're live on x402. Agents can now run Actors and pay per run
-+Agents can now pay for Actor runs with x402, MPP, or a card
- # Flexible plan + pay as you go
- Bill monthly
-@@ -306,5 +306,5 @@
- For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
- ### Can an AI agent pay for Actor runs without an Apify account?
--Yes. An autonomous agent with a crypto wallet can pay through the agentic payment protocols x402 and MPP , with no account and no human sign-up. The agent pays once at agi.apify.com , receives a temporary Apify API token with a fixed spend cap, and calls the Apify API with it like any other token. Each Actor run is metered against that prepaid balance, and unused balance expires with the token.
-+Yes. An autonomous agent can pay with stablecoins over the agentic payment protocols x402 and MPP , or with a card, with no account and no human sign-up. The agent pays once at agi.apify.com , receives a temporary Apify API token with a fixed spend cap, and calls the Apify API with it like any other token. Each Actor run is metered against that prepaid balance, and unused balance expires with the token.
- Agents find the complete, current instructions, including supported chains, terms, and balance checks, at agi.apify.com/AGENTS.md .
- ### Can I upgrade, downgrade or cancel my plan?
-```
-
-### Anthropic Pricing (2026-11-26 to 2026-12-01)
-- URL: https://www.anthropic.com/pricing
-- Receipt: changes/anthropic-pricing-2026-12-01.html
-- Summary: On 2026-12-01, Anthropic Pricing changed wording from "US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task." to "Claude for Google Workspace (beta)".
-
-```diff
---- a
-+++ b
-@@ -119,4 +119,9 @@
- Yes
- Yes
-+Claude for Google Workspace (beta)
-+No
-+Yes
-+Yes
-+Yes
- Claude for Microsoft 365
- No
-@@ -365,5 +370,5 @@
- Get Enterprise plan Chat about your plan
- Seat price + usage at API rates
--US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.
-+US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.
- All Team plan features, plus:
- - Admins set user and org spend limits
-@@ -441,4 +446,8 @@
- Yes
- Yes
-+Claude for Google Workspace (beta)
-+Yes
-+Yes
-+Yes
- Claude for Microsoft 365
- Yes
-@@ -884,5 +893,5 @@
- Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .
- How much does the Claude Enterprise plan cost?
--The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
-+The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
- ### Billing and payments
- Can I pay annually? Does it cost less than if I pay monthly?
-```
-
-### Railway Pricing (2026-11-29 to 2026-11-29)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-11-29-e920fd.html
-- Summary: On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
-
-```diff
---- a
-+++ b
-@@ -116,32 +116,4 @@
- $0.05 per GB
- for sandboxes
--## Commonly Asked Questions
--Which plan is right for me?
--Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
--What does the Free plan include?
--The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
--Do services on the Free plan sleep or spin down?
--Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
--How does the trial work?
--Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
--How does the Hobby plan included usage work?
--Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
--Does included usage on Hobby accumulate?
--Included usage is reset at the end of every billing cycle and does not accumulate over time.
--How are sandboxes billed?
--Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
--How can I get a receipt?
--When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
--How to add company details on my invoice?
--Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
--What payment methods are accepted?
--Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
--Can I try Railway without a credit card?
--Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
--Can I upgrade or downgrade at any time?
--You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
--What happens when I cancel my subscription?
--When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
--For more information, check out the docs. .
- ## Compare features
- Free
-@@ -406,2 +378,30 @@
- Dillon Chen
- Founder at Common
-+## Commonly Asked Questions
-+Which plan is right for me?
-+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
-+What does the Free plan include?
-+The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+Do services on the Free plan sleep or spin down?
-+Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
-+How does the trial work?
-+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
-+How does the Hobby plan included usage work?
-+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
-+Does included usage on Hobby accumulate?
-+Included usage is reset at the end of every billing cycle and does not accumulate over time.
-+How are sandboxes billed?
-+Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
-+How can I get a receipt?
-+When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
-+How to add company details on my invoice?
-+Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
-+What payment methods are accepted?
-+Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
-+Can I try Railway without a credit card?
-+Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
-+Can I upgrade or downgrade at any time?
-+You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
-+What happens when I cancel my subscription?
-+When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
-+For more information, check out the docs. .
-```
-
-### Railway Pricing (2026-11-26 to 2026-11-29)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-11-29.html
-- Summary: On 2026-11-29, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
-
-```diff
---- a
-+++ b
-@@ -116,4 +116,32 @@
- $0.05 per GB
- for sandboxes
-+## Commonly Asked Questions
-+Which plan is right for me?
-+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
-+What does the Free plan include?
-+The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+Do services on the Free plan sleep or spin down?
-+Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
-+How does the trial work?
-+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
-+How does the Hobby plan included usage work?
-+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
-+Does included usage on Hobby accumulate?
-+Included usage is reset at the end of every billing cycle and does not accumulate over time.
-+How are sandboxes billed?
-+Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
-+How can I get a receipt?
-+When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
-+How to add company details on my invoice?
-+Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
-+What payment methods are accepted?
-+Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
-+Can I try Railway without a credit card?
-+Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
-+Can I upgrade or downgrade at any time?
-+You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
-+What happens when I cancel my subscription?
-+When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
-+For more information, check out the docs. .
- ## Compare features
- Free
-@@ -378,30 +406,2 @@
- Dillon Chen
- Founder at Common
--## Commonly Asked Questions
--Which plan is right for me?
--Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
--What does the Free plan include?
--The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
--Do services on the Free plan sleep or spin down?
--Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
--How does the trial work?
--Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
--How does the Hobby plan included usage work?
--Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
--Does included usage on Hobby accumulate?
--Included usage is reset at the end of every billing cycle and does not accumulate over time.
--How are sandboxes billed?
--Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
--How can I get a receipt?
--When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
--How to add company details on my invoice?
--Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
--What payment methods are accepted?
--Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
--Can I try Railway without a credit card?
--Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
--Can I upgrade or downgrade at any time?
--You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
--What happens when I cancel my subscription?
--When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
--For more information, check out the docs. .
-```
-
-### Cohere Pricing (2026-11-27 to 2026-11-28)
-- URL: https://cohere.com/pricing
-- Receipt: changes/cohere-pricing-2026-11-28.html
-- Summary: On 2026-11-28, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
-
-```diff
---- a
-+++ b
-@@ -213,65 +213,4 @@
- Speak to sales
- Model Vault Pricing
--Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
--All prices in USD. Pricing does not indicate GPU availability.
--## Frequently asked questions
---
--How do I inquire about model customization and private deployment?
--Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
---
--How do I get a Trial API key?
--When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
---
--How do I get a Production API key?
--To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
---
--What's the difference between a Trial API key and Production API key?
--API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
---
--Are there any account limitations upon signup?
--Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
---
--What's the difference between an organization and a personal account?
--At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
---
--Which model should I pick?
--Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
---
--When do I get billed?
--API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.
---
--The endpoint I'm using is billed by token. What is a token?
--Language models understand "tokens" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .
---
--Where do I find pricing for our legacy models?
--For existing customers:
--- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output
--- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output
--- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output
--- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output
--Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output
---
--What is the cost for accessing the research Aya models via the API?
--Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .
---
--How is a "search" defined for Rerank pricing?
--A single search unit is defined as one query with up to 100 documents to be ranked.
--If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.
--This ensures consistent performance and accurate pricing when working with longer documents.
--## Why enterprises and innovators choose Cohere
--### "With Cohere's latest highly secure enterprise LLMs, we aim to provide businesses with powerful and adaptable AI solutions that address specific needs and accelerate the adoption of generative AI globally."
--- Vivek Mahajan, Corporate Vice President, CTO and CPO
--Read more
--### "With Cohere's latest highly secure enterprise LLMs, we aim to provide businesses with powerful and adaptable AI solutions that address specific needs and accelerate the adoption of generative AI globally."
--- Vivek Mahajan, Corporate Vice President, CTO and CPO
--Read more
--### Ready to put AI to work?
--Request a demo and see how Cohere's secure and private AI platform can unlock productivity for your business.
---
--See how Cohere's AI models can accommodate your specific enterprise use cases
---
--Determine the best deployment options for your enterprise
---
--Learn how Cohere can swiftly move AI into production
- GPU Type
- Model Vault Encrypted
-@@ -313,2 +252,63 @@
- $12.50
- $10.00
-+Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
-+All prices in USD. Pricing does not indicate GPU availability.
-+## Frequently asked questions
-+-
-+How do I inquire about model customization and private deployment?
-+Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
-+-
-+How do I get a Trial API key?
-+When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
-```
-
-### Slack Pricing (2026-11-27 to 2026-11-28)
-- URL: https://slack.com/pricing
-- Receipt: changes/slack-pricing-2026-11-28.html
-- Summary: On 2026-11-28, Slack Pricing changed wording from "Contact sales for pricing" to "per user / month, when paying annually".
-
-```diff
---- a
-+++ b
-@@ -106,5 +106,6 @@
- Enterprise+
- Maximize performance on the most comprehensive work OS
--Contact sales for pricing
-+$45 USD
-+per user / month, when paying annually
- Contact Sales
- Unlimited message history
-```
-
-### Cloudflare Pages Limits (2026-11-26 to 2026-11-28)
-- URL: https://developers.cloudflare.com/pages/platform/limits/
-- Receipt: changes/cloudflare-pages-limits-2026-11-28.html
-- Summary: On 2026-11-28, Cloudflare Pages Limits changed wording from "Below are limits observed by the Cloudflare Free plan. For more details on removing these " to "The following limits apply to Cloudflare Pages by plan type. For more details on plans, re".
-
-```diff
---- a
-+++ b
-@@ -1,12 +1,12 @@
- # Limits
--Below are limits observed by the Cloudflare Free plan. For more details on removing these limits, refer to the Cloudflare plans ↗︎ page.
-+The following limits apply to Cloudflare Pages by plan type. For more details on plans, refer to the Cloudflare plans ↗︎ page.
- Need a higher limit?
- To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
- ## Builds
--Each time you push new code to your Git repository, Pages will build and deploy your site. Build limits depend on your plan:
-+Each time you push new code to your Git repository, Pages builds and deploys your site. Build limits depend on your plan:
- Free | Pro | Business
- Builds | 1 build at a time | 5 concurrent builds | 20 concurrent builds
- Builds per month | 500 | 5,000 | 20,000
--Builds will timeout after 20 minutes. Concurrent builds are counted per account.
-+Builds time out after 20 minutes. Concurrent builds are counted per account. For Enterprise build limits, contact your account team.
- ## Custom domains
- Based on your Cloudflare plan type, a Pages project is limited to a specific number of custom domains. This limit is on a per-project basis.
-@@ -33,15 +33,15 @@
- To serve larger files, consider uploading them to R2 and utilizing the public bucket feature. You can also use custom domains , such as static.example.com , for serving these files.
- ## Functions
--Requests to Pages functions count towards your quota for Workers plans, including requests from your Function to KV or Durable Object bindings.
--Pages supports the Standard usage model .
-+Requests to Pages Functions count toward your Workers plan request quota and CPU limits. Subrequests from a Function to bindings such as KV or Durable Objects do not count as additional Workers requests, though each bound service has its own usage quotas and pricing.
-+Pages supports the Workers Standard usage model .
- ## Headers
- A _headers file can have a maximum of 100 header rules.
--An individual header in a _headers file can have a maximum of 2,000 characters. For managing larger headers, it is recommended to implement Pages Functions .
-+Each header line in a _headers file can have a maximum of 2,000 characters. For managing larger headers, use Pages Functions .
- ## Preview deployments
- Preview deployments count toward the deployments that Cloudflare keeps for each project. Preview deployments older than 30 days are deleted, unless they are one of the project's 100 most recent deployments. For more information, refer to Deployments .
- ## Redirects
--A _redirects file can have a maximum of 2,000 static redirects and 100 dynamic redirects, for a combined total of 2,100 redirects. It is recommended to use Bulk Redirects when you have a need for more than the _redirects file supports.
-+A _redirects file can have a maximum of 2,000 static redirects and 100 dynamic redirects, for a combined total of 2,100 redirects, with a 1,000-character limit per rule. Use Bulk Redirects when you need more rules than _redirects supports.
- ## Users
--Your Pages site can be managed by an unlimited number of users via the Cloudflare dashboard. Note that this does not correlate with your Git project - you can manage both public and private repositories, open issues, and accept pull requests via without impacting your Pages site.
-+Your Pages site can be managed by an unlimited number of users via the Cloudflare dashboard. This does not correlate with your Git project - you can manage both public and private repositories, open issues, and accept pull requests without impacting your Pages site.
- ## Projects
- Cloudflare Pages has a limit of 100 projects 2 per account. This limit is not routinely increased.
 ```
 
 

@@ -4,7 +4,63 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-12-01T16:46:26+00:00</updated>
+  <updated>2026-12-02T11:32:42+00:00</updated>
+  <entry>
+    <title>Clerk Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Clerk Pricing changed wording from &quot;A user is counted as retained when they return 24+ hours after signing up.&quot; to &quot;A user counts as retained when they return at least 24 hours after signing up.&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe API Upgrades changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Stripe API Upgrades changed wording from &quot;Activity logs Stripebot web crawler&quot; to &quot;Activity logs Stripebot web crawler Handling customer deletion requests&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Deprecations changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, OpenAI Deprecations changed wording from &quot;For speech migrations, see the Realtime API guide and the transcription guide .&quot; to &quot;Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Anthropic Release Notes changed wording from &quot;We&#x27;ve launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and lo&quot; to &quot;December 1, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Notion Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Notion Pricing added: &quot;How do AI credits work?&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Figma Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/figma-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/figma-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Figma Pricing added: &quot;Check designs&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Vercel Limits added: &quot;Rate limit headers&quot;.</summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot Plans changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/github-copilot-plans-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/github-copilot-plans-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, GitHub Copilot Plans removed: &quot;Claude Opus 4.8 (fast mode) (preview)&quot;.</summary>
+  </entry>
   <entry>
     <title>OpenAI Deprecations changed (2026-12-01)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-01-ea7bcd.html"/>
@@ -88,61 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29.html</id>
     <updated>2026-11-29T08:02:01+00:00</updated>
     <summary>On 2026-11-29, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cohere Pricing changed (2026-11-28)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-11-28.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-11-28.html</id>
-    <updated>2026-11-28T08:31:12+00:00</updated>
-    <summary>On 2026-11-28, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Slack Pricing changed (2026-11-28)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-11-28.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-11-28.html</id>
-    <updated>2026-11-28T08:31:12+00:00</updated>
-    <summary>On 2026-11-28, Slack Pricing changed wording from &quot;Contact sales for pricing&quot; to &quot;per user / month, when paying annually&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Pages Limits changed (2026-11-28)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cloudflare-pages-limits-2026-11-28.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cloudflare-pages-limits-2026-11-28.html</id>
-    <updated>2026-11-28T08:31:12+00:00</updated>
-    <summary>On 2026-11-28, Cloudflare Pages Limits changed wording from &quot;Below are limits observed by the Cloudflare Free plan. For more details on removing these &quot; to &quot;The following limits apply to Cloudflare Pages by plan type. For more details on plans, re&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Docker Hub Usage Limits changed (2026-11-27)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-11-27.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-11-27.html</id>
-    <updated>2026-11-27T21:48:03+00:00</updated>
-    <summary>On 2026-11-27, Docker Hub Usage Limits changed wording from &quot;For more details, see Pull usage and limits .&quot; to &quot;For more details, see Pull usage and limits&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cohere Pricing changed (2026-11-27)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-11-27.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-11-27.html</id>
-    <updated>2026-11-27T21:48:03+00:00</updated>
-    <summary>On 2026-11-27, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Mistral AI Pricing changed (2026-11-27)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-11-27.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-11-27.html</id>
-    <updated>2026-11-27T21:48:03+00:00</updated>
-    <summary>On 2026-11-27, Mistral AI Pricing changed wording from &quot;For most tasks and coding: Mistral Medium . For document AI: OCR. For audio and speech int&quot; to &quot;For most tasks and coding: Mistral Large 4 . For document AI: OCR 4.1 . For audio and spee&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing changed (2026-11-27)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-11-27.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-11-27.html</id>
-    <updated>2026-11-27T21:48:03+00:00</updated>
-    <summary>On 2026-11-27, Fly.io Pricing changed wording from &quot;Fly.io bills for the resources you use, with no monthly platform fee. The smallest always-&quot; to &quot;Fly.io bills for the resources you use, with no monthly platform fee. The smallest always-&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Apify Pricing changed (2026-11-27)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-11-27.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-11-27.html</id>
-    <updated>2026-11-27T21:48:03+00:00</updated>
-    <summary>On 2026-11-27, Apify Pricing changed wording from &quot;For a full breakdown of both models, see Actors in Apify Store . If you need advice, pleas&quot; to &quot;For a full breakdown of both models, see Apify Store . If you need advice, please contact &quot;.</summary>
   </entry>
 </feed>
