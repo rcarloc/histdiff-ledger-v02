@@ -1,5 +1,223 @@
 [
   {
+    "slug": "docker-hub-limits",
+    "name": "Docker Hub Usage Limits",
+    "category": "Dev Docs",
+    "url": "https://docs.docker.com/docker-hub/usage/",
+    "file": "changes/docker-hub-limits-2026-12-02.html",
+    "summary": "On 2026-12-02, Docker Hub Usage Limits changed wording from \"For more details, see Pull usage and limits\" to \"For more details, see Pull usage and limits .\".",
+    "timestamp_a": "2026-11-27T21:48:03+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "8d05a9bb7242b943be59c32d1fddec9ea616e18e30ac13b31aeafb54b7ab41b2",
+    "sha256_b": "ca4cc4c8559ad9e10a0ea0862fcc92006b31735acb60a90ff3124e972f61db29",
+    "wayback_a": {
+      "timestamp": "20261116192315",
+      "archive_url": "https://web.archive.org/web/20261116192315id_/https://docs.docker.com/docker-hub/usage/",
+      "cdx_digest": "V2UVBD2UTFXKG26B7FUE5LM7X6VCI6FB"
+    },
+    "wayback_b": null,
+    "word_count_b": 313,
+    "change_ratio": 0.0833,
+    "unified_diff": "--- a\n+++ b\n@@ -15,6 +15,5 @@\n Personal (authenticated) | 200 | Unlimited | Up to 1\n Unauthenticated users | 100 per IPv4 address or IPv6 /64 subnet | Not applicable | Not applicable\n-For more details, see Pull usage and limits\n-.\n+For more details, see Pull usage and limits .\n ## Fair use\n When utilizing the Docker Platform, users should be aware that excessive data"
+  },
+  {
+    "slug": "railway-pricing",
+    "name": "Railway Pricing",
+    "category": "Dev Pricing",
+    "url": "https://railway.com/pricing",
+    "file": "changes/railway-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Railway Pricing changed wording from \"$1 of monthly usage credits, services wake on request\" to \"$5 of monthly usage credits, services wake on request\".",
+    "timestamp_a": "2026-11-29T21:07:41+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "e920fd782fe2c69cbf6927e3744760e1d4013910582f7d15ccce69ba7229ef3c",
+    "sha256_b": "61607d952a6a0c63fbd7c1701a278b85455085f87b20fed34951ea385e02340a",
+    "wayback_a": {
+      "timestamp": "20261129210754",
+      "archive_url": "https://web.archive.org/web/20261129210754id_/https://railway.com/pricing",
+      "cdx_digest": "YHQYLTQCYP4LFQZBOE2X5C5SDV2S6Z5U"
+    },
+    "wayback_b": {
+      "timestamp": "20261201202342",
+      "archive_url": "https://web.archive.org/web/20261201202342id_/https://railway.com/pricing",
+      "cdx_digest": "P6RMJ3ZCRLHFZUYQ3GB4UV3VQTFL4FZP"
+    },
+    "word_count_b": 2011,
+    "change_ratio": 0.0098,
+    "unified_diff": "--- a\n+++ b\n@@ -7,5 +7,5 @@\n Trial: higher limits and $5 in credits for your first30 days\n -\n-$1 of monthly usage credits, services wake on request\n+$5 of monthly usage credits, services wake on request\n -\n Postgres, Redis, MySQL, MongoDB, and more\n@@ -382,5 +382,5 @@\n Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.\n What does the Free plan include?\n-The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.\n+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.\n Do services on the Free plan sleep or spin down?\n Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on."
+  },
+  {
+    "slug": "stripe-upgrades",
+    "name": "Stripe API Upgrades",
+    "category": "Dev Docs",
+    "url": "https://docs.stripe.com/upgrades",
+    "file": "changes/stripe-upgrades-2026-12-02-d34971.html",
+    "summary": "On 2026-12-02, Stripe API Upgrades changed wording from \"intent = client . v1 . payment_intents . retrieve ( 'pi_1DlIVK2eZvKYlo2CW4yj5l2C' , { } , \" to \"intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stri\".",
+    "timestamp_a": "2026-12-02T11:32:42+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "526ace968fe024d34e5fb71846f185994118d9e5b4988c4f033aab5e3c67d0e7",
+    "sha256_b": "d34971f4682be7b6bbc01b8337a8f276bbda8bf58b5470fdf3f2ea653d04febd",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261128063836",
+      "archive_url": "https://web.archive.org/web/20261128063836id_/https://docs.stripe.com/upgrades",
+      "cdx_digest": "MPCMBFOYNFOB7JGJBRIY6XE5K4LSKLVP"
+    },
+    "word_count_b": 1255,
+    "change_ratio": 0.0159,
+    "unified_diff": "--- a\n+++ b\n@@ -78,5 +78,5 @@\n require 'stripe' # Don't put any keys in code. See /keys-best-practices.\n client = Stripe : : StripeClient . new ( 'sk_test_...' )\n-intent = client . v1 . payment_intents . retrieve ( 'pi_1DlIVK2eZvKYlo2CW4yj5l2C' , { } , { stripe_version : '2026-11-18.endive' } , )\n+intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-11-18.endive' } , )\n intent . capture\n Note"
+  },
+  {
+    "slug": "together-pricing",
+    "name": "Together AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.together.ai/pricing",
+    "file": "changes/together-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Together AI Pricing updated 2 lines of page text.",
+    "timestamp_a": "2026-11-26T22:05:44+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "4c85f9ba7501f1732a7921ce329e62adaca3fbf3d83df0a54108b74a3f62b908",
+    "sha256_b": "9f35875df59e23be131a3b1bf7c79499e592f1657b26e9c9394f9cc92b72170f",
+    "wayback_a": {
+      "timestamp": "20261125065612",
+      "archive_url": "https://web.archive.org/web/20261125065612id_/https://www.together.ai/pricing",
+      "cdx_digest": "DXZVZXBK3SIXHJ67UDTY3NV6G3GCJQPA"
+    },
+    "wayback_b": {
+      "timestamp": "20261130065015",
+      "archive_url": "https://web.archive.org/web/20261130065015id_/https://www.together.ai/pricing",
+      "cdx_digest": "XJBF23HHXOUES47P4LRKGETU3NJ6LJNB"
+    },
+    "word_count_b": 1539,
+    "change_ratio": 0.0026,
+    "unified_diff": "--- a\n+++ b\n@@ -339,6 +339,4 @@\n Cartesia Sonic-3\n $65.00\n-Orpheus TTS\n-$15.00\n Kokoro-82M TTS\n $4.00"
+  },
+  {
+    "slug": "groq-pricing",
+    "name": "Groq Pricing",
+    "category": "AI Pricing",
+    "url": "https://groq.com/pricing/",
+    "file": "changes/groq-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Groq Pricing changed wording from \"We pioneered the LPU.\" to \"Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: \".",
+    "timestamp_a": "2026-11-26T05:04:26+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "cbfb4b08c8473930567ef63e1277dc5c1c14d67d807055304c54dd1332e1d22b",
+    "sha256_b": "1482ece959909826593ba86b8ef2b733e1d0b91a654acadaf11f6d8c51b60315",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20260804151728",
+      "archive_url": "https://web.archive.org/web/20260804151728id_/https://groq.com/pricing",
+      "cdx_digest": "D5GQ7H5RMTQJFRU3CYEWXEQUN4GPZGLF"
+    },
+    "word_count_b": 265,
+    "change_ratio": 0.8387,
+    "unified_diff": "--- a\n+++ b\n@@ -1,2 +1,19 @@\n+Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more >\n+Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more > Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more >\n+# Fast, secure, reliable infrastructure for production AI\n+Groq is the inference cloud built for speed, security, and reliability. We invented the LPU, and are expanding with the latest NVIDIA Groq 3 LPX and Vera Rubin systems.\n+Start building Talk to sales\n+-\n+## Fast\n+Built by the company that invented the LPU.\n+-\n+## Secure\n+Designed for security from the ground up and SOC 2 Type II compliant.\n+-\n+## Reliable\n+About 54 MW live across 13 data centers. Capacity you can count on and scale with.\n+-\n+## Flexible\n+Consume how you want, from bare metal to model-as-a-service. From short to long term offtake.\n Every customer served.\n Every product sold.\n@@ -9,7 +26,6 @@\n And inference is becoming the bottleneck.\n Groq was built for this.\n-We pioneered the LPU.\n-Now, with LPX, it works alongside NVIDIA's next-generation GPUs to deliver unparalleled inference capability, reliably, affordably, at scale.\n-Fast or affordable is no longer a tradeoff.\n-We're building hundreds of megawatts of capacity, with many more on the way.\n-Groq makes inference work at scale.\n+We invented the LPU.\n+Fast. Secure. Reliable. No tradeoffs.\n+About 54 MW live across 13 data centers today, and growing with customer demand.\n+Groq is the AI cloud built for speed, security, and reliability."
+  },
+  {
+    "slug": "posthog-pricing",
+    "name": "PostHog Pricing",
+    "category": "Dev Pricing",
+    "url": "https://posthog.com/pricing",
+    "file": "changes/posthog-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, PostHog Pricing changed wording from \"We don't charge extra to store your events or to query them. Here's what you actually get \" to \"We don't charge extra to store your events or to query them. Here's what you actually get \".",
+    "timestamp_a": "2026-12-01T16:46:26+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "81aa20b98edfc50cf6d73ca1f3e9c792693438e3821275a068099fe7608ea196",
+    "sha256_b": "e599cb4267510cd3fbb61d7c33682d60628fa1184c64e18f43a15b9a50c9c610",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261201164655",
+      "archive_url": "https://web.archive.org/web/20261201164655id_/https://posthog.com/pricing",
+      "cdx_digest": "WNV5QFOTTNHFT4P24SPB5GWHAOUQCV6B"
+    },
+    "word_count_b": 2599,
+    "change_ratio": 0.0075,
+    "unified_diff": "--- a\n+++ b\n@@ -175,5 +175,5 @@\n - We don't have loss-leader products that will go up in pricing later or get retired.\n - We aim to match the cheapest competitor at every scale. Tell us if we're not! (Note: This doesn't include your buddy's two-person startup.)\n-- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .\n+- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event , a session recording , or a feature flag .\n - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.\n - We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet."
+  },
+  {
+    "slug": "neon-pricing",
+    "name": "Neon Pricing",
+    "category": "Dev Pricing",
+    "url": "https://neon.tech/pricing",
+    "file": "changes/neon-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Neon Pricing changed wording from \"500 GB per project included then $0.10/GB\" to \"500 GB per project included then $0.09/GB\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "a2f957903fbee1e7ce36804cc736141f07ad03acda913ef607e96af81497a718",
+    "sha256_b": "3f4b957e1950f6f935086bfaa5500c570a6123b6808a7786ab0038f4e78cafde",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20250518053555",
+      "archive_url": "https://web.archive.org/web/20250518053555id_/https://neon.tech/pricing",
+      "cdx_digest": "KPOBMH2NTCBVECYLHW2PIHI6RBJ6VTNX"
+    },
+    "word_count_b": 4322,
+    "change_ratio": 0.0149,
+    "unified_diff": "--- a\n+++ b\n@@ -261,5 +261,5 @@\n -\n -\n-500 GB per project included then $0.10/GB\n+500 GB per project included then $0.09/GB\n -\n -\n@@ -318,5 +318,5 @@\n -\n -\n-500 GB per project included then $0.10/GB\n+500 GB per project included then $0.09/GB\n -\n $0.01 per GB\n@@ -335,5 +335,5 @@\n -\n Multiple options\n-Last updated on November 4, 2026\n+Last updated on December 1, 2026\n ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.\n -\n@@ -460,5 +460,5 @@\n Public network transfer is counted per project, not per account:\n - Free plan: 5 GB per project per month, across up to 100 projects\n-- Launch and Scale: 500 GB per project per month, then $0.10 per GB\n+- Launch and Scale: 500 GB per project per month, then $0.09 per GB\n Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.\n -"
+  },
+  {
+    "slug": "fly-pricing",
+    "name": "Fly.io Pricing",
+    "category": "Dev Pricing",
+    "url": "https://fly.io/docs/about/pricing/",
+    "file": "changes/fly-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Fly.io Pricing changed wording from \"SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl\" to \"SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl\".",
+    "timestamp_a": "2026-11-27T21:48:03+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "28b8433218a084492d056c691dbf49df98169f84a720ed15663466344cdcb753",
+    "sha256_b": "3560ec667cb3aca2c44acc09a070ab90cfdb46dbcfec586f04ce06e91063ec30",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20260917184311",
+      "archive_url": "https://web.archive.org/web/20260917184311id_/https://fly.io/docs/about/pricing/",
+      "cdx_digest": "CSWQXVNPSDLOU7JCZKGCLSYJOF7G2ZB3"
+    },
+    "word_count_b": 3459,
+    "change_ratio": 0.0231,
+    "unified_diff": "--- a\n+++ b\n@@ -18,5 +18,5 @@\n Dedicated IPv4 address | $2/month | Optional. Apps get a shared IPv4 address and IPv6 addresses at no charge\n Static egress IP | $0.005/hour (~$3.60/month) | Optional\n-SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free\n+SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free. Not prorated: you pay the full monthly price for a certificate that exists at any point in the month\n Outbound data to the internet | $0.02/GB in North America and Europe\n $0.04/GB in Asia Pacific, Oceania, and South America\n@@ -129,5 +129,5 @@\n - Single hostname certificates: $0.10/mo\n - Wildcard certificates: $1/mo\n-Every organization's first 10 single hostname certificates are free.\n+Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.\n ### Data transfer pricing\n We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:"
+  },
+  {
+    "slug": "notion-pricing",
+    "name": "Notion Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://www.notion.com/pricing",
+    "file": "changes/notion-pricing-2026-12-02-491cdc.html",
+    "summary": "On 2026-12-02, Notion Pricing changed wording from \"Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meetin\" to \"Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.\".",
+    "timestamp_a": "2026-12-02T11:32:42+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "ea69735e45b7ba7e1d18038c696277a04e3e8a375deb1c88029c37aaa45fe2c8",
+    "sha256_b": "491cdc30523977b0faa9f7e8add558724f7fce648bcec9c43a94e01cdef8c42a",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261202175932",
+      "archive_url": "https://web.archive.org/web/20261202175932id_/https://www.notion.com/pricing",
+      "cdx_digest": "W2GPFKBACL7JLN7P6UPK4INGVLIICZTX"
+    },
+    "word_count_b": 3579,
+    "change_ratio": 0.0103,
+    "unified_diff": "--- a\n+++ b\n@@ -95,5 +95,5 @@\n Workers Beta\n -\n-Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.\n+Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.\n 1,500 Standard credits / month\n -\n@@ -184,5 +184,5 @@\n Granular database permissions\n Notion AI\n-Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.\n+Used for work where Notion picks the model, like Notion Agent on Auto.\n Standard Credits\n Limited Trial"
+  },
+  {
+    "slug": "linear-pricing",
+    "name": "Linear Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://linear.app/pricing",
+    "file": "changes/linear-pricing-2026-12-02.html",
+    "summary": "On 2026-12-02, Linear Pricing added: \"Automations**\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-02T22:10:58+00:00",
+    "sha256_a": "554116ff4bfb1d547cf389ec8dcbf98fb5d422ede5793c52169c918db6337d5a",
+    "sha256_b": "be8e0e041d6c2bfb9ea9a9db151b772928901bd9a6c6b89618043c16143345cf",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261128091741",
+      "archive_url": "https://web.archive.org/web/20261128091741id_/https://linear.app/pricing",
+      "cdx_digest": "D7JVOJF2HKMKEJMFFPVK25LYIEKP6OQZ"
+    },
+    "word_count_b": 650,
+    "change_ratio": 0.0056,
+    "unified_diff": "--- a\n+++ b\n@@ -176,5 +176,5 @@\n Included\n Included\n-Loops**\n+Automations**\n Included\n Included"
+  },
+  {
     "slug": "clerk-pricing",
     "name": "Clerk Pricing",
     "category": "Dev Pricing",

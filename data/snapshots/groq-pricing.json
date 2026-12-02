@@ -2,8 +2,13 @@
   "slug": "groq-pricing",
   "name": "Groq Pricing",
   "url": "https://groq.com/pricing/",
-  "fetched_utc": "2026-11-26T05:04:26+00:00",
-  "sha256": "cbfb4b08c8473930567ef63e1277dc5c1c14d67d807055304c54dd1332e1d22b",
-  "word_count": 94,
-  "text": "Every customer served.\nEvery product sold.\nEvery commit merged.\nEvery agent task completed.\nThat's inference.\nTraining creates the possibility.\nInference creates the value.\nThe more we ask of AI, the more inference it takes.\nAnd inference is becoming the bottleneck.\nGroq was built for this.\nWe pioneered the LPU.\nNow, with LPX, it works alongside NVIDIA's next-generation GPUs to deliver unparalleled inference capability, reliably, affordably, at scale.\nFast or affordable is no longer a tradeoff.\nWe're building hundreds of megawatts of capacity, with many more on the way.\nGroq makes inference work at scale."
+  "fetched_utc": "2026-12-02T22:10:58+00:00",
+  "sha256": "1482ece959909826593ba86b8ef2b733e1d0b91a654acadaf11f6d8c51b60315",
+  "word_count": 265,
+  "wayback": {
+    "timestamp": "20260804151728",
+    "archive_url": "https://web.archive.org/web/20260804151728id_/https://groq.com/pricing",
+    "cdx_digest": "D5GQ7H5RMTQJFRU3CYEWXEQUN4GPZGLF"
+  },
+  "text": "Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more >\nGroq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more > Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more >\n# Fast, secure, reliable infrastructure for production AI\nGroq is the inference cloud built for speed, security, and reliability. We invented the LPU, and are expanding with the latest NVIDIA Groq 3 LPX and Vera Rubin systems.\nStart building Talk to sales\n-\n## Fast\nBuilt by the company that invented the LPU.\n-\n## Secure\nDesigned for security from the ground up and SOC 2 Type II compliant.\n-\n## Reliable\nAbout 54 MW live across 13 data centers. Capacity you can count on and scale with.\n-\n## Flexible\nConsume how you want, from bare metal to model-as-a-service. From short to long term offtake.\nEvery customer served.\nEvery product sold.\nEvery commit merged.\nEvery agent task completed.\nThat's inference.\nTraining creates the possibility.\nInference creates the value.\nThe more we ask of AI, the more inference it takes.\nAnd inference is becoming the bottleneck.\nGroq was built for this.\nWe invented the LPU.\nFast. Secure. Reliable. No tradeoffs.\nAbout 54 MW live across 13 data centers today, and growing with customer demand.\nGroq is the AI cloud built for speed, security, and reliability."
 }

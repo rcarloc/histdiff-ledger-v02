@@ -4,6 +4,244 @@
 
 ## Fresh detected changes
 
+### Docker Hub Usage Limits (2026-11-27 to 2026-12-02)
+- URL: https://docs.docker.com/docker-hub/usage/
+- Receipt: changes/docker-hub-limits-2026-12-02.html
+- Summary: On 2026-12-02, Docker Hub Usage Limits changed wording from "For more details, see Pull usage and limits" to "For more details, see Pull usage and limits .".
+
+```diff
+--- a
++++ b
+@@ -15,6 +15,5 @@
+ Personal (authenticated) | 200 | Unlimited | Up to 1
+ Unauthenticated users | 100 per IPv4 address or IPv6 /64 subnet | Not applicable | Not applicable
+-For more details, see Pull usage and limits
+-.
++For more details, see Pull usage and limits .
+ ## Fair use
+ When utilizing the Docker Platform, users should be aware that excessive data
+```
+
+### Railway Pricing (2026-11-29 to 2026-12-02)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Railway Pricing changed wording from "$1 of monthly usage credits, services wake on request" to "$5 of monthly usage credits, services wake on request".
+
+```diff
+--- a
++++ b
+@@ -7,5 +7,5 @@
+ Trial: higher limits and $5 in credits for your first30 days
+ -
+-$1 of monthly usage credits, services wake on request
++$5 of monthly usage credits, services wake on request
+ -
+ Postgres, Redis, MySQL, MongoDB, and more
+@@ -382,5 +382,5 @@
+ Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
+ What does the Free plan include?
+-The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
++The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
+ Do services on the Free plan sleep or spin down?
+ Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
+```
+
+### Stripe API Upgrades (2026-12-02 to 2026-12-02)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-02-d34971.html
+- Summary: On 2026-12-02, Stripe API Upgrades changed wording from "intent = client . v1 . payment_intents . retrieve ( 'pi_1DlIVK2eZvKYlo2CW4yj5l2C' , { } , " to "intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stri".
+
+```diff
+--- a
++++ b
+@@ -78,5 +78,5 @@
+ require 'stripe' # Don't put any keys in code. See /keys-best-practices.
+ client = Stripe : : StripeClient . new ( 'sk_test_...' )
+-intent = client . v1 . payment_intents . retrieve ( 'pi_1DlIVK2eZvKYlo2CW4yj5l2C' , { } , { stripe_version : '2026-11-18.endive' } , )
++intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-11-18.endive' } , )
+ intent . capture
+ Note
+```
+
+### Together AI Pricing (2026-11-26 to 2026-12-02)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Together AI Pricing updated 2 lines of page text.
+
+```diff
+--- a
++++ b
+@@ -339,6 +339,4 @@
+ Cartesia Sonic-3
+ $65.00
+-Orpheus TTS
+-$15.00
+ Kokoro-82M TTS
+ $4.00
+```
+
+### Groq Pricing (2026-11-26 to 2026-12-02)
+- URL: https://groq.com/pricing/
+- Receipt: changes/groq-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Groq Pricing changed wording from "We pioneered the LPU." to "Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: ".
+
+```diff
+--- a
++++ b
+@@ -1,2 +1,19 @@
++Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more >
++Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more > Q3 2026: Groq concludes $1 billion Series A to expand the world's leading AI inference cloud Read more > Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more >
++# Fast, secure, reliable infrastructure for production AI
++Groq is the inference cloud built for speed, security, and reliability. We invented the LPU, and are expanding with the latest NVIDIA Groq 3 LPX and Vera Rubin systems.
++Start building Talk to sales
++-
++## Fast
++Built by the company that invented the LPU.
++-
++## Secure
++Designed for security from the ground up and SOC 2 Type II compliant.
++-
++## Reliable
++About 54 MW live across 13 data centers. Capacity you can count on and scale with.
++-
++## Flexible
++Consume how you want, from bare metal to model-as-a-service. From short to long term offtake.
+ Every customer served.
+ Every product sold.
+@@ -9,7 +26,6 @@
+ And inference is becoming the bottleneck.
+ Groq was built for this.
+-We pioneered the LPU.
+-Now, with LPX, it works alongside NVIDIA's next-generation GPUs to deliver unparalleled inference capability, reliably, affordably, at scale.
+-Fast or affordable is no longer a tradeoff.
+-We're building hundreds of megawatts of capacity, with many more on the way.
+-Groq makes inference work at scale.
++We invented the LPU.
++Fast. Secure. Reliable. No tradeoffs.
++About 54 MW live across 13 data centers today, and growing with customer demand.
++Groq is the AI cloud built for speed, security, and reliability.
+```
+
+### PostHog Pricing (2026-12-01 to 2026-12-02)
+- URL: https://posthog.com/pricing
+- Receipt: changes/posthog-pricing-2026-12-02.html
+- Summary: On 2026-12-02, PostHog Pricing changed wording from "We don't charge extra to store your events or to query them. Here's what you actually get " to "We don't charge extra to store your events or to query them. Here's what you actually get ".
+
+```diff
+--- a
++++ b
+@@ -175,5 +175,5 @@
+ - We don't have loss-leader products that will go up in pricing later or get retired.
+ - We aim to match the cheapest competitor at every scale. Tell us if we're not! (Note: This doesn't include your buddy's two-person startup.)
+-- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
++- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event , a session recording , or a feature flag .
+ - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
+ - We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
+```
+
+### Neon Pricing (2026-11-26 to 2026-12-02)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Neon Pricing changed wording from "500 GB per project included then $0.10/GB" to "500 GB per project included then $0.09/GB".
+
+```diff
+--- a
++++ b
+@@ -261,5 +261,5 @@
+ -
+ -
+-500 GB per project included then $0.10/GB
++500 GB per project included then $0.09/GB
+ -
+ -
+@@ -318,5 +318,5 @@
+ -
+ -
+-500 GB per project included then $0.10/GB
++500 GB per project included then $0.09/GB
+ -
+ $0.01 per GB
+@@ -335,5 +335,5 @@
+ -
+ Multiple options
+-Last updated on November 4, 2026
++Last updated on December 1, 2026
+ ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
+ -
+@@ -460,5 +460,5 @@
+ Public network transfer is counted per project, not per account:
+ - Free plan: 5 GB per project per month, across up to 100 projects
+-- Launch and Scale: 500 GB per project per month, then $0.10 per GB
++- Launch and Scale: 500 GB per project per month, then $0.09 per GB
+ Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
+ -
+```
+
+### Fly.io Pricing (2026-11-27 to 2026-12-02)
+- URL: https://fly.io/docs/about/pricing/
+- Receipt: changes/fly-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Fly.io Pricing changed wording from "SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl" to "SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl".
+
+```diff
+--- a
++++ b
+@@ -18,5 +18,5 @@
+ Dedicated IPv4 address | $2/month | Optional. Apps get a shared IPv4 address and IPv6 addresses at no charge
+ Static egress IP | $0.005/hour (~$3.60/month) | Optional
+-SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free
++SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free. Not prorated: you pay the full monthly price for a certificate that exists at any point in the month
+ Outbound data to the internet | $0.02/GB in North America and Europe
+ $0.04/GB in Asia Pacific, Oceania, and South America
+@@ -129,5 +129,5 @@
+ - Single hostname certificates: $0.10/mo
+ - Wildcard certificates: $1/mo
+-Every organization's first 10 single hostname certificates are free.
++Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.
+ ### Data transfer pricing
+ We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:
+```
+
+### Notion Pricing (2026-12-02 to 2026-12-02)
+- URL: https://www.notion.com/pricing
+- Receipt: changes/notion-pricing-2026-12-02-491cdc.html
+- Summary: On 2026-12-02, Notion Pricing changed wording from "Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meetin" to "Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.".
+
+```diff
+--- a
++++ b
+@@ -95,5 +95,5 @@
+ Workers Beta
+ -
+-Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
++Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.
+ 1,500 Standard credits / month
+ -
+@@ -184,5 +184,5 @@
+ Granular database permissions
+ Notion AI
+-Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
++Used for work where Notion picks the model, like Notion Agent on Auto.
+ Standard Credits
+ Limited Trial
+```
+
+### Linear Pricing (2026-11-26 to 2026-12-02)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-02.html
+- Summary: On 2026-12-02, Linear Pricing added: "Automations**".
+
+```diff
+--- a
++++ b
+@@ -176,5 +176,5 @@
+ Included
+ Included
+-Loops**
++Automations**
+ Included
+ Included
+```
+
 ### Clerk Pricing (2026-11-26 to 2026-12-02)
 - URL: https://clerk.com/pricing
 - Receipt: changes/clerk-pricing-2026-12-02.html
@@ -145,315 +383,6 @@
 +Learn more→
  Do you offer student discounts?
  The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you'll be able to add more guests, have access to more version history, and upload larger files.
-```
-
-### Figma Pricing (2026-11-26 to 2026-12-02)
-- URL: https://www.figma.com/pricing/
-- Receipt: changes/figma-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Figma Pricing added: "Check designs".
-
-```diff
---- a
-+++ b
-@@ -249,4 +249,6 @@
- Approved libraries
- Designate admin-recommended libraries at the workspace or organization level.
-+Check designs
-+Quickly find and fix inconsistencies with your design system with one click.
- Default libraries by workspace
- Enable libraries by default for all files in the workspace.
-```
-
-### Vercel Limits (2026-12-01 to 2026-12-02)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-02.html
-- Summary: On 2026-12-02, Vercel Limits added: "Rate limit headers".
-
-```diff
---- a
-+++ b
-@@ -22,4 +22,5 @@
- - Reserved variables
- - Rate limits
-+- Rate limit headers
- - Rate limit examples
- - Domain deletion
-@@ -126,4 +127,13 @@
- - team - Rate limit applies to the team.
- - project - Rate limit applies to an individual project.
-+### Rate limit headers
-+When the Vercel REST API checks a rate limit for your request, the response includes three headers. On HTTP 429 , the API also sends Retry-After . Check that a header is present before you read it.
-+This table describes the headers for the limits in the rate limits table.
-+Header | Unit | Example | Description
-+X-RateLimit-Limit | Requests (integer) | 60 | Maximum number of requests you can make in the current window.
-+X-RateLimit-Remaining | Requests (integer) | 59 | Number of requests left in the current window after this request.
-+X-RateLimit-Reset | Unix timestamp in seconds (integer) | 1735689660 | Time when the rate limit window resets.
-+Retry-After | Seconds (integer) | 60 | Wait this many seconds before you retry the request. The API sends this header only on HTTP 429 responses.
-+Dynamic quotas send the same header names. X-RateLimit-Limit is the current allowed rate per minute as a whole number, in the unit of that quota. X-RateLimit-Remaining is the remaining allowance as a whole number, in the same unit. X-RateLimit-Reset is the Unix timestamp in seconds when the allowance is full again. On HTTP 429 , Retry-After is the number of seconds until a request of the same size fits.
- ### Rate limit examples
- Below are six examples that provide further information on how rate limits work.
-```
-
-### GitHub Copilot Plans (2026-11-26 to 2026-12-02)
-- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
-- Receipt: changes/github-copilot-plans-2026-12-02.html
-- Summary: On 2026-12-02, GitHub Copilot Plans removed: "Claude Opus 4.8 (fast mode) (preview)".
-
-```diff
---- a
-+++ b
-@@ -77,5 +77,4 @@
- Claude Haiku 5.5
- Claude Opus 4.8
--Claude Opus 4.8 (fast mode) (preview)
- Claude Opus 5.5
- Claude Fable 5 2
-@@ -169,5 +168,4 @@
- Claude Haiku 5.5
- Claude Opus 4.8
--Claude Opus 4.8 (fast mode) (preview)
- Claude Opus 5.5
- Claude Fable 5 2
-```
-
-### OpenAI Deprecations (2026-12-01 to 2026-12-01)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-01-ea7bcd.html
-- Summary: On 2026-12-01, OpenAI Deprecations changed wording from "Dec 1, 2026 | gpt-image-1-mini | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flar" to "Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026".
-
-```diff
---- a
-+++ b
-@@ -13,13 +13,10 @@
- ## Upcoming deprecations
- Shutdown date | Affected model | Status | Recommended replacement | Notice date
--Dec 1, 2026 | gpt-image-1-mini | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
--Dec 1, 2026 | gpt-image-1.5 , gpt-image-1.5-2025-12-16 | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
--Dec 1, 2026 | chatgpt-image-latest | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
--Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.1-sol | Jun 11, 2026
-+Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026
- Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | Deprecated | gpt-6.1-terra | Jun 11, 2026
- Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | Deprecated | gpt-6-luna | Jun 11, 2026
--Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
--Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.1-sol | Jun 11, 2026
--Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.1-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
-+Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
-+Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.2-sol | Jun 11, 2026
-+Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
- Jan 6, 2027 | tts-1 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
- Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
-@@ -44,7 +41,7 @@
- Feb 26, 2027 | gpt-4o-mini-transcribe , gpt-4o-mini-transcribe-2025-12-15 | Deprecated | gpt-live-transcribe or gpt-transcribe | Aug 26, 2026
- Feb 26, 2027 | gpt-4o-transcribe-diarize | Deprecated | gpt-live-transcribe or gpt-transcribe | Aug 26, 2026
--Apr 1, 2027 | gpt-5.3-codex | Deprecated | gpt-6-sol | Oct 1, 2026
-+Apr 1, 2027 | gpt-5.3-codex | Deprecated | gpt-6.2-sol | Oct 1, 2026
- Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026
--Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6-sol | Oct 1, 2026
-+Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026
- Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.
- For speech migrations, see the Realtime API guide and the transcription guide .
-@@ -77,4 +74,7 @@
- ## Past deprecations
- Shutdown date | Affected model or feature | Listed replacement | Notice date
-+Dec 1, 2026 | gpt-image-1-mini | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
-+Dec 1, 2026 | gpt-image-1.5 , gpt-image-1.5-2025-12-16 | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
-+Dec 1, 2026 | chatgpt-image-latest | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
- Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2026
- Nov 30, 2026 | Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows | Promptfoo . Fine-tuning | Jun 3, 2026
-@@ -120,6 +120,6 @@
- Jul 23, 2026 | o4-mini-deep-research-2025-06-26 , o4-mini-deep-research | gpt-5.6-sol | Apr 22, 2026
- Jul 23, 2026 | gpt-5.2-codex | gpt-5.6-sol | Apr 22, 2026
--May 12, 2026 | dall-e-2 | gpt-image-2 , gpt-image-1 , or gpt-image-1-mini | Nov 14, 2025
--May 12, 2026 | dall-e-3 | gpt-image-2 , gpt-image-1 , or gpt-image-1-mini | Nov 14, 2025
-+May 12, 2026 | dall-e-2 | Image generation guide | Nov 14, 2025
-+May 12, 2026 | dall-e-3 | Image generation guide | Nov 14, 2025
- May 12, 2026 | OpenAI-Beta: realtime=v1 | Realtime API migration guide | Sep 15, 2025
- May 7, 2026 | gpt-4o-realtime-preview | gpt-realtime-1.5 | Sep 15, 2025
-```
-
-### PostHog Pricing (2026-12-01 to 2026-12-01)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-01-81aa20.html
-- Summary: On 2026-12-01, PostHog Pricing changed wording from "Add a product 12 more" to "Add a product 13 more".
-
-```diff
---- a
-+++ b
-@@ -148,5 +148,5 @@
- PostHog AI
- $0
--Add a product 12 more
-+Add a product 13 more
- Platform packages $0
- See all products and per-unit rates
-```
-
-### Notion Pricing (2026-11-26 to 2026-12-01)
-- URL: https://www.notion.com/pricing
-- Receipt: changes/notion-pricing-2026-12-01.html
-- Summary: On 2026-12-01, Notion Pricing changed wording from "AI Meeting Notes" to "Notion Notetaker".
-
-```diff
---- a
-+++ b
-@@ -72,5 +72,5 @@
- -
- Automate your meeting notes and follow-ups, no bot needed
--AI Meeting Notes
-+Notion Notetaker
- -
- Search across connected apps like Slack, Github & more
-@@ -197,5 +197,5 @@
- Notion Agent (chat, generate, autofill, translate)
- Automatically transcribes your meetings, along with a helpful summary.
--Meeting notes
-+Notetaker
- Reusable instructions for agents, shared with your teams.
- Skills library
-@@ -313,5 +313,5 @@
- Custom data retention settings
- Admins can auto-delete AI meeting transcripts on a customizable schedule to meet your data retention policies.
--AI Meeting Notes transcript deletion
-+Notetaker transcript deletion
- Support
- We're always around to help. Just click the ( ? ) button at the bottom left on desktop, or tap "Help & support" if you're on mobile.
-```
-
-### Vercel Limits (2026-11-26 to 2026-12-01)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-01.html
-- Summary: On 2026-12-01, Vercel Limits added: "Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby |".
-
-```diff
---- a
-+++ b
-@@ -516,4 +516,7 @@
- Drive filesystem reads per minute for Pro plan. Each read starts a drive cell. | api-drives-fs-read-pro | 30 | 60 | owner
- Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell. | api-drives-fs-read-enterprise | 60 | 60 | owner
-+Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby | 60 | 60 | owner
-+Drive filesystem writes per minute for Pro plan. A drive takes one write at a time. | api-drives-fs-write-pro | 300 | 60 | owner
-+Drive filesystem writes per minute for Enterprise plan. A drive takes one write at a time. | api-drives-fs-write-enterprise | 600 | 60 | owner
- Drive and drive snapshot deletions per second. | api-drives-control-plane-delete | 20 | 1 | owner
- Sandbox, snapshot and drive deletions per second. | api-sandboxes-control-plane-delete | 20 | 1 | owner
-```
-
-### Tailscale Pricing (2026-11-26 to 2026-12-01)
-- URL: https://tailscale.com/pricing
-- Receipt: changes/tailscale-pricing-2026-12-01.html
-- Summary: On 2026-12-01, Tailscale Pricing changed wording from "Add users and devices." to "Add users and devices.".
-
-```diff
---- a
-+++ b
-@@ -212,16 +212,24 @@
- For 14 days, you have access to the full Enterprise experience, including all Enterprise features and no limits on users, devices, or usage.
- You can use this time to:
--- Add users and devices.
--- Configure your tailnet.
--- Try advanced networking and security features.
--- Evaluate Tailscale with your team before choosing the plan that fits your needs.
-+-
-+Add users and devices.
-+-
-+Configure your tailnet.
-+-
-+Try advanced networking and security features.
-+-
-+Evaluate Tailscale with your team before choosing the plan that fits your needs.
- You can choose a plan at any time during or after the trial from the Plans page.
- What happens when the trial ends?
- If you haven't selected a plan after 14 days, your existing tailnet keeps working. Existing users and devices remain connected, and you can continue using your network.
- Until you choose a plan, however, some changes are restricted. These changes include, but are not limited to:
--- New users and devices cannot become active.
--- Pending users and devices cannot be approved.
--- New auth keys cannot be created.
--- Some device configuration and tailnet settings cannot be changed.
-+-
-+New users and devices cannot become active.
-+-
-+Pending users and devices cannot be approved.
-+-
-+New auth keys cannot be created.
-+-
-+Some device configuration and tailnet settings cannot be changed.
- You can still view your configuration, remove users or devices, update Tailscale clients, and make security-related changes.
- Choosing a plan restores full access to tailnet changes. Any users or devices that joined while your trial was inactive will remain pending until an administrator approves them.
-```
-
-### OpenAI Deprecations (2026-11-26 to 2026-12-01)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-01.html
-- Summary: On 2026-12-01, OpenAI Deprecations changed wording from "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content " to "Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2".
-
-```diff
---- a
-+++ b
-@@ -51,7 +51,4 @@
- ## Feature and endpoint deprecations
- Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
--Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content into your application code. Migration guide | Jun 3, 2026
--Nov 30, 2026 | Evals dashboard, API, and graders for eval workflows | Read-only | Migrate to Promptfoo . For fine-tuning graders, see the fine-tuning timeline . | Jun 3, 2026
--Nov 30, 2026 | Agent Builder | Deprecated | Agents SDK or ChatGPT Workspace Agents. Migration guide . ChatKit remains available. | Jun 3, 2026
- Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline . | May 7, 2026
- Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
-@@ -80,4 +77,7 @@
- ## Past deprecations
- Shutdown date | Affected model or feature | Listed replacement | Notice date
-+Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2026
-+Nov 30, 2026 | Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows | Promptfoo . Fine-tuning | Jun 3, 2026
-+Nov 30, 2026 | Agent Builder | Agents SDK or ChatGPT Workspace Agents | Jun 3, 2026
- Oct 23, 2026 | gpt-3.5-turbo-0125 , gpt-3.5-turbo , gpt-3.5-turbo-completions | gpt-5.6-terra | Apr 22, 2026
- Oct 23, 2026 | gpt-4-0613 , gpt-4 , gpt-4-0613-completions , gpt-4-completions | gpt-5.6-sol | Apr 22, 2026
-```
-
-### Anthropic Release Notes (2026-11-26 to 2026-12-01)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-01.html
-- Summary: On 2026-12-01, Anthropic Release Notes changed wording from "You can now create personal keys and service account keys in the Claude Console. They act " to "November 30, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,11 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### November 30, 2026
-+- The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .
-+- We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .
-+- The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_ , and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects' IDs. See The new projects experience .
-+- We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .
-+- In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics ). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired .
-+- If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.
- ### November 23, 2026
- - A fix is live for an undercount of web searches in the List User Activity Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. endpoint of the Claude Enterprise Analytics API . The top-level web_search_count did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from Chat and Cowork unified .
-@@ -47,4 +54,6 @@
- - Text generated by Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, and Claude Haiku 4.5 carries Anthropic's text watermark on supported platforms. How Claude marks AI-generated content lists those platforms. If a request to one of these models sets temperature , top_p , or top_k to a non-default value, the text might not carry the watermark. See Text watermark .
- - We've added two event types to organization webhooks , which are in beta. We send external_key.failed when your key management service keeps refusing a customer-managed encryption key, and external_key.recovered when the key works again.
-+### November 13, 2026
-+- The Compliance API Activity Feed no longer records activities that belong to a member's account for every member. It records them only when the member's email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.
- ### November 12, 2026
- - We've launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.
-@@ -168,5 +177,5 @@
- ### August 27, 2026
- - In Python SDK 1.2.0, TypeScript SDK 0.122.0, Go SDK 1.68.0, Java SDK 2.59.0, Ruby SDK 1.67.0, and C# SDK 12.44.0, client.beta.files and client.beta.skills no longer send the files-api-2025-04-14 and skills-2025-10-02 beta headers and return the same shapes as client.files and client.skills . With this change, client.beta.skills.delete() deletes a Skill together with all of its versions, and the beta Messages type BetaSkill (the container Skill reference) is renamed BetaContainerSkill . Requests that still send the beta headers keep receiving the beta shapes. See Migrate from files-api-2025-04-14 and Migrate from skills-2025-10-02 .
--- You can now create personal keys and service account keys in the Claude Console. They act as you or as a service account , with the same permissions, and stop working when the linked account is removed from an organization. This lets organization admins more easily track usage for each account, and ensure key usage is legitimate. These API keys can be scoped to a specific workspace or work on admin endpoints and across any workspace the account has access to. Workspace API keys remain supported as a legacy option. See API keys in Authentication for more information.
-+- You can now create personal keys and service account keys in the Claude Console. They act as you or as a service account , with that account's permissions. They stop working when you leave the organization or the service account is archived. These keys let organization admins more easily track usage for each account and ensure key usage is legitimate. You can scope one of these keys to a single workspace or to the organization. A key scoped to the organization works on admin endpoints and in any workspace where its account is a member and can use the API. Workspace API keys remain supported as a legacy option. See Key types on the Developer API keys page.
- ### August 26, 2026
- - The Compliance API session endpoints are out of beta for Cowork and Claude Code sessions. See Retrieve session transcripts .
-@@ -192,5 +201,5 @@
- ### August 11, 2026
- - The Compliance API now returns transcripts of Cowork and Claude Code sessions that run on your users' machines, in beta for Claude Enterprise organizations. GET /v1/compliance/apps/sessions/local lists sessions across your organization, GET /v1/compliance/apps/sessions/local/{session_id} retrieves one session's metadata, and GET /v1/compliance/apps/sessions/local/{session_id}/messages returns its transcript, all with your existing Compliance Access Key and the read:compliance_user_data scope. See Sessions on users' machines .
--- We've added the anthropic-workspace-id response header to the Claude API. It carries the wrkspc_ -prefixed ID of the workspace that the request's API key or access token resolved to, including your organization's Default Workspace. See Identify the workspace behind an API response .
-+- We've added the anthropic-workspace-id response header to the Claude API. It carries the wrkspc_ -prefixed ID of the workspace that the request's API key or access token resolved to, including your organization's default workspace. See Identify the workspace behind an API response .
- ### August 10, 2026
- - The introductory pricing for Claude Sonnet 5 ($2 / $10 USD per MTok) is now the standard price: the previously scheduled increase to $3 / $15 USD per MTok on September 1, 2026, will not occur. See Pricing .
-@@ -231,5 +240,5 @@
- - We've expanded the Access Transparency documentation of cmek_preserve events with a filter example, an example event payload, and two preservation reason codes ( policy_violation_investigation , csae_report ). The documentation now also clarifies that a preservation event is written whether the preservation was initiated by a human reviewer or an automated safety pipeline. See CMEK content preservation .
- ### July 8, 2026
--- You can now set an expiration when you create an API key or an Admin API key in the Claude Console . Choose a preset, a custom duration, or Never . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key's expiration in the expires_at Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. field. See Key expiration in Authentication .
-+- You can now set an expiration when you create an API key or an Admin API key. You create them on the Claude Console's API keys and Admin keys pages. Choose a preset, a custom duration, or Never . For keys with a lifetime of at least 7 days, Anthropic emails the creator before expiration. Existing keys are unaffected. The Admin API reports each key's expiration in the expires_at field of List API Keys Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. . See Key expiration in the Developer API keys guide.
- ### July 2, 2026
- - We've added the agent-memory-2026-07-22 beta header, which changes how listing memories ( GET /v1/memory_stores/{memory_store_id}/memories ) behaves: results are returned in a stable, server-defined order and the order_by and order parameters are ignored; depth accepts only 0 , 1 , or being omitted (other values return a 400 error); and path_prefix must end with / and matches whole path segments instead of a substring. Page cursors issued without the header aren't valid with it, so restart from the first page when you adopt it. On memory store endpoints, agent-memory-2026-07-22 replaces managed-agents-2026-04-01 ; sending both returns a 400 error. On July 22, 2026, the managed-agents-2026-04-01 header adopts the same list behavior. See Beta headers .
 ```
 
 

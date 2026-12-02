@@ -4,7 +4,77 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-12-02T11:32:42+00:00</updated>
+  <updated>2026-12-02T22:10:58+00:00</updated>
+  <entry>
+    <title>Docker Hub Usage Limits changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Docker Hub Usage Limits changed wording from &quot;For more details, see Pull usage and limits&quot; to &quot;For more details, see Pull usage and limits .&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Railway Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Railway Pricing changed wording from &quot;$1 of monthly usage credits, services wake on request&quot; to &quot;$5 of monthly usage credits, services wake on request&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe API Upgrades changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02-d34971.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02-d34971.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Stripe API Upgrades changed wording from &quot;intent = client . v1 . payment_intents . retrieve ( &#x27;pi_1DlIVK2eZvKYlo2CW4yj5l2C&#x27; , { } , &quot; to &quot;intent = client . v1 . payment_intents . retrieve ( &#x27;{{PAYMENT_INTENT_ID}}&#x27; , { } , { stri&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Together AI Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Together AI Pricing updated 2 lines of page text.</summary>
+  </entry>
+  <entry>
+    <title>Groq Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/groq-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/groq-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Groq Pricing changed wording from &quot;We pioneered the LPU.&quot; to &quot;Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more &gt; Q3 2026: &quot;.</summary>
+  </entry>
+  <entry>
+    <title>PostHog Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, PostHog Pricing changed wording from &quot;We don&#x27;t charge extra to store your events or to query them. Here&#x27;s what you actually get &quot; to &quot;We don&#x27;t charge extra to store your events or to query them. Here&#x27;s what you actually get &quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/neon-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/neon-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Neon Pricing changed wording from &quot;500 GB per project included then $0.10/GB&quot; to &quot;500 GB per project included then $0.09/GB&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Fly.io Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Fly.io Pricing changed wording from &quot;SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl&quot; to &quot;SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Notion Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02-491cdc.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02-491cdc.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Notion Pricing changed wording from &quot;Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meetin&quot; to &quot;Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing changed (2026-12-02)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-02.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, Linear Pricing added: &quot;Automations**&quot;.</summary>
+  </entry>
   <entry>
     <title>Clerk Pricing changed (2026-12-02)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-12-02.html"/>
@@ -74,75 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-01-81aa20.html</id>
     <updated>2026-12-01T16:46:26+00:00</updated>
     <summary>On 2026-12-01, PostHog Pricing changed wording from &quot;Add a product 12 more&quot; to &quot;Add a product 13 more&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Notion Pricing changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-01.html</id>
-    <updated>2026-12-01T16:46:26+00:00</updated>
-    <summary>On 2026-12-01, Notion Pricing changed wording from &quot;AI Meeting Notes&quot; to &quot;Notion Notetaker&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-01.html</id>
-    <updated>2026-12-01T16:46:26+00:00</updated>
-    <summary>On 2026-12-01, Vercel Limits added: &quot;Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby |&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Tailscale Pricing changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/tailscale-pricing-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/tailscale-pricing-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, Tailscale Pricing changed wording from &quot;Add users and devices.&quot; to &quot;Add users and devices.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, OpenAI Deprecations changed wording from &quot;Nov 30, 2026 | /v1/prompts and reusable prompt objects | Deprecated | Move prompt content &quot; to &quot;Nov 30, 2026 | /v1/prompts and reusable prompt objects | Move prompts into code | Jun 3, 2&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, Anthropic Release Notes changed wording from &quot;You can now create personal keys and service account keys in the Claude Console. They act &quot; to &quot;November 30, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>PostHog Pricing changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, PostHog Pricing changed wording from &quot;We have an open source product too. It is MIT licensed if you want to use it in a big orga&quot; to &quot;We have an open source product too. It is MIT licensed if you want to use it in a big orga&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Apify Pricing changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/apify-pricing-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, Apify Pricing changed wording from &quot;We&#x27;re live on x402&quot; to &quot;x402, MPP, and card payments&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Pricing changed (2026-12-01)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-pricing-2026-12-01.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-pricing-2026-12-01.html</id>
-    <updated>2026-12-01T03:31:08+00:00</updated>
-    <summary>On 2026-12-01, Anthropic Pricing changed wording from &quot;US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.&quot; to &quot;Claude for Google Workspace (beta)&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing changed (2026-11-29)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29-e920fd.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29-e920fd.html</id>
-    <updated>2026-11-29T21:07:41+00:00</updated>
-    <summary>On 2026-11-29, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing changed (2026-11-29)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-11-29.html</id>
-    <updated>2026-11-29T08:02:01+00:00</updated>
-    <summary>On 2026-11-29, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
   </entry>
 </feed>
