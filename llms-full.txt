@@ -4,6 +4,176 @@
 
 ## Fresh detected changes
 
+### Stripe API Upgrades (2026-12-02 to 2026-12-03)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-03.html
+- Summary: On 2026-12-03, Stripe API Upgrades changed wording from "Review each event destination that receives snapshot events, including webhook endpoints a" to "We recommend using thin events instead of snapshot events for your event destinations. Thi".
+
+```diff
+--- a
++++ b
+@@ -86,34 +86,171 @@
+ View your API requests in the Overview tab of Workbench .
+ ## Update your event destinations
+-Review each event destination that receives snapshot events, including webhook endpoints and cloud destinations for Amazon EventBridge and Azure Event Grid. For snapshot events, the destination's snapshot_api_version property controls the API version used to render the event payload. This setting is independent of the API version used by your server-side SDK. Thin event payloads are unversioned.
+-You can set snapshot_api_version only when you create an event destination. To use a different API version, create and test a destination configured with that version before deleting the existing destination. If both destinations are active during the migration, your event handler must be idempotent because Stripe delivers subscribed events to both destinations.
+-## Update your webhook endpoints
+-To upgrade your webhook endpoints, you need to verify incoming webhook signatures and allow traffic from Stripe public IP addresses . You also need to create new endpoints, redirect traffic to them, then disable the old endpoints.
+-Create new disabled webhook endpoints
+-Create a new webhook endpoint with the following parameters:
+-- url : the same URL as your original webhook endpoint, but add a query parameter to distinguish between events sent to the two different endpoints. For example https://example.com/webhooks?version=2024-04-10 .
+-- enabled_events : the same events as your original webhook endpoint.
+-- api_version : the API version you want to upgrade to. If you're upgrading to the latest API version, you can use the Dashboard or the API to create the endpoint. For other versions, use the API to set a specific version.
+-After you create the new webhook endpoint, disable it. You'll re-enable it in the next step.
+-Update your webhook code to ignore events sent to the new endpoint
+-Update your event processing code:
+-- If the query parameter is for the older API version, process it as usual.
+-- If the query parameter is for the newer API version, ignore the event and return a 200 response to prevent delivery retries.
+-Next, enable the new webhook endpoint that you created in the previous step. At this point every event is sent twice: once with the old API version and once with the new one.
+-Update your webhook code to process events for the new endpoints
+-Update your event processing code:
+-- If the query parameter is for the older version, ignore the event. We recommend returning a 400 status to let Stripe automatically retry the event. This ensures that if you need to revert, events are re-sent to the older webhook endpoint.
+-- If the query parameter is for the new version, process it.
+-Monitor your webhook endpoints
+-Monitor traffic to the new webhook endpoints to confirm that they process events correctly.
+-If events aren't being correctly handled by your new code, try the following:
+-- Revert to the earlier version of your code.
+-- Temporarily disable the new webhook endpoint.
+-- Process the failed events (if you returned a 400 status as described in the previous step, Stripe automatically resends all the events).
+-- Investigate and fix the issue.
+-- Enable the new webhook endpoint and resume monitoring.
+-Disable the old webhook endpoint
+-After the upgrade is successful, disable the old webhook endpoint to stop your server from returning 400 status. If you don't disable it, this might cause issues with integrations that rely on a 200 response.
+-After you disable the old webhook endpoint, Stripe won't re-deliver events that returned a 400 .
++We recommend using thin events instead of snapshot events for your event destinations. Thin event payloads don't change across API versions. If you're already using thin events, you don't need to update your event destinations for this or future upgrades. If you're not using thin events, migrate during this upgrade. Only keep snapshot events if your integration needs a point-in-time view of the object or needs to see which fields changed without making another API call.
++-
++If you don't have any event destinations : Create thin event destinations instead of snapshot webhook endpoints. Follow Set up events . You don't need to follow the migration steps.
++-
++If you have event destinations that receive snapshot events : Migrate from snapshot events to thin events. Follow the steps in the Thin events tab as part of your upgrade process, and see the migration guide for additional details and troubleshooting. You create a thin event destination and run it in parallel with your existing destination. Test your thin event handler in shadow mode (logging actions without changing data) so you can switch without disrupting production.
++Before you switch, confirm that each event type your handler uses has a thin event equivalent of a snapshot event . For each thin event, your handler makes an API call to fetch the related object. The object reflects its latest state, not its state when the event occurred. The API call uses the API version that your SDK sets, so the object matches the rest of your integration.
++Thin events
++Snapshot events
++Thin events provide a lightweight, version-stable alternative to snapshot events. Instead of receiving full resource objects in webhook payloads, you receive compact notifications and fetch the details you need. The thin event notification payload and destination configuration remain stable across API version upgrades, so you don't need to update your event destinations when you upgrade. Resources and events that you fetch from the API still follow standard API versioning behavior .
++### Before you begin
++Make sure you have:
++- Access to your webhook endpoint code to add a new route
++- Permission to create event destinations in your Stripe Dashboard or with the API. Use a restricted API key with Write access to event destinations and Read access to the relevant resources rather than your secret key.
++- Access to a sandbox to validate the migration before touching production
++- Monitoring and logging to compare behavior between handlers
++- Signature verification configured for your new endpoint, and your server configured to only accept requests from Stripe's IP addresses
++Warning
++Complete this entire migration process in a sandbox before attempting it in live mode.
++### Add a thin webhook route
++Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.
++const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY , {
++apiVersion : '2026-09-30.endive' , } ) ; const app = express ( ) ; // New thin event endpoint
++app . post ( '/webhook/thin' ,
++express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; try { // Verify the signature and parse the thin event notification const thinNotification = client . parseEventNotification (
++req . body ,
++sig ,
++thinWebhookSecret , ) ;
++console . log ( ` Verified thin event: ${ thinNotification . id } ` ) ; // For now, just acknowledge receipt
++res . sendStatus ( 200 ) ; } catch ( err ) {
++console . log ( ` Webhook Error: ${ err . message } ` ) ;
++res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
++app . listen ( 3000 , ( ) => console . log ( 'Running on port 3000' ) ) ;
++Deploy this change and verify that the endpoint is accessible.
++### Create a thin event destination
++In the Stripe Dashboard or API, create a new event destination configured for thin events.
++Use the Dashboard
++Use the API
++- Go to Developers > Webhooks .
++- Click Add destination .
++- Under Payload style , select Thin .
++- Subscribe to the same event types your snapshot destination uses, but with the v1. prefix:
++- customer.created → v1.customer.created
++- payment_intent.succeeded → v1.payment_intent.succeeded
++- invoice.paid → v1.invoice.paid
++- Enter your new endpoint URL (for example, https://example.com/webhook/thin )
+```
+
+### Together AI Pricing (2026-12-02 to 2026-12-03)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-03.html
+- Summary: On 2026-12-03, Together AI Pricing added: "$0.10 (cached)".
+
+```diff
+--- a
++++ b
+@@ -83,4 +83,9 @@
+ (cached)
+ $2.50
++Step 5
++$1.00
++$0.10
++(cached)
++$2.70
+ GLM-5.3-Flash
+ $0.15
+@@ -186,4 +191,8 @@
+ $0.042 (cached)
+ $2.50
++Step 5
++$1.00
++$0.10 (cached)
++$2.70
+ GLM-5.3-Flash
+ $0.15
+```
+
+### PostHog Pricing (2026-12-02 to 2026-12-03)
+- URL: https://posthog.com/pricing
+- Receipt: changes/posthog-pricing-2026-12-03.html
+- Summary: On 2026-12-03, PostHog Pricing changed wording from "We're transparent about what you actually pay for so you can decide whether to build or bu" to "We're transparent about what you actually pay for with events , recordings , and feature f".
+
+```diff
+--- a
++++ b
+@@ -165,5 +165,5 @@
+ - You can set billing limits on most products so you never get a surprise bill
+ - We also offer discounts for startups and non-profits
+-- We're transparent about what you actually pay for so you can decide whether to build or buy each part of our stack.
++- We're transparent about what you actually pay for with events , recordings , and feature flags , so you can decide whether to build or buy each part of our stack.
+ Estimating usage
+ - Not sure what your volume looks like?Generate an AI estimateor add the tracking code to your site and check back in a few days - no credit card required.
+@@ -187,4 +187,8 @@
+ ### What does the price of an event include?
+ Collecting the event, processing it, storing it, and every query you run on it in PostHog. It also pays for the engineers who keep that pipeline running, so your data arrives complete and correct. Our docs explains each step.
++### What does the price of a session recording include?
++Recording the session without slowing your product down, masking private data on the device, storing the recording, and playback for everyone on your team. Our docs explain each step.
++### What does the price of a feature flag include?
++Answering on every page load, giving each user the same answer every time, targeting on your user data, and keeping your product working when something fails. You pay per flag request, not per flag, and experiments bill as flag requests too. Our docs explain each step.
+ ### How long does PostHog retain data (events, recordings, logs)?
+ Events are retained for 1 year on free plans and 2 years on pay-as-you-go plans. Platform packages let you set a custom retention policy to keep events for longer: up to 3 years on Boost, 5 years on Scale, and 7 years on Enterprise. For more information on data retention, see the events data retention docs .
+```
+
+### Cloudflare Workers Pricing (2026-11-26 to 2026-12-03)
+- URL: https://developers.cloudflare.com/workers/platform/pricing/
+- Receipt: changes/cloudflare-workers-pricing-2026-12-03.html
+- Summary: On 2026-12-03, Cloudflare Workers Pricing changed wording from "Workers Logs is included in both the Free and Paid Workers plans ." to "Workers Logs follows Cloudflare Observability pricing . Ingestion and storage allowances a".
+
+```diff
+--- a
++++ b
+@@ -95,13 +95,8 @@
+ Existing Workers will not be impacted when changing the default usage model. You may change the usage model for individual Workers without affecting your account-wide default usage model.
+ ## Workers Logs
+-Workers Logs is included in both the Free and Paid Workers plans .
+-Log Events Written | Retention
+-Workers Free | 200,000 per day | 3 Days
+-Workers Paid | 20 million included per month
+-+$0.60 per additional million | 7 Days
+-Pricing change
+-Beginning December 1, 2026, Workers Logs will use Cloudflare Observability pricing . Until then, the Workers Logs pricing in this table applies.
++Workers Logs follows Cloudflare Observability pricing . Ingestion and storage allowances are shared across included products at the account level.
++This pricing applies starting December 1, 2026. Existing Enterprise customers retain their contract terms until renewal. Refer to Existing customers for details.
+ Workers Logs documentation
+-For more information and examples of Workers Logs billing , refer to the Workers Logs documentation .
++For more information, refer to the Workers Logs documentation and the Observability pricing example .
+ ## Workers Trace Events Logpush
+ Workers Logpush is only available on the Workers Paid plan.
+```
+
 ### Docker Hub Usage Limits (2026-11-27 to 2026-12-02)
 - URL: https://docs.docker.com/docker-hub/usage/
 - Receipt: changes/docker-hub-limits-2026-12-02.html
@@ -274,115 +444,6 @@
 +Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of sign-ups counts toward your MRU bill only for users who return at least 24 hours after signing up. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
  Does Clerk offer migration assistance?
  Migration assistance is included with our enterprise plan. If you have questions about how to migrate your user data, consult our migration guide or reach out to support any time.
-```
-
-### Stripe API Upgrades (2026-11-26 to 2026-12-02)
-- URL: https://docs.stripe.com/upgrades
-- Receipt: changes/stripe-upgrades-2026-12-02.html
-- Summary: On 2026-12-02, Stripe API Upgrades changed wording from "Activity logs Stripebot web crawler" to "Activity logs Stripebot web crawler Handling customer deletion requests".
-
-```diff
---- a
-+++ b
-@@ -40,6 +40,6 @@
- Security and privacy
- Security
--Activity logs Stripebot web crawler
--Privacy
-+Activity logs Stripebot web crawler Handling customer deletion requests
-+Redact personal data
- Partners
- Partner ecosystem
-```
-
-### OpenAI Deprecations (2026-12-01 to 2026-12-02)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-02.html
-- Summary: On 2026-12-02, OpenAI Deprecations changed wording from "For speech migrations, see the Realtime API guide and the transcription guide ." to "Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026".
-
-```diff
---- a
-+++ b
-@@ -44,6 +44,8 @@
- Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026
- Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026
-+Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026
-+Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026
- Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.
--For speech migrations, see the Realtime API guide and the transcription guide .
-+For speech migrations, see the Realtime API guide , the GPT-Live guide , and the transcription guide .
- ## Feature and endpoint deprecations
- Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
-```
-
-### Anthropic Release Notes (2026-12-01 to 2026-12-02)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-02.html
-- Summary: On 2026-12-02, Anthropic Release Notes changed wording from "We've launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and lo" to "December 1, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,6 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 1, 2026
-+- We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .
- ### November 30, 2026
- - The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .
-@@ -59,12 +61,7 @@
- - We've launched self-hosted Claude Managed Agents . You run the whole Managed Agents service, not only self-hosted sandboxes , on your own infrastructure, and you store agents, sessions, and session history there. The server sends model requests to the provider that you choose, which is Anthropic by default. To request access, contact your Anthropic account team.
- ### November 9, 2026
--- We've launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 ( claude-mythos-5-2 ) offers the same capabilities only to organizations verified through Anthropic's verification programs, such as the Cyber Verification Program . Both models have a 1M token context window , 128k max output tokens, and always-on adaptive thinking . They cost $8 USD per MTok of input and $40 USD per MTok of output (Claude Fable 5.1 and Claude Mythos 5.1 cost $10 USD per MTok of input and $50 USD per MTok of output). Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What's new in Claude Fable 5.2 for API changes and migration guidance. For model-specific prompting patterns, see Prompting Claude Fable 5.2 .
--- Claude Fable 5.2 and Claude Mythos 5.2 enforce the prefix check for every account, whatever its age. Claude Fable 5.1 returns the error by default on accounts created on or after August 31, 2026 (see When prefix_mismatch_behavior is unset ). If your code edits the system prompt, tools , or an earlier message and then sends back a Claude Fable 5.2 or Claude Mythos 5.2 thinking block from a later turn, the request returns a 400 error. Before you switch, check whether your code edits the prefix .
--- Claude Fable 5.2 and Claude Mythos 5.2 read other models' thinking blocks on the Claude API and Claude Models on Google Cloud (Google managed). So on those platforms, a conversation that moves onto either model keeps its reasoning. The other models include Claude Opus 5.5, Claude Sonnet 5.5, and Claude Haiku 5.5.
--- No other model reads thinking blocks from Claude Fable 5.2 or Claude Mythos 5.2. When a conversation moves from either one to a model outside this pair, the API drops those blocks. That includes a move to Claude Opus 5.5 or Claude Fable 5.1. The request still succeeds. See Switching models mid-conversation .
--- Claude Fable 5.2 and Claude Mythos 5.2 support computer use through the computer_toolset_20260801 toolset. A request that declares the earlier computer_20251124 tool returns a 400 error on every platform except Amazon Bedrock, where the earlier tool still works. See Migrate from computer_20251124 .
--- With the advisor tool , which is in beta, a Claude Fable 5.2 or Claude Mythos 5.2 executor accepts only Claude Fable 5.2 or Claude Mythos 5.2 as its advisor. Any other advisor returns a 400 error, so set the advisor's model to one of these two models when you move an executor to them. Every executor model accepts Claude Fable 5.2 as its advisor. See Model compatibility .
--- Both models require 30-day data retention, like Claude Fable 5.1 and Claude Mythos 5.1. They aren't available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements .
--- Thinking blocks that Claude Fable 5.2 and Claude Mythos 5.2 produce work only in the account that produced them, or in an account linked to it. See Preserved thinking .
-+- We've launched Claude Fable 5.2 ( claude-fable-5-2 ) and Claude Mythos 5.2 ( claude-mythos-5-2 ), built for demanding reasoning and long-horizon agentic work. Claude Mythos 5.2 is available only to organizations verified through Anthropic's verification programs, such as the Cyber Verification Program . Both cost $8 USD per MTok of input and $40 USD per MTok of output. Claude Fable 5.2 is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What's new in Claude Fable 5.2 , the Claude Fable 5.2 and Claude Mythos 5.2 migration guide , and Prompting Claude Fable 5.2 .
-+- Four changes from Claude Fable 5.1 can break code on these models. With prefix_mismatch_behavior unset, a request that fails the prefix check gets a 400 error on every account. Before you switch, check whether your code changes system , tools , or earlier messages . No other model reads their thinking blocks, so the API drops those blocks on a switch , with no error. The earlier computer_20251124 tool returns a 400 error everywhere except Amazon Bedrock, so move to the computer use toolset . As advisor tool executors, they accept only Claude Fable 5.2 or Claude Mythos 5.2 as the advisor, and any other advisor returns a 400 error.
-+- Thinking blocks from both models work only in the account that produced them or in an account linked to it. Both models require 30-day data retention and aren't available under zero data retention unless expressly authorized by Anthropic.
- - Dreams (research preview) now supports Claude Fable 5.2. See Supported models .
- - We've launched fast mode for Claude Fable 5.2 in Messages API requests on the Claude API. Fast mode delivers up to 2.5x higher output tokens per second, at $16 USD per MTok of input and $80 USD per MTok of output. Set speed: "fast" on your request, with no beta header.
-@@ -155,5 +152,5 @@
- ### September 14, 2026
- - The Messages API can now compact a conversation on demand on the Claude API, in beta with the compact-2026-09-04 beta header. Send the top-level compaction parameter, and the API returns a signed compaction block that summarizes the messages you sent. On later requests, send that block first, in place of those messages. You choose when to compact, the request can run in the background, and you can keep recent turns word for word after the summary. On models with preserved thinking, the thinking in those kept turns can stay valid.
--- With the thinking-binding-controls-2026-08-01 beta header, the input_transformations response field gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check on a request where the API doesn't enforce that check: on Claude Fable 5.1, for example, a request from an account created before August 31, 2026, with prefix_mismatch_behavior unset. The block still reaches the model unchanged. Log these entries to find history edits in production traffic before you opt into enforcement. See Set the mismatch behavior and read input_transformations .
-+- With the thinking-binding-controls-2026-08-01 beta header, input_transformations gains a second entry type, thinking_mismatch_allowed . It names a thinking block that failed the prefix check but reached the model unchanged, because the API didn't enforce the check on that request. Log these entries to find edits to system , tools , or earlier messages before you enforce the check with prefix_mismatch_behavior . See Watch production traffic .
- ### September 10, 2026
- - Claude Managed Agents permission policies now include auto : the server evaluates each agent or MCP tool call and runs it, denies it, or pauses for your approval. agent.tool_use and agent.mcp_tool_use events report how each call was evaluated in an evaluation field alongside evaluated_permission . See Let the server evaluate each call with auto .
-@@ -168,5 +165,5 @@
- - Prompt cache reads on Claude Fable 5.1 and Claude Mythos 5.1 cost $0.25 USD per million tokens: 0.025x the base input price, compared with 0.1x on other models. Cache writes are unchanged. See Prompt caching pricing .
- - On Claude Fable 5.1 and Claude Mythos 5.1, tool_choice types any and tool aren't supported and return a 400 error. auto and none are unchanged. To guarantee schema-conformant tool inputs, use strict tool use or structured outputs .
--- Thinking blocks produced by Claude Fable 5.1 and Claude Mythos 5.1 are preserved only for the model that produced them or a newer one: earlier models can't read them, and the API drops one replayed to an earlier model. Claude Fable 5.1 accepts thinking blocks from Claude Opus 5, Claude Fable 5, Claude Mythos 5, and earlier Claude models. On Claude Fable 5.1, the API also checks that nothing before a block has changed : for new accounts created on or after August 31, 2026, replaying one after the system prompt, tools , or an earlier message changed returns a 400 error. With the thinking-binding-controls-2026-08-01 beta header, dropped blocks are reported in an input_transformations response field, and thinking.block_binding.prefix_mismatch_behavior chooses between rejecting and dropping blocks whose history changed. See Preserved thinking .
-+- Thinking blocks from Claude Fable 5.1 and Claude Mythos 5.1 are preserved across turns only for the model that produced them or a newer one. The API drops a block replayed to an earlier model. On Claude Fable 5.1, the API also checks that nothing before a block has changed . If system , tools , or an earlier message changed, replaying the block returns a 400 error for accounts that are new on or after August 31, 2026. On Claude Models on Google Cloud (Google managed) and Amazon Bedrock, that goes by first use of any Claude model there . The thinking-binding-controls-2026-08-01 beta header reports dropped blocks in an input_transformations response field. It also lets you set prefix_mismatch_behavior to reject or drop blocks that fail the check.
- - Per-message effort changes are in beta on Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5 on the Claude API. Add a role: "system" message with output_config.effort inside messages to change effort for later turns while preserving the prompt cache. Include the mid-conversation-output-config-2026-07-01 beta header in your requests. See Per-message effort .
- - Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: "next_user_message" on a mid-conversation role: "system" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don't accumulate and don't invalidate the prompt cache or later thinking blocks.
-```
-
-### Notion Pricing (2026-12-01 to 2026-12-02)
-- URL: https://www.notion.com/pricing
-- Receipt: changes/notion-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Notion Pricing added: "How do AI credits work?".
-
-```diff
---- a
-+++ b
-@@ -337,4 +337,12 @@
- If you're using a Free Plan workspace, you'll be able to add a limited number of blocks before you have to upgrade.
- When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won't be able to add new content blocks.
-+How do AI credits work?
-+Every Business and Enterprise seat comes with two types of monthly credits for each seat:
-+-
-+Standard credits cover work where Notion picks the model with "Auto": Notion Agent, Database Autofill, and AI features like writing and translation
-+-
-+Select credits cover work where you pick the model, and Custom Agents you own
-+Admins can buy Notion credits for the workspace and can be used for shared Custom Agents, Workers, high credit consumption models, and anything beyond the included credits.
-+Learn more→
- Do you offer student discounts?
- The Plus Plan (with a 1-member limit) is free for students and educators. Compared to the Free Plan, you'll be able to add more guests, have access to more version history, and upload larger files.
 ```
 
 
