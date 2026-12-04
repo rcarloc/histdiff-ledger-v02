@@ -1,5 +1,127 @@
 [
   {
+    "slug": "cohere-pricing",
+    "name": "Cohere Pricing",
+    "category": "AI Pricing",
+    "url": "https://cohere.com/pricing",
+    "file": "changes/cohere-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Cohere Pricing changed wording from \"Reserved capacity available. Please contact sales for details. Monthly and annual commit p\" to \"Reserved capacity available. Please contact sales for details. Monthly and annual commit p\".",
+    "timestamp_a": "2026-11-28T08:31:12+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "5fa6f4186bd8c2a21a9116cc36c53360279d9afefcbe11b46bf95fd7f687e8d0",
+    "sha256_b": "b91779aba89fa209871e09b9e7cb304199ec3485971fa438ea6405cbd52f6c90",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 1495,
+    "change_ratio": 0.293,
+    "unified_diff": "--- a\n+++ b\n@@ -213,4 +213,50 @@\n Speak to sales\n Model Vault Pricing\n+Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.\n+All prices in USD. Pricing does not indicate GPU availability.\n+## Frequently asked questions\n+-\n+How do I inquire about model customization and private deployment?\n+Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .\n+-\n+How do I get a Trial API key?\n+When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called \"API Keys.\"\n+-\n+How do I get a Production API key?\n+To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.\n+-\n+What's the difference between a Trial API key and Production API key?\n+API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.\n+-\n+Are there any account limitations upon signup?\n+Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.\n+-\n+What's the difference between an organization and a personal account?\n+At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.\n+-\n+Which model should I pick?\n+Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.\n+-\n+When do I get billed?\n+API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.\n+-\n+The endpoint I'm using is billed by token. What is a token?\n+Language models understand \"tokens\" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .\n+-\n+Where do I find pricing for our legacy models?\n+For existing customers:\n+- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output\n+- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output\n+- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output\n+- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output\n+Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output\n+-\n+What is the cost for accessing the research Aya models via the API?\n+Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .\n+-\n+How is a \"search\" defined for Rerank pricing?\n+A single search unit is defined as one query with up to 100 documents to be ranked.\n+If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.\n+This ensures consistent performance and accurate pricing when working with longer documents.\n GPU Type\n Model Vault Encrypted\n@@ -252,50 +298,4 @@\n $12.50\n $10.00\n-Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.\n-All prices in USD. Pricing does not indicate GPU availability.\n-## Frequently asked questions\n--\n-How do I inquire about model customization and private deployment?\n-Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .\n--\n-How do I get a Trial API key?\n-When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called \"API Keys.\"\n--\n-How do I get a Production API key?\n-To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.\n--\n-What's the difference between a Trial API key and Production API key?\n-API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.\n--\n-Are there any account limitations upon signup?\n-Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.\n--\n-What's the difference between an organization and a personal account?\n-At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.\n--\n-Which model should I pick?\n-Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.\n--\n-When do I get billed?\n-API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.\n--\n-The endpoint I'm using is billed by token. What is a token?\n-Language models understand \"tokens\" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .\n--\n-Where do I find pricing for our legacy models?\n-For existing customers:\n-- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output\n-- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output\n-- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output\n-- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output\n-Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output\n--\n-What is the cost for accessing the research Aya models via the API?\n-Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .\n--\n-How is a \"search\" defined for Rerank pricing?\n-A single search unit is defined as one query with up to 100 documents to be ranked.\n-If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.\n-This ensures consistent performance and accurate pricing when working with longer documents.\n ## Why enterprises and innovators choose Cohere\n ### \"With Cohere's latest highly secure enterprise LLMs, we aim to provide businesses with powerful and adaptable AI solutions that address specific needs and accelerate the adoption of generative AI globally.\""
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-04.html",
+    "summary": "On 2026-12-04, Anthropic Release Notes added: \"December 3, 2026\".",
+    "timestamp_a": "2026-12-02T11:32:42+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "e342a176d98369933d69e221c334df98129b39987ab34bbfc86e654eb523277e",
+    "sha256_b": "3e535569ab99ad7bb202c35dba5d45ad978eefd5d3a38c4e03abacee68adf446",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 18230,
+    "change_ratio": 0.0033,
+    "unified_diff": "--- a\n+++ b\n@@ -12,4 +12,6 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 3, 2026\n+- We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .\n ### December 1, 2026\n - We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock ."
+  },
+  {
+    "slug": "slack-pricing",
+    "name": "Slack Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://slack.com/pricing",
+    "file": "changes/slack-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Slack Pricing changed wording from \"per user / month, when paying annually\" to \"Includes Slack CRM\".",
+    "timestamp_a": "2026-11-28T08:31:12+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "309120007032952eedf7897880a45e9b26edb4bc75ecdb87f8687eba8c3862b5",
+    "sha256_b": "08004aacd54ee6ecfbe3b7283c3ba501288b2350b481e3c50afae10f0c8e8b4a",
+    "wayback_a": {
+      "timestamp": "20261128083129",
+      "archive_url": "https://web.archive.org/web/20261128083129id_/https://slack.com/pricing",
+      "cdx_digest": "S6AWA7EXSC35LZGRSIO2C7O2EAANVNXQ"
+    },
+    "wayback_b": null,
+    "word_count_b": 4768,
+    "change_ratio": 0.1431,
+    "unified_diff": "--- a\n+++ b\n@@ -35,4 +35,5 @@\n EMM integration support\n Native data loss prevention\n+Slack CRM\n Recommended for you\n Pro\n@@ -65,4 +66,5 @@\n EMM integration support\n Native data loss prevention\n+Slack CRM\n Recommended for you\n Best value\n@@ -75,4 +77,5 @@\n Get Started\n Get Started\n+Includes Slack CRM\n Unlimited message history\n Every message, file, and conversation shared in Slack is saved and fully searchable.\n@@ -103,9 +106,10 @@\n EMM integration support\n Native data loss prevention\n+Add Slack CRM Free\n+A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date. Track pipeline, collaborate in deal channels and stay on top of next steps. Free with Business+. Built on Salesforce.\n Recommended for you\n Enterprise+\n Maximize performance on the most comprehensive work OS\n-$45 USD\n-per user / month, when paying annually\n+Contact sales for pricing\n Contact Sales\n Unlimited message history\n@@ -140,4 +144,5 @@\n Native data loss prevention\n Data loss prevention in Slack Connect scans messages and files sent by members of your organization to reduce the risk of sharing confidential, malicious, or personally identifiable content with external orgs.\n+Slack CRM\n * Terms apply\n ### Terms & Conditions\n@@ -206,16 +211,20 @@\n Enterprise search\n Search across connected apps, databases, and systems with enterprise search.\n-CRM capabilities New\n+Slack CRM New\n+Sales Tracker\n+Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+Upon Request\n+Pre-built Slackbot Skills\n+Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot's Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Upon Request\n+Deal channels\n+Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Upon Request\n+Meeting insights\n+Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n+Upon Request\n+Access Salesforce in Slack\n Bring Salesforce data into Slack channels\n-Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n-Track leads & deals\n-Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n-Upon Request\n-Manage support emails\n-Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n-Upon Request\n-Prepare for meetings\n-Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n-Upon Request\n+For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation tools\n Integrations with other apps\n@@ -367,16 +376,20 @@\n Enterprise search\n Search across connected apps, databases, and systems with enterprise search.\n-CRM capabilities\n+Slack CRM New\n+Sales Tracker\n+Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+Upon Request\n+Pre-built Slackbot Skills\n+Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot's Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Upon Request\n+Deal channels\n+Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Upon Request\n+Meeting insights\n+Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n+Upon Request\n+Access Salesforce in Slack\n Bring Salesforce data into Slack channels\n-Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n-Track leads & deals\n-Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n-Upon Request\n-Manage support emails\n-Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n-Upon Request\n-Prepare for meetings\n-Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n-Upon Request\n+For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation\n Integrations with other apps\n@@ -471,4 +484,18 @@\n Available for purchases made via sales rep only.\n Add-on Add-on Add-on\n+Slack CRM\n+## Conversational AI CRM in Slack\n+CRM for lean teams, built into Slack with Slackbot as your AI CRM agent.\n+-\n+Manage leads, contacts, and deals in Slack\n+-\n+Use Slackbot skills to research accounts, prep for meetings, and stay on top of every next step\n+-\n+Give every deal its own channel\n+-\n+Built on Salesforce, the world's #1 AI CRM\n+-\n+Included with Business+ at no extra cost.\n+Learn more\n ## Leading the way in enterprise security\n -\n@@ -499,4 +526,6 @@\n Which plan do I need to use Slackbot?\n Soon, Slack users across every plan will be able to try Slackbot. Demand has been extraordinary, and we are opening access so every team can experience an agent built directly into their flow of work. Slack Free and Pro users will have the chance to explore Slackbot's capabilities firsthand through a limited trial experience. Ongoing Slackbot access will continue to be available to Business+ and Enterprise+ customers, and coming soon, Salesforce CRM customers who connect their accounts to Slack will also receive ongoing access to Slackbot!\n+Can I try Slack CRM for free?\n+Slack CRM is a simple way for small businesses to get started with a CRM. It's included in Business+ at no extra cost. Not ready to buy? Try Business+ free for 30 days. Slack CRM is built on Salesforce, the world's #1 AI CRM.\n Do you offer discounts for non-profit organizations or educational institutions?\n We do! Slack wants to support people doing good in the world, which is why we offer special discount pricing for qualified nonprofit organizations and educational institutions ."
+  },
+  {
+    "slug": "linear-pricing",
+    "name": "Linear Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://linear.app/pricing",
+    "file": "changes/linear-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Linear Pricing updated 2 lines of page text.",
+    "timestamp_a": "2026-12-02T22:10:58+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "be8e0e041d6c2bfb9ea9a9db151b772928901bd9a6c6b89618043c16143345cf",
+    "sha256_b": "df72c5a5ae8b7649b0dddb85bacd7631965ff61b3cb1e2934647963dcb434a39",
+    "wayback_a": {
+      "timestamp": "20261128091741",
+      "archive_url": "https://web.archive.org/web/20261128091741id_/https://linear.app/pricing",
+      "cdx_digest": "D7JVOJF2HKMKEJMFFPVK25LYIEKP6OQZ"
+    },
+    "wayback_b": null,
+    "word_count_b": 650,
+    "change_ratio": 0.0056,
+    "unified_diff": "--- a\n+++ b\n@@ -8,5 +8,5 @@\n - Agent platform\n - Linear Agent\n-- Loops\n+- Automations\n Get started Get started\n ### Basic"
+  },
+  {
+    "slug": "vercel-pricing",
+    "name": "Vercel Pricing",
+    "category": "Dev Pricing",
+    "url": "https://vercel.com/pricing",
+    "file": "changes/vercel-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Vercel Pricing added: \"Priority Projects\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "7959787626871a9a12119899e234fd865b6722a79bbdd4a43c40b8ba7566a080",
+    "sha256_b": "8b2246976e404e48c47f8eb2068c2b575fd1fa319622b06eed07ffe31d3740f4",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261204013342",
+      "archive_url": "https://web.archive.org/web/20261204013342id_/https://vercel.com/pricing",
+      "cdx_digest": "HIR5E77UP7XDTL3OU3CHROEYFNL4YV7H"
+    },
+    "word_count_b": 2258,
+    "change_ratio": 0.0301,
+    "unified_diff": "--- a\n+++ b\n@@ -103,4 +103,22 @@\n Custom\n Attack Challenge Mode\n+Priority Projects\n+Add-on\n+$200 / project / month\n+Custom\n+Unverified Bot Visibility & Rules\n+-\n+Firewall & Bot Anomaly Alerts\n+-\n+Traffic Sources (managed ruleset & conditions)\n+-\n+Higher Firewall Limits\n+-\n+100 rules / 100 IPs / 30 bypasses\n+500 rules / 500 IPs / 200 bypasses\n+Page Integrity\n+-\n+$2 per 1,000 views\n+Custom\n Regional pricing ↗\n ### Content, Caching & Optimization"
+  },
+  {
+    "slug": "stripe-pricing",
+    "name": "Stripe Pricing",
+    "category": "Dev Pricing",
+    "url": "https://stripe.com/pricing",
+    "file": "changes/stripe-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Stripe Pricing added: \"AI model access, routing, and governance\".",
+    "timestamp_a": "2026-11-26T04:28:51+00:00",
+    "timestamp_b": "2026-12-04T01:33:27+00:00",
+    "sha256_a": "0aa3a571e5be366c44a1b533cc2b22eacc219e6d5246153806a8fac991e336da",
+    "sha256_b": "f8b4edccdb75d7480a76a1133b5ad03ac237acb0a5b4b1b1e77fb5d1516d8e23",
+    "wayback_a": {
+      "timestamp": "20261125145321",
+      "archive_url": "https://web.archive.org/web/20261125145321id_/https://stripe.com/pricing",
+      "cdx_digest": "A6CTPBM7OQU3M45E4F55YNTILOOQUKJN"
+    },
+    "wayback_b": {
+      "timestamp": "20261204013331",
+      "archive_url": "https://web.archive.org/web/20261204013331id_/https://stripe.com/pricing",
+      "cdx_digest": "N3Z3APCV7NOUDZISTJXGTGYDQAUMNDXD"
+    },
+    "word_count_b": 5396,
+    "change_ratio": 0.0043,
+    "unified_diff": "--- a\n+++ b\n@@ -102,4 +102,7 @@\n Identity\n Online identity verification\n+-\n+OpenRouter\n+AI model access, routing, and governance\n Stripe Sessions 2027\n Join us in San Francisco to see what's next for the AI economy.\n@@ -327,4 +330,7 @@\n Identity\n Online identity verification\n+-\n+OpenRouter\n+AI model access, routing, and governance\n Stripe Sessions 2027\n Join us in San Francisco to see what's next for the AI economy."
+  },
+  {
     "slug": "stripe-upgrades",
     "name": "Stripe API Upgrades",
     "category": "Dev Docs",

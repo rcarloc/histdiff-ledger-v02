@@ -4,7 +4,49 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-12-03T15:35:01+00:00</updated>
+  <updated>2026-12-04T01:33:27+00:00</updated>
+  <entry>
+    <title>Cohere Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Anthropic Release Notes added: &quot;December 3, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Slack Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Slack Pricing changed wording from &quot;per user / month, when paying annually&quot; to &quot;Includes Slack CRM&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Linear Pricing updated 2 lines of page text.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Vercel Pricing added: &quot;Priority Projects&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T01:33:27+00:00</updated>
+    <summary>On 2026-12-04, Stripe Pricing added: &quot;AI model access, routing, and governance&quot;.</summary>
+  </entry>
   <entry>
     <title>Stripe API Upgrades changed (2026-12-03)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-03.html"/>
@@ -102,47 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
     <summary>On 2026-12-02, Linear Pricing added: &quot;Automations**&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Clerk Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/clerk-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Clerk Pricing changed wording from &quot;A user is counted as retained when they return 24+ hours after signing up.&quot; to &quot;A user counts as retained when they return at least 24 hours after signing up.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Stripe API Upgrades changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Stripe API Upgrades changed wording from &quot;Activity logs Stripebot web crawler&quot; to &quot;Activity logs Stripebot web crawler Handling customer deletion requests&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/openai-deprecations-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, OpenAI Deprecations changed wording from &quot;For speech migrations, see the Realtime API guide and the transcription guide .&quot; to &quot;Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Anthropic Release Notes changed wording from &quot;We&#x27;ve launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and lo&quot; to &quot;December 1, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Notion Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Notion Pricing added: &quot;How do AI credits work?&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Figma Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/figma-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/figma-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Figma Pricing added: &quot;Check designs&quot;.</summary>
   </entry>
 </feed>

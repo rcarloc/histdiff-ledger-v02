@@ -4,6 +4,275 @@
 
 ## Fresh detected changes
 
+### Cohere Pricing (2026-11-28 to 2026-12-04)
+- URL: https://cohere.com/pricing
+- Receipt: changes/cohere-pricing-2026-12-04.html
+- Summary: On 2026-12-04, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
+
+```diff
+--- a
++++ b
+@@ -213,4 +213,50 @@
+ Speak to sales
+ Model Vault Pricing
++Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
++All prices in USD. Pricing does not indicate GPU availability.
++## Frequently asked questions
++-
++How do I inquire about model customization and private deployment?
++Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
++-
++How do I get a Trial API key?
++When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
++-
++How do I get a Production API key?
++To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
++-
++What's the difference between a Trial API key and Production API key?
++API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
++-
++Are there any account limitations upon signup?
++Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
++-
++What's the difference between an organization and a personal account?
++At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
++-
++Which model should I pick?
++Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
++-
++When do I get billed?
++API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.
++-
++The endpoint I'm using is billed by token. What is a token?
++Language models understand "tokens" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .
++-
++Where do I find pricing for our legacy models?
++For existing customers:
++- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output
++- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output
++- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output
++- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output
++Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output
++-
++What is the cost for accessing the research Aya models via the API?
++Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .
++-
++How is a "search" defined for Rerank pricing?
++A single search unit is defined as one query with up to 100 documents to be ranked.
++If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.
++This ensures consistent performance and accurate pricing when working with longer documents.
+ GPU Type
+ Model Vault Encrypted
+@@ -252,50 +298,4 @@
+ $12.50
+ $10.00
+-Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
+-All prices in USD. Pricing does not indicate GPU availability.
+-## Frequently asked questions
+--
+-How do I inquire about model customization and private deployment?
+-Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
+--
+-How do I get a Trial API key?
+-When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
+--
+-How do I get a Production API key?
+-To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
+--
+-What's the difference between a Trial API key and Production API key?
+-API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
+--
+-Are there any account limitations upon signup?
+-Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
+--
+-What's the difference between an organization and a personal account?
+-At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
+--
+-Which model should I pick?
+-Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
+```
+
+### Anthropic Release Notes (2026-12-02 to 2026-12-04)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-04.html
+- Summary: On 2026-12-04, Anthropic Release Notes added: "December 3, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,6 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 3, 2026
++- We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
+ ### December 1, 2026
+ - We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .
+```
+
+### Slack Pricing (2026-11-28 to 2026-12-04)
+- URL: https://slack.com/pricing
+- Receipt: changes/slack-pricing-2026-12-04.html
+- Summary: On 2026-12-04, Slack Pricing changed wording from "per user / month, when paying annually" to "Includes Slack CRM".
+
+```diff
+--- a
++++ b
+@@ -35,4 +35,5 @@
+ EMM integration support
+ Native data loss prevention
++Slack CRM
+ Recommended for you
+ Pro
+@@ -65,4 +66,5 @@
+ EMM integration support
+ Native data loss prevention
++Slack CRM
+ Recommended for you
+ Best value
+@@ -75,4 +77,5 @@
+ Get Started
+ Get Started
++Includes Slack CRM
+ Unlimited message history
+ Every message, file, and conversation shared in Slack is saved and fully searchable.
+@@ -103,9 +106,10 @@
+ EMM integration support
+ Native data loss prevention
++Add Slack CRM Free
++A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date. Track pipeline, collaborate in deal channels and stay on top of next steps. Free with Business+. Built on Salesforce.
+ Recommended for you
+ Enterprise+
+ Maximize performance on the most comprehensive work OS
+-$45 USD
+-per user / month, when paying annually
++Contact sales for pricing
+ Contact Sales
+ Unlimited message history
+@@ -140,4 +144,5 @@
+ Native data loss prevention
+ Data loss prevention in Slack Connect scans messages and files sent by members of your organization to reduce the risk of sharing confidential, malicious, or personally identifiable content with external orgs.
++Slack CRM
+ * Terms apply
+ ### Terms & Conditions
+@@ -206,16 +211,20 @@
+ Enterprise search
+ Search across connected apps, databases, and systems with enterprise search.
+-CRM capabilities New
++Slack CRM New
++Sales Tracker
++Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.
++Upon Request
++Pre-built Slackbot Skills
++Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot's Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.
++Upon Request
++Deal channels
++Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.
++Upon Request
++Meeting insights
++Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.
++Upon Request
++Access Salesforce in Slack
+ Bring Salesforce data into Slack channels
+-Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.
+-Track leads & deals
+-Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.
+-Upon Request
+-Manage support emails
+-Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.
+-Upon Request
+-Prepare for meetings
+-Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.
+-Upon Request
++For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.
+ Automation tools
+ Integrations with other apps
+@@ -367,16 +376,20 @@
+ Enterprise search
+ Search across connected apps, databases, and systems with enterprise search.
+-CRM capabilities
++Slack CRM New
++Sales Tracker
++Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.
++Upon Request
++Pre-built Slackbot Skills
+```
+
+### Linear Pricing (2026-12-02 to 2026-12-04)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-04.html
+- Summary: On 2026-12-04, Linear Pricing updated 2 lines of page text.
+
+```diff
+--- a
++++ b
+@@ -8,5 +8,5 @@
+ - Agent platform
+ - Linear Agent
+-- Loops
++- Automations
+ Get started Get started
+ ### Basic
+```
+
+### Vercel Pricing (2026-11-26 to 2026-12-04)
+- URL: https://vercel.com/pricing
+- Receipt: changes/vercel-pricing-2026-12-04.html
+- Summary: On 2026-12-04, Vercel Pricing added: "Priority Projects".
+
+```diff
+--- a
++++ b
+@@ -103,4 +103,22 @@
+ Custom
+ Attack Challenge Mode
++Priority Projects
++Add-on
++$200 / project / month
++Custom
++Unverified Bot Visibility & Rules
++-
++Firewall & Bot Anomaly Alerts
++-
++Traffic Sources (managed ruleset & conditions)
++-
++Higher Firewall Limits
++-
++100 rules / 100 IPs / 30 bypasses
++500 rules / 500 IPs / 200 bypasses
++Page Integrity
++-
++$2 per 1,000 views
++Custom
+ Regional pricing ↗
+ ### Content, Caching & Optimization
+```
+
+### Stripe Pricing (2026-11-26 to 2026-12-04)
+- URL: https://stripe.com/pricing
+- Receipt: changes/stripe-pricing-2026-12-04.html
+- Summary: On 2026-12-04, Stripe Pricing added: "AI model access, routing, and governance".
+
+```diff
+--- a
++++ b
+@@ -102,4 +102,7 @@
+ Identity
+ Online identity verification
++-
++OpenRouter
++AI model access, routing, and governance
+ Stripe Sessions 2027
+ Join us in San Francisco to see what's next for the AI economy.
+@@ -327,4 +330,7 @@
+ Identity
+ Online identity verification
++-
++OpenRouter
++AI model access, routing, and governance
+ Stripe Sessions 2027
+ Join us in San Francisco to see what's next for the AI economy.
+```
+
 ### Stripe API Upgrades (2026-12-02 to 2026-12-03)
 - URL: https://docs.stripe.com/upgrades
 - Receipt: changes/stripe-upgrades-2026-12-03.html
@@ -290,160 +559,6 @@
 +Fast. Secure. Reliable. No tradeoffs.
 +About 54 MW live across 13 data centers today, and growing with customer demand.
 +Groq is the AI cloud built for speed, security, and reliability.
-```
-
-### PostHog Pricing (2026-12-01 to 2026-12-02)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-02.html
-- Summary: On 2026-12-02, PostHog Pricing changed wording from "We don't charge extra to store your events or to query them. Here's what you actually get " to "We don't charge extra to store your events or to query them. Here's what you actually get ".
-
-```diff
---- a
-+++ b
-@@ -175,5 +175,5 @@
- - We don't have loss-leader products that will go up in pricing later or get retired.
- - We aim to match the cheapest competitor at every scale. Tell us if we're not! (Note: This doesn't include your buddy's two-person startup.)
--- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
-+- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event , a session recording , or a feature flag .
- - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
- - We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
-```
-
-### Neon Pricing (2026-11-26 to 2026-12-02)
-- URL: https://neon.tech/pricing
-- Receipt: changes/neon-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Neon Pricing changed wording from "500 GB per project included then $0.10/GB" to "500 GB per project included then $0.09/GB".
-
-```diff
---- a
-+++ b
-@@ -261,5 +261,5 @@
- -
- -
--500 GB per project included then $0.10/GB
-+500 GB per project included then $0.09/GB
- -
- -
-@@ -318,5 +318,5 @@
- -
- -
--500 GB per project included then $0.10/GB
-+500 GB per project included then $0.09/GB
- -
- $0.01 per GB
-@@ -335,5 +335,5 @@
- -
- Multiple options
--Last updated on November 4, 2026
-+Last updated on December 1, 2026
- ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
- -
-@@ -460,5 +460,5 @@
- Public network transfer is counted per project, not per account:
- - Free plan: 5 GB per project per month, across up to 100 projects
--- Launch and Scale: 500 GB per project per month, then $0.10 per GB
-+- Launch and Scale: 500 GB per project per month, then $0.09 per GB
- Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
- -
-```
-
-### Fly.io Pricing (2026-11-27 to 2026-12-02)
-- URL: https://fly.io/docs/about/pricing/
-- Receipt: changes/fly-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Fly.io Pricing changed wording from "SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl" to "SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl".
-
-```diff
---- a
-+++ b
-@@ -18,5 +18,5 @@
- Dedicated IPv4 address | $2/month | Optional. Apps get a shared IPv4 address and IPv6 addresses at no charge
- Static egress IP | $0.005/hour (~$3.60/month) | Optional
--SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free
-+SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free. Not prorated: you pay the full monthly price for a certificate that exists at any point in the month
- Outbound data to the internet | $0.02/GB in North America and Europe
- $0.04/GB in Asia Pacific, Oceania, and South America
-@@ -129,5 +129,5 @@
- - Single hostname certificates: $0.10/mo
- - Wildcard certificates: $1/mo
--Every organization's first 10 single hostname certificates are free.
-+Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.
- ### Data transfer pricing
- We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:
-```
-
-### Notion Pricing (2026-12-02 to 2026-12-02)
-- URL: https://www.notion.com/pricing
-- Receipt: changes/notion-pricing-2026-12-02-491cdc.html
-- Summary: On 2026-12-02, Notion Pricing changed wording from "Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meetin" to "Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.".
-
-```diff
---- a
-+++ b
-@@ -95,5 +95,5 @@
- Workers Beta
- -
--Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
-+Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.
- 1,500 Standard credits / month
- -
-@@ -184,5 +184,5 @@
- Granular database permissions
- Notion AI
--Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
-+Used for work where Notion picks the model, like Notion Agent on Auto.
- Standard Credits
- Limited Trial
-```
-
-### Linear Pricing (2026-11-26 to 2026-12-02)
-- URL: https://linear.app/pricing
-- Receipt: changes/linear-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Linear Pricing added: "Automations**".
-
-```diff
---- a
-+++ b
-@@ -176,5 +176,5 @@
- Included
- Included
--Loops**
-+Automations**
- Included
- Included
-```
-
-### Clerk Pricing (2026-11-26 to 2026-12-02)
-- URL: https://clerk.com/pricing
-- Receipt: changes/clerk-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Clerk Pricing changed wording from "A user is counted as retained when they return 24+ hours after signing up." to "A user counts as retained when they return at least 24 hours after signing up.".
-
-```diff
---- a
-+++ b
-@@ -232,5 +232,5 @@
- Unlimited | Unlimited | Unlimited
- Included MRUs
--A user is counted as retained when they return 24+ hours after signing up.
-+A user counts as retained when they return at least 24 hours after signing up.
- 50,000 per app
- 50,000 MRUs included per app
-@@ -492,7 +492,7 @@
- All of our Pro tier features are available to try in the development instance of your application, allowing you to test the full functionality of Clerk without being constrained by a traditional trial period. All features are properly tagged in the Dashboard, so you'll know if a specific feature requires an upgrade to use in production.
- Is Clerk pricing based on MAU or something else?
--Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user only counts as retained if they return to your app at least 24 hours after signing up, so someone who signs up and never comes back does not count toward MRU billing. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk's effective cost lower than a simple MAU-to-MAU comparison would suggest.
-+Clerk pricing is based on Monthly Retained Users (MRU), not traditional MAU. A user counts as retained when they return at least 24 hours after signing up, so users who sign up and never return aren't billed. That means MRU is often lower than raw MAU, especially for apps with lots of one-time signups or trial users, making Clerk's effective cost lower than a simple MAU-to-MAU comparison would suggest.
- What is considered a monthly retained user?
--A monthly retained user is a user who visits your app in a given month at least one day after signing up. This is our First Day Free policy: a user's first day never counts toward MRU billing, so signups who don't come back aren't billed as MRUs.
-+A monthly retained user is a user who returns to your app in a given month at least 24 hours after signing up. This is our First Day Free policy: a user's first 24 hours never count toward MRU billing, so users who sign up and never return aren't billed.
- Does every workspace in my app count toward Organization billing?
- No. Only Clerk Organizations count, and only once they qualify as a monthly retained organization (MRO): an organization with at least two members, where at least one of those members is a monthly retained user that month. A workspace that exists only in your own database isn't a Clerk Organization, so it's never billed as one.
-@@ -506,5 +506,5 @@
- It depends on the type of B2C app. Clerk can be a strong fit for paid consumer apps, prosumer tools, marketplaces, communities, and subscription products where retained users are valuable and polished auth/user management matters. But if you're building a free, ad-supported, or very low-ARPU consumer app, Clerk's per-MRU model may feel expensive once you outgrow the free tier. In those cases, alternatives like Supabase Auth, which includes 100K MAU on Pro/Team, or Firebase Auth for basic email/social auth may be cheaper. The simple rule: Clerk is easiest to justify when retention maps to revenue; for massive free audiences, run the unit economics first.
- What happens to my Clerk bill if my app goes viral?
--Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of users who sign up and never return after the first day does not count toward your MRU bill. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
-+Less than you might fear. Clerk bills on MRU, not raw signups or MAU, so a spike of sign-ups counts toward your MRU bill only for users who return at least 24 hours after signing up. If returning users push you past 50K MRUs, Clerk gives you a one-month grace period so your app keeps running while you upgrade. From there, you move to Pro ($20/mo billed annually, or $25/mo monthly) and pay published overage rates for MRUs above 50K, starting at $0.02/MRU/mo with volume discounts at higher tiers.
- Does Clerk offer migration assistance?
- Migration assistance is included with our enterprise plan. If you have questions about how to migrate your user data, consult our migration guide or reach out to support any time.
 ```
 
 
