@@ -4,7 +4,28 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-12-04T01:33:27+00:00</updated>
+  <updated>2026-12-04T21:20:17+00:00</updated>
+  <entry>
+    <title>Railway Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T21:20:17+00:00</updated>
+    <summary>On 2026-12-04, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04-c76abb.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04-c76abb.html</id>
+    <updated>2026-12-04T21:20:17+00:00</updated>
+    <summary>On 2026-12-04, Anthropic Release Notes added: &quot;December 4, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>PostHog Pricing changed (2026-12-04)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-04.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-04.html</id>
+    <updated>2026-12-04T21:20:17+00:00</updated>
+    <summary>On 2026-12-04, PostHog Pricing changed wording from &quot;2500 credits (worth $25)&quot; to &quot;1,000 credits (worth $10)&quot;.</summary>
+  </entry>
   <entry>
     <title>Cohere Pricing changed (2026-12-04)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-12-04.html"/>
@@ -123,26 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/neon-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
     <summary>On 2026-12-02, Neon Pricing changed wording from &quot;500 GB per project included then $0.10/GB&quot; to &quot;500 GB per project included then $0.09/GB&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/fly-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Fly.io Pricing changed wording from &quot;SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl&quot; to &quot;SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 singl&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Notion Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02-491cdc.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/notion-pricing-2026-12-02-491cdc.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Notion Pricing changed wording from &quot;Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meetin&quot; to &quot;Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Linear Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Linear Pricing added: &quot;Automations**&quot;.</summary>
   </entry>
 </feed>

@@ -1,5 +1,64 @@
 [
   {
+    "slug": "railway-pricing",
+    "name": "Railway Pricing",
+    "category": "Dev Pricing",
+    "url": "https://railway.com/pricing",
+    "file": "changes/railway-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, Railway Pricing changed wording from \"Commonly Asked Questions\" to \"Commonly Asked Questions\".",
+    "timestamp_a": "2026-12-02T22:10:58+00:00",
+    "timestamp_b": "2026-12-04T21:20:17+00:00",
+    "sha256_a": "61607d952a6a0c63fbd7c1701a278b85455085f87b20fed34951ea385e02340a",
+    "sha256_b": "e5780f7bfd8bde2d3ef83a216ec7a6f9d122bc3050d13cf7993ae6e26cdc43e3",
+    "wayback_a": {
+      "timestamp": "20261201202342",
+      "archive_url": "https://web.archive.org/web/20261201202342id_/https://railway.com/pricing",
+      "cdx_digest": "P6RMJ3ZCRLHFZUYQ3GB4UV3VQTFL4FZP"
+    },
+    "wayback_b": null,
+    "word_count_b": 2011,
+    "change_ratio": 0.1376,
+    "unified_diff": "--- a\n+++ b\n@@ -116,4 +116,32 @@\n $0.05 per GB\n for sandboxes\n+## Commonly Asked Questions\n+Which plan is right for me?\n+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.\n+What does the Free plan include?\n+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.\n+Do services on the Free plan sleep or spin down?\n+Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.\n+How does the trial work?\n+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.\n+How does the Hobby plan included usage work?\n+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.\n+Does included usage on Hobby accumulate?\n+Included usage is reset at the end of every billing cycle and does not accumulate over time.\n+How are sandboxes billed?\n+Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.\n+How can I get a receipt?\n+When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.\n+How to add company details on my invoice?\n+Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.\n+What payment methods are accepted?\n+Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.\n+Can I try Railway without a credit card?\n+Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.\n+Can I upgrade or downgrade at any time?\n+You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.\n+What happens when I cancel my subscription?\n+When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.\n+For more information, check out the docs. .\n ## Compare features\n Free\n@@ -378,30 +406,2 @@\n Dillon Chen\n Founder at Common\n-## Commonly Asked Questions\n-Which plan is right for me?\n-Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.\n-What does the Free plan include?\n-The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.\n-Do services on the Free plan sleep or spin down?\n-Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.\n-How does the trial work?\n-Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.\n-How does the Hobby plan included usage work?\n-Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.\n-Does included usage on Hobby accumulate?\n-Included usage is reset at the end of every billing cycle and does not accumulate over time.\n-How are sandboxes billed?\n-Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.\n-How can I get a receipt?\n-When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.\n-How to add company details on my invoice?\n-Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.\n-What payment methods are accepted?\n-Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.\n-Can I try Railway without a credit card?\n-Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.\n-Can I upgrade or downgrade at any time?\n-You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.\n-What happens when I cancel my subscription?\n-When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.\n-For more information, check out the docs. ."
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-04-c76abb.html",
+    "summary": "On 2026-12-04, Anthropic Release Notes added: \"December 4, 2026\".",
+    "timestamp_a": "2026-12-04T01:33:27+00:00",
+    "timestamp_b": "2026-12-04T21:20:17+00:00",
+    "sha256_a": "3e535569ab99ad7bb202c35dba5d45ad978eefd5d3a38c4e03abacee68adf446",
+    "sha256_b": "c76abb219abd5235a543abe9475adfb1a86589cefd36224c010d885f7c5e5a14",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 18265,
+    "change_ratio": 0.0033,
+    "unified_diff": "--- a\n+++ b\n@@ -12,4 +12,6 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 4, 2026\n+- File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.\n ### December 3, 2026\n - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic ."
+  },
+  {
+    "slug": "posthog-pricing",
+    "name": "PostHog Pricing",
+    "category": "Dev Pricing",
+    "url": "https://posthog.com/pricing",
+    "file": "changes/posthog-pricing-2026-12-04.html",
+    "summary": "On 2026-12-04, PostHog Pricing changed wording from \"2500 credits (worth $25)\" to \"1,000 credits (worth $10)\".",
+    "timestamp_a": "2026-12-03T15:35:01+00:00",
+    "timestamp_b": "2026-12-04T21:20:17+00:00",
+    "sha256_a": "643015647da4828b4b5ad26a506f13bc3a4bb94d7bb2f6e8c754c25c43006d9d",
+    "sha256_b": "1d7a9ccbb49fa6d66f60aca37a6b6d2a1e3faa703adfea4079e82817beb5a4d2",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261204212031",
+      "archive_url": "https://web.archive.org/web/20261204212031id_/https://posthog.com/pricing",
+      "cdx_digest": "EOFNI35ND2MLMKM3FV3LDDOS7J3QTUK6"
+    },
+    "word_count_b": 2703,
+    "change_ratio": 0.0147,
+    "unified_diff": "--- a\n+++ b\n@@ -44,5 +44,5 @@\n 10 GB ingested\n Replay Vision\n-2500 credits (worth $25)\n+1,000 credits (worth $10)\n PostHog Desktop Beta\n 2000 credits (worth $20)\n@@ -83,5 +83,5 @@\n 10 GB ingested\n Replay Vision\n-2500 credits (worth $25)\n+1,000 credits (worth $10)\n PostHog Desktop Beta\n 2000 credits (worth $20)"
+  },
+  {
     "slug": "cohere-pricing",
     "name": "Cohere Pricing",
     "category": "AI Pricing",

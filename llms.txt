@@ -9,6 +9,9 @@
 
 ## Fresh detected changes
 
+- [Railway Pricing](changes/railway-pricing-2026-12-04.html) — 2026-12-02 to 2026-12-04. On 2026-12-04, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
+- [Anthropic Release Notes](changes/anthropic-release-notes-2026-12-04-c76abb.html) — 2026-12-04 to 2026-12-04. On 2026-12-04, Anthropic Release Notes added: "December 4, 2026".
+- [PostHog Pricing](changes/posthog-pricing-2026-12-04.html) — 2026-12-03 to 2026-12-04. On 2026-12-04, PostHog Pricing changed wording from "2500 credits (worth $25)" to "1,000 credits (worth $10)".
 - [Cohere Pricing](changes/cohere-pricing-2026-12-04.html) — 2026-11-28 to 2026-12-04. On 2026-12-04, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
 - [Anthropic Release Notes](changes/anthropic-release-notes-2026-12-04.html) — 2026-12-02 to 2026-12-04. On 2026-12-04, Anthropic Release Notes added: "December 3, 2026".
 - [Slack Pricing](changes/slack-pricing-2026-12-04.html) — 2026-11-28 to 2026-12-04. On 2026-12-04, Slack Pricing changed wording from "per user / month, when paying annually" to "Includes Slack CRM".
@@ -36,9 +39,6 @@
 - [Notion Pricing](changes/notion-pricing-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, Notion Pricing added: "How do AI credits work?".
 - [Figma Pricing](changes/figma-pricing-2026-12-02.html) — 2026-11-26 to 2026-12-02. On 2026-12-02, Figma Pricing added: "Check designs".
 - [Vercel Limits](changes/vercel-limits-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, Vercel Limits added: "Rate limit headers".
-- [GitHub Copilot Plans](changes/github-copilot-plans-2026-12-02.html) — 2026-11-26 to 2026-12-02. On 2026-12-02, GitHub Copilot Plans removed: "Claude Opus 4.8 (fast mode) (preview)".
-- [OpenAI Deprecations](changes/openai-deprecations-2026-12-01-ea7bcd.html) — 2026-12-01 to 2026-12-01. On 2026-12-01, OpenAI Deprecations changed wording from "Dec 1, 2026 | gpt-image-1-mini | Deprecated | gpt-image-2.6-sunburst or gpt-image-2.6-flar" to "Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026".
-- [PostHog Pricing](changes/posthog-pricing-2026-12-01-81aa20.html) — 2026-12-01 to 2026-12-01. On 2026-12-01, PostHog Pricing changed wording from "Add a product 12 more" to "Add a product 13 more".
 
 ## Archived proof examples
 
