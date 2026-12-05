@@ -4,7 +4,14 @@
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
   <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
   <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
-  <updated>2026-12-05T08:33:58+00:00</updated>
+  <updated>2026-12-05T21:05:46+00:00</updated>
+  <entry>
+    <title>Mistral AI Pricing changed (2026-12-05)</title>
+    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-12-05.html"/>
+    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-12-05.html</id>
+    <updated>2026-12-05T21:05:46+00:00</updated>
+    <summary>On 2026-12-05, Mistral AI Pricing updated 5 lines of page text.</summary>
+  </entry>
   <entry>
     <title>Stripe API Upgrades changed (2026-12-05)</title>
     <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-05.html"/>
@@ -137,12 +144,5 @@
     <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
     <summary>On 2026-12-02, Together AI Pricing updated 2 lines of page text.</summary>
-  </entry>
-  <entry>
-    <title>Groq Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/groq-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/groq-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Groq Pricing changed wording from &quot;We pioneered the LPU.&quot; to &quot;Groq Names Former Google Cloud Infrastructure GM Sachin Gupta as CEO Read more &gt; Q3 2026: &quot;.</summary>
   </entry>
 </feed>

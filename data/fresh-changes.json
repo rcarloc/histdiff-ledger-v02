@@ -1,5 +1,26 @@
 [
   {
+    "slug": "mistral-pricing",
+    "name": "Mistral AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://mistral.ai/pricing",
+    "file": "changes/mistral-pricing-2026-12-05.html",
+    "summary": "On 2026-12-05, Mistral AI Pricing updated 5 lines of page text.",
+    "timestamp_a": "2026-11-27T21:48:03+00:00",
+    "timestamp_b": "2026-12-05T21:05:46+00:00",
+    "sha256_a": "192a27672e229c2308eb494ad8b396c058560a30b3431f19c28db8c2911de071",
+    "sha256_b": "2fa6e76973a00f5347ca079dd5ae18e5f236beb0caf46d6cfd4f2bece2acb5cc",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261205113502",
+      "archive_url": "https://web.archive.org/web/20261205113502id_/https://mistral.ai/pricing/",
+      "cdx_digest": "SEOQ2MDF2WWQM2T3IVNUABN6S7UHME32"
+    },
+    "word_count_b": 1196,
+    "change_ratio": 0.0231,
+    "unified_diff": "--- a\n+++ b\n@@ -150,6 +150,7 @@\n Project folders\n Group chats into organized, context-rich workspaces.\n-Up to 1,000\n-Up to 1,000\n+2\n+100\n+100\n Image generation\n Generate and edit high-quality AI images, turning ideas into visuals with just a few words."
+  },
+  {
     "slug": "stripe-upgrades",
     "name": "Stripe API Upgrades",
     "category": "Dev Docs",
