@@ -1,13 +1,13 @@
 # histdiff change ledger (full machine-readable index)
 
-> Automated change ledger for developer pricing, API limits, and archived web pages. Inspect verified diffs and original captures.
+> Verified changelog of AI, cloud, and SaaS pricing, quotas, and API limits backed by Wayback CDX digests.
 
 ## Fresh detected changes
 
-### Mistral AI Pricing (2026-11-27 to 2026-12-05)
+### Mistral AI Project Folders Cut to 2 and 100 in 2026 (2026-11-27 to 2026-12-05)
 - URL: https://mistral.ai/pricing
-- Receipt: changes/mistral-pricing-2026-12-05.html
-- Summary: On 2026-12-05, Mistral AI Pricing updated 5 lines of page text.
+- Receipt: changes/mistral-pricing-2026-12-05.html (Markdown: changes/mistral-pricing-2026-12-05.md)
+- Summary: Mistral AI's pricing page, captured 2026-11-27 and 2026-12-05, changed the Project Folders allowance from "Up to 1,000" to three tier values of 2, 100, and 100. The entry tier drops to 2 folders, a 99.8% reduction from 1,000, while the two higher tiers fall to 100. Source: https://mistral.ai/pricing.
 
 ```diff
 --- a
@@ -24,247 +24,10 @@
  Generate and edit high-quality AI images, turning ideas into visuals with just a few words.
 ```
 
-### Stripe API Upgrades (2026-12-03 to 2026-12-05)
-- URL: https://docs.stripe.com/upgrades
-- Receipt: changes/stripe-upgrades-2026-12-05.html
-- Summary: On 2026-12-05, Stripe API Upgrades changed wording from "Both handlers try to insert the same key:" to "Both handlers save the same key in your processed-event store:".
-
-```diff
---- a
-+++ b
-@@ -185,51 +185,12 @@
- - Thin handler: idempotencyKey = event.snapshot_event |  | event.id → "evt_abc123"
- -
--Both handlers try to insert the same key:
--- Snapshot handler: INSERT INTO ... VALUES ('evt_abc123', ...) > succeeds
--- Thin handler: INSERT INTO ... VALUES ('evt_abc123', ...) > unique constraint violation
-+Both handlers save the same key in your processed-event store:
-+- The first handler saves evt_abc123 and creates the customer.
-+- The second handler finds evt_abc123 and skips the event.
- -
- Result: The customer is created once.
--First, set up an idempotency database table:
--CREATE TABLE event_idempotency (
--idempotency_key TEXT PRIMARY KEY ,
--event_type TEXT NOT NULL ,
--processed_at INTEGER NOT NULL ) ;
--Next, implement the idempotency helper:
--// Try to insert idempotency key. Returns true if successfully inserted, false if duplicate. function tryInsertIdempotencyKey ( idempotencyKey , eventType ) { // ON CONFLICT DO NOTHING skips the insert when the key already exists, so the // result doesn't depend on driver-specific error codes. Use your database's // equivalent (for example, INSERT IGNORE in MySQL). const result = db
--. prepare ( `
--INSERT INTO event_idempotency (idempotency_key, event_type, processed_at)
--VALUES (?, ?, ?)
--ON CONFLICT (idempotency_key) DO NOTHING
--` , ) . run ( idempotencyKey , eventType , Date . now ( ) ) ; return result . changes === 1 ; // false means duplicate - event already processed }
--If processing fails after the key is inserted, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event, and the event is never processed:
--// Delete an idempotency key so that Stripe's retry processes the event again. function releaseIdempotencyKey ( idempotencyKey ) {
--db . prepare ( 'DELETE FROM event_idempotency WHERE idempotency_key = ?' ) . run (
--idempotencyKey , ) ; }
--Update both handlers to use this pattern. First, update the snapshot handler :
--const stripe = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY ) ;
--app . post ( '/webhook/snapshot' ,
--express . raw ( { type : 'application/json' } ) , ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const snapshotWebhookSecret = process . env . SNAPSHOT_WEBHOOK_SECRET ; let insertedKey = null ; try { const event = stripe . webhooks . constructEvent (
--req . body ,
--sig ,
--snapshotWebhookSecret , ) ; // For snapshot events, idempotency key is just the event ID const idempotencyKey = event . id ; // Try to insert idempotency key. If fails (duplicate), skip processing. if ( ! tryInsertIdempotencyKey ( idempotencyKey , event . type ) ) {
--console . log ( ` Already processed: ${ idempotencyKey } ` ) ; return res . sendStatus ( 200 ) ; }
--insertedKey = idempotencyKey ; // Process the event if ( event . type === 'customer.created' ) { createCustomerInDatabase ( event . data . object ) ; }
--res . sendStatus ( 200 ) ; } catch ( err ) { // Release the key so that Stripe's retry processes the event again if ( insertedKey ) releaseIdempotencyKey ( insertedKey ) ;
--console . log ( ` Webhook Error: ${ err . message } ` ) ;
--res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
--Next, update the thin handler :
--const SHADOW_MODE = process . env . SHADOW_MODE !== 'false' ;
--app . post ( '/webhook/thin' ,
--express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; let insertedKey = null ; try { const thinNotification = client . parseEventNotification (
--req . body ,
--sig ,
--thinWebhookSecret , ) ; const event = await thinNotification . fetchEvent ( ) ; // For the thin version of snapshot events, use snapshot_event if present, otherwise event ID const idempotencyKey = event . snapshot_event |  | event . id ; // Check idempotency first to avoid unnecessary work if ( ! SHADOW_MODE ) { // Try to insert idempotency key. If fails (duplicate), skip processing. if ( ! tryInsertIdempotencyKey ( idempotencyKey , event . type ) ) {
--console . log ( ` Already processed: ${ idempotencyKey } ` ) ; return res . sendStatus ( 200 ) ; }
--insertedKey = idempotencyKey ; } // Process the event if ( event . type === 'v1.customer.created' ) { const customer = await thinNotification . fetchRelatedObject ( ) ; if ( ! SHADOW_MODE ) { // Process the event createCustomerInDatabase ( customer ) ; } else {
--console . log ( ` [SHADOW] Would create customer: ${ customer . id } ` ) ;
--console . log ( ` [SHADOW] Idempotency key: ${ idempotencyKey } ` ) ; } }
--res . sendStatus ( 200 ) ; } catch ( err ) { // Release the key so that Stripe's retry processes the event again if ( insertedKey ) releaseIdempotencyKey ( insertedKey ) ;
--console . log ( ` Webhook Error: ${ err . message } ` ) ;
--res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
-+// Snapshot handler const idempotencyKey = event . id ; // Thin handler. snapshot_event is the snapshot event ID when Stripe sent both. const idempotencyKey = event . snapshot_event |  | event . id ;
-+Save that key before you process the event. If processing fails, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event.
-+If you already store processed events, save this key there. For a complete handler, including one example table, see Handle duplicate snapshot and thin events .
- Monitor the cutover
- With both handlers writing to your database:
-@@ -241,5 +202,5 @@
- Keep the overlap window short (a few hours to a day at most). This limits the period during which you process events twice, and it simplifies troubleshooting if issues arise.
- ### Retire the snapshot destination
--After the thin event handler processes events reliably for a comfortable period of time, you can retire the snapshot destination.
-+After the thin handler processes events reliably, disable the snapshot destination. Keep the snapshot handler code until the thin handler has succeeded for one full cycle of your slowest event. For a monthly Billing event, that means one billing cycle.
- Phase 1: Disable (keep code in place)
- - In the Stripe Dashboard, go to Event destinations .
-```
-
-### Vercel Limits (2026-12-02 to 2026-12-05)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-05.html
-- Summary: On 2026-12-05, Vercel Limits changed wording from "Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-gr" to "Integration retrieval per minute (Single). | api-integrations-integration-get | 100 | 60 |".
-
-```diff
---- a
-+++ b
-@@ -157,8 +157,5 @@
- Abuse report creation per minute. | api-abuse-create-report | 200 | 60 | owner
- Artifacts requests per minute (Free). | api-artifacts-free | 300 | 60 | owner
--Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-groups | 30 | 60 | owner
--Requests per minute to fetch the microfrontends config for a team. | api-microfrontends-config | 30 | 60 | owner
- Requests per minute to fetch the deployment of the best default app. | api-microfrontends-best-default-app-deployment | 30 | 60 | owner
--Artifacts requests per minute (Paid). | api-artifacts-paid | 30000 | 60 | owner
- Remote Cache purge requests per minute. | api-artifacts-remote-caching-purge | 5 | 60 | owner
- Project production deployment per minute. | api-projects-production-deployment | 500 | 60 | user
-@@ -169,10 +166,7 @@
- Project expiration unlock requests per minute. | api-projects-expiration-unlock | 200 | 60 | owner
- Project release configuration updates per minute. | api-projects-rolling-release | 100 | 60 | owner
--Project domains get per minute. | api-projects-domains-get | 500 | 60 | user
- Get project domains count per minute. | api-projects-domains-get-count | 100 | 60 | user
--Project domains verification per minute. | api-projects-domains-verify | 100 | 60 | user
- Project branches get per minute. | api-projects-branches-get | 100 | 60 | user
- Project branches get search per minute. | api-projects-branches-get-search | 500 | 60 | user
--Project domain creation, update, or remove per minute. | api-projects-domains-post | 100 | 60 | owner
- Project protection bypass creation, update, or remove per minute. | api-projects-protection-bypass-patch | 100 | 60 | owner
- Listing Deployment Protection Exceptions per minute | api-projects-deployment-protection-exceptions-list | 250 | 60 | owner
-@@ -186,7 +180,5 @@
- Project client certificate retrievals per minute. | api-projects-client-cert-get | 300 | 60 | owner
- Project environment variable batch deletions per minute. | api-projects-environment-variable-batch-delete | 60 | 60 | owner
--Project environment variable pulls per minute. | api-environment-pull | 500 | 60 | owner
- Custom deployment suffix changes per hour. | api-custom-suffix | 5 | 3600 | owner
--Deploy hook triggers per hour. | api-deploy-hook-trigger | 60 | 3600 | owner
- Deployments retrieval per minute. | api-deployments-get | 500 | 60 | user
- Deployments retrieval per minute (Enterprise). | api-deployments-get-enterprise | 2000 | 60 | user
-@@ -230,69 +222,11 @@
- Domain DNSSEC DS record creation per minute. | api-domains-create-dnssec | 30 | 60 | owner
- Domain DNSSEC DS record deletion per minute. | api-domains-delete-dnssec | 30 | 60 | owner
--Events retrieval per minute. | api-events-get | 60 | 60 | user
--Event types listing per minute. | api-events-list-types | 60 | 60 | user
--Events retrieval per minute. | api-events-audit-log-post | 10 | 60 | user
--Download Audit Log exports per minute. | api-events-audit-log-get | 5 | 60 | user
--Setup up Audit Log Stream per minute | api-events-audit-log-stream | 10 | 60 | user
--Check Audit Log Stream status per minute | api-events-audit-log-stream-status | 30 | 60 | user
--Plan retrieval per minute. | api-plan-get | 120 | 60 | owner
--Plan update per hour. | api-plan-put | 60 | 3600 | owner
- Requests to self-unblock per hour. | api-plan-increase-block-threshold | 5 | 3600 | owner
--Team deletion per hour. | api-teams-delete | 20 | 3600 | user
--Team retrieval per minute. | api-teams-get | 600 | 60 | user
--Team retrieval per minute. | api-teams-get-available-roles | 600 | 60 | user
--Team update per hour. | api-teams-patch | 100 | 3600 | user
- Requests per minute to patch the microfrontends groups for a team. | api-teams-microfrontends-patch | 10 | 60 | user
--Team SSO configuration per hour. | api-teams-sso-configure | 100 | 3600 | user
--Team creation per day (Free). | api-teams-post-free | 5 | 86400 | user
--Team creation per day (Paid). | api-teams-post-paid | 25 | 86400 | user
--Team slug creation per hour. | api-teams-post-slug | 200 | 3600 | user
--Team slug update per week. | api-teams-update-slug | 6 | 604800 | owner
--Team exclusivity creation per team per hour. | api-teams-post-git-exclusivity | 10 | 3600 | owner
- Team exclusivity update per team per hour. | api-teams-patch-git-exclusivity | 10 | 3600 | owner
--Team exclusivity delete per team per hour. | api-teams-delete-git-exclusivity | 10 | 3600 | owner
--Team exclusivity list per user per minute. | api-teams-list-git-exclusivity | 120 | 60 | user
--Git exclusivity get per user per minute. | api-teams-get-git-exclusivity | 120 | 60 | user
--Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
--Team member deletion per ten minutes. | api-team-members-delete | 500 | 600 | owner
--Team member retrieval per minute. | api-team-members-get | 120 | 60 | owner
--Team member update per ten minutes. | api-team-members-patch | 40 | 600 | owner
- Team member creation per hour (Free). | api-team-members-post-free | 50 | 3600 | owner
- Team member creation per hour (Paid). | api-team-members-post-paid | 150 | 3600 | owner
- Team member creation per hour (Enterprise). | api-team-members-post-enterprise | 300 | 3600 | owner
--Team member creation (batch) | api-team-members-post-batch | 1 | 1 | owner
--Team invite requests per hour. | api-team-members-post-request | 10 | 3600 | user
- Team invite retrieval per minute. | api-team-members-get-invite | 120 | 60 | owner
--Requests to bulk update project retention per minute. | api-teams-bulk-update-project-retention | 1 | 60 | owner
--Requests to list teams eligible for merge per minute. | api-merge-list | 60 | 60 | user
--Requests to get the status of a merge per minute. | api-merge-status | 120 | 60 | user
--Requests to create merge plans per minute. | api-merge-plan | 20 | 60 | user
--Requests to create merge plans per minute. | api-merge-start | 20 | 60 | user
--Organizations retrieval per minute. | api-organizations-get | 120 | 60 | owner
--User retrieval per minute. | api-www-user-get | 500 | 60 | owner
--User update per minute. | api-www-user-patch | 60 | 60 | owner
--Username update per week. | api-www-user-update-username | 6 | 604800 | owner
--Uploads per day (Free). | api-upload-free | 5000 | 86400 | owner
--Uploads per day (Pro). | api-upload-paid | 40000 | 86400 | owner
--Uploads per day (Enterprise). | api-upload-enterprise | 80000 | 86400 | owner
--API key creation per team per hour. | api-keys-post-team | 500 | 3600 | team
-```
-
-### Railway Pricing (2026-12-02 to 2026-12-04)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
-
-```diff
---- a
-+++ b
-@@ -116,4 +116,32 @@
- $0.05 per GB
- for sandboxes
-+## Commonly Asked Questions
-+Which plan is right for me?
-+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
-+What does the Free plan include?
-+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+Do services on the Free plan sleep or spin down?
-+Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
-+How does the trial work?
-+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
-+How does the Hobby plan included usage work?
-+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
-+Does included usage on Hobby accumulate?
-+Included usage is reset at the end of every billing cycle and does not accumulate over time.
-+How are sandboxes billed?
-+Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
-+How can I get a receipt?
-+When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
-+How to add company details on my invoice?
-+Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
-+What payment methods are accepted?
-+Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
-+Can I try Railway without a credit card?
-+Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
-+Can I upgrade or downgrade at any time?
-+You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
-+What happens when I cancel my subscription?
-+When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
-+For more information, check out the docs. .
- ## Compare features
- Free
-@@ -378,30 +406,2 @@
- Dillon Chen
- Founder at Common
--## Commonly Asked Questions
--Which plan is right for me?
--Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
--What does the Free plan include?
--The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
--Do services on the Free plan sleep or spin down?
--Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
--How does the trial work?
--Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
--How does the Hobby plan included usage work?
--Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
--Does included usage on Hobby accumulate?
--Included usage is reset at the end of every billing cycle and does not accumulate over time.
--How are sandboxes billed?
--Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
--How can I get a receipt?
--When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
--How to add company details on my invoice?
--Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
--What payment methods are accepted?
--Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
--Can I try Railway without a credit card?
--Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
--Can I upgrade or downgrade at any time?
--You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
--What happens when I cancel my subscription?
--When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
--For more information, check out the docs. .
-```
-
-### Anthropic Release Notes (2026-12-04 to 2026-12-04)
+### Anthropic Claude Enterprise file checks enter beta, December 2026 (2026-12-04 to 2026-12-04)
 - URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-04-c76abb.html
-- Summary: On 2026-12-04, Anthropic Release Notes added: "December 4, 2026".
+- Receipt: changes/anthropic-release-notes-2026-12-04-c76abb.html (Markdown: changes/anthropic-release-notes-2026-12-04-c76abb.md)
+- Summary: Anthropic's release notes overview added a December 4, 2026 entry introducing beta file checks for Inference hooks, available to Claude Enterprise organizations. Previously the page's newest entry was December 3, 2026; the delta is one new section, with no changes to that prior Terraform provider note. The new control lets an AI security server allow or deny some files members upload on claude.ai before storage. URL: https://docs.anthropic.com/en/release-notes/overview
 
 ```diff
 --- a
@@ -278,10 +41,10 @@
  - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
 ```
 
-### PostHog Pricing (2026-12-03 to 2026-12-04)
+### PostHog Replay Vision Credits Cut 2500 to 1000 in 2026 (2026-12-03 to 2026-12-04)
 - URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-04.html
-- Summary: On 2026-12-04, PostHog Pricing changed wording from "2500 credits (worth $25)" to "1,000 credits (worth $10)".
+- Receipt: changes/posthog-pricing-2026-12-04.html (Markdown: changes/posthog-pricing-2026-12-04.md)
+- Summary: Between 3 and 4 December 2026, the PostHog pricing page (https://posthog.com/pricing) changed the Replay Vision allocation in two plan blocks from 2,500 credits, stated as worth $25, to 1,000 credits, stated as worth $10 — a reduction of 1,500 credits, with stated worth falling from $25 to $10. The adjacent PostHog Desktop Beta line stayed at 2,000 credits worth $20.
 
 ```diff
 --- a
@@ -302,98 +65,10 @@
  2000 credits (worth $20)
 ```
 
-### Cohere Pricing (2026-11-28 to 2026-12-04)
-- URL: https://cohere.com/pricing
-- Receipt: changes/cohere-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Reserved capacity available. Please contact sales for details. Monthly and annual commit p".
-
-```diff
---- a
-+++ b
-@@ -213,4 +213,50 @@
- Speak to sales
- Model Vault Pricing
-+Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
-+All prices in USD. Pricing does not indicate GPU availability.
-+## Frequently asked questions
-+-
-+How do I inquire about model customization and private deployment?
-+Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
-+-
-+How do I get a Trial API key?
-+When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
-+-
-+How do I get a Production API key?
-+To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
-+-
-+What's the difference between a Trial API key and Production API key?
-+API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
-+-
-+Are there any account limitations upon signup?
-+Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
-+-
-+What's the difference between an organization and a personal account?
-+At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
-+-
-+Which model should I pick?
-+Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
-+-
-+When do I get billed?
-+API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.
-+-
-+The endpoint I'm using is billed by token. What is a token?
-+Language models understand "tokens" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .
-+-
-+Where do I find pricing for our legacy models?
-+For existing customers:
-+- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output
-+- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output
-+- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output
-+- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output
-+Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output
-+-
-+What is the cost for accessing the research Aya models via the API?
-+Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .
-+-
-+How is a "search" defined for Rerank pricing?
-+A single search unit is defined as one query with up to 100 documents to be ranked.
-+If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.
-+This ensures consistent performance and accurate pricing when working with longer documents.
- GPU Type
- Model Vault Encrypted
-@@ -252,50 +298,4 @@
- $12.50
- $10.00
--Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
--All prices in USD. Pricing does not indicate GPU availability.
--## Frequently asked questions
---
--How do I inquire about model customization and private deployment?
--Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
---
--How do I get a Trial API key?
--When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
---
--How do I get a Production API key?
--To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
---
--What's the difference between a Trial API key and Production API key?
--API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
---
--Are there any account limitations upon signup?
--Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
---
--What's the difference between an organization and a personal account?
--At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
---
--Which model should I pick?
--Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
-```
-
-### Anthropic Release Notes (2026-12-02 to 2026-12-04)
+### Anthropic launches beta Terraform provider December 2026 (2026-12-02 to 2026-12-04)
 - URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-04.html
-- Summary: On 2026-12-04, Anthropic Release Notes added: "December 3, 2026".
+- Receipt: changes/anthropic-release-notes-2026-12-04.html (Markdown: changes/anthropic-release-notes-2026-12-04.md)
+- Summary: Anthropic added a December 3, 2026 release note launching a beta Terraform provider, absent from the December 2, 2026 page. The provider manages organization resources and Claude Managed Agents resources, with broader coverage on Google Cloud and AWS and a narrower Bedrock set. Source: https://docs.anthropic.com/en/release-notes/overview.
 
 ```diff
 --- a
@@ -407,10 +82,10 @@
  - We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .
 ```
 
-### Slack Pricing (2026-11-28 to 2026-12-04)
+### Slack Enterprise+ drops $45 list price, adds CRM 2026 (2026-11-28 to 2026-12-04)
 - URL: https://slack.com/pricing
-- Receipt: changes/slack-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Slack Pricing changed wording from "per user / month, when paying annually" to "Includes Slack CRM".
+- Receipt: changes/slack-pricing-2026-12-04.html (Markdown: changes/slack-pricing-2026-12-04.md)
+- Summary: Between 2026-11-28 and 2026-12-04, Slack's pricing page at https://slack.com/pricing removed the published Enterprise+ rate of $45 USD per user/month when paying annually, replacing it with "Contact sales for pricing." The same update introduces Slack CRM, described as free with Business+ and built on Salesforce, while recasting prior CRM capabilities as Slack CRM features available upon request.
 
 ```diff
 --- a
@@ -495,27 +170,10 @@
 +Pre-built Slackbot Skills
 ```
 
-### Linear Pricing (2026-12-02 to 2026-12-04)
-- URL: https://linear.app/pricing
-- Receipt: changes/linear-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Linear Pricing updated 2 lines of page text.
-
-```diff
---- a
-+++ b
-@@ -8,5 +8,5 @@
- - Agent platform
- - Linear Agent
--- Loops
-+- Automations
- Get started Get started
- ### Basic
-```
-
-### Vercel Pricing (2026-11-26 to 2026-12-04)
+### Vercel Pricing Adds $200 Priority Projects, Raises Firewall Limits 2026 (2026-11-26 to 2026-12-04)
 - URL: https://vercel.com/pricing
-- Receipt: changes/vercel-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Vercel Pricing added: "Priority Projects".
+- Receipt: changes/vercel-pricing-2026-12-04.html (Markdown: changes/vercel-pricing-2026-12-04.md)
+- Summary: Between 2026-11-26 and 2026-12-04, Vercel's pricing page (https://vercel.com/pricing) adds a Priority Projects add-on at $200 per project per month and Page Integrity at $2 per 1,000 views. Higher Firewall Limits rise from 100 rules / 100 IPs / 30 bypasses to 500 rules / 500 IPs / 200 bypasses. Unverified Bot Visibility & Rules, Firewall & Bot Anomaly Alerts and Traffic Sources were added with '-' values, not 'Custom'. No earlier Wayback snapshot existed.
 
 ```diff
 --- a
@@ -545,124 +203,10 @@
  ### Content, Caching & Optimization
 ```
 
-### Stripe Pricing (2026-11-26 to 2026-12-04)
-- URL: https://stripe.com/pricing
-- Receipt: changes/stripe-pricing-2026-12-04.html
-- Summary: On 2026-12-04, Stripe Pricing added: "AI model access, routing, and governance".
-
-```diff
---- a
-+++ b
-@@ -102,4 +102,7 @@
- Identity
- Online identity verification
-+-
-+OpenRouter
-+AI model access, routing, and governance
- Stripe Sessions 2027
- Join us in San Francisco to see what's next for the AI economy.
-@@ -327,4 +330,7 @@
- Identity
- Online identity verification
-+-
-+OpenRouter
-+AI model access, routing, and governance
- Stripe Sessions 2027
- Join us in San Francisco to see what's next for the AI economy.
-```
-
-### Stripe API Upgrades (2026-12-02 to 2026-12-03)
-- URL: https://docs.stripe.com/upgrades
-- Receipt: changes/stripe-upgrades-2026-12-03.html
-- Summary: On 2026-12-03, Stripe API Upgrades changed wording from "Review each event destination that receives snapshot events, including webhook endpoints a" to "We recommend using thin events instead of snapshot events for your event destinations. Thi".
-
-```diff
---- a
-+++ b
-@@ -86,34 +86,171 @@
- View your API requests in the Overview tab of Workbench .
- ## Update your event destinations
--Review each event destination that receives snapshot events, including webhook endpoints and cloud destinations for Amazon EventBridge and Azure Event Grid. For snapshot events, the destination's snapshot_api_version property controls the API version used to render the event payload. This setting is independent of the API version used by your server-side SDK. Thin event payloads are unversioned.
--You can set snapshot_api_version only when you create an event destination. To use a different API version, create and test a destination configured with that version before deleting the existing destination. If both destinations are active during the migration, your event handler must be idempotent because Stripe delivers subscribed events to both destinations.
--## Update your webhook endpoints
--To upgrade your webhook endpoints, you need to verify incoming webhook signatures and allow traffic from Stripe public IP addresses . You also need to create new endpoints, redirect traffic to them, then disable the old endpoints.
--Create new disabled webhook endpoints
--Create a new webhook endpoint with the following parameters:
--- url : the same URL as your original webhook endpoint, but add a query parameter to distinguish between events sent to the two different endpoints. For example https://example.com/webhooks?version=2024-04-10 .
--- enabled_events : the same events as your original webhook endpoint.
--- api_version : the API version you want to upgrade to. If you're upgrading to the latest API version, you can use the Dashboard or the API to create the endpoint. For other versions, use the API to set a specific version.
--After you create the new webhook endpoint, disable it. You'll re-enable it in the next step.
--Update your webhook code to ignore events sent to the new endpoint
--Update your event processing code:
--- If the query parameter is for the older API version, process it as usual.
--- If the query parameter is for the newer API version, ignore the event and return a 200 response to prevent delivery retries.
--Next, enable the new webhook endpoint that you created in the previous step. At this point every event is sent twice: once with the old API version and once with the new one.
--Update your webhook code to process events for the new endpoints
--Update your event processing code:
--- If the query parameter is for the older version, ignore the event. We recommend returning a 400 status to let Stripe automatically retry the event. This ensures that if you need to revert, events are re-sent to the older webhook endpoint.
--- If the query parameter is for the new version, process it.
--Monitor your webhook endpoints
--Monitor traffic to the new webhook endpoints to confirm that they process events correctly.
--If events aren't being correctly handled by your new code, try the following:
--- Revert to the earlier version of your code.
--- Temporarily disable the new webhook endpoint.
--- Process the failed events (if you returned a 400 status as described in the previous step, Stripe automatically resends all the events).
--- Investigate and fix the issue.
--- Enable the new webhook endpoint and resume monitoring.
--Disable the old webhook endpoint
--After the upgrade is successful, disable the old webhook endpoint to stop your server from returning 400 status. If you don't disable it, this might cause issues with integrations that rely on a 200 response.
--After you disable the old webhook endpoint, Stripe won't re-deliver events that returned a 400 .
-+We recommend using thin events instead of snapshot events for your event destinations. Thin event payloads don't change across API versions. If you're already using thin events, you don't need to update your event destinations for this or future upgrades. If you're not using thin events, migrate during this upgrade. Only keep snapshot events if your integration needs a point-in-time view of the object or needs to see which fields changed without making another API call.
-+-
-+If you don't have any event destinations : Create thin event destinations instead of snapshot webhook endpoints. Follow Set up events . You don't need to follow the migration steps.
-+-
-+If you have event destinations that receive snapshot events : Migrate from snapshot events to thin events. Follow the steps in the Thin events tab as part of your upgrade process, and see the migration guide for additional details and troubleshooting. You create a thin event destination and run it in parallel with your existing destination. Test your thin event handler in shadow mode (logging actions without changing data) so you can switch without disrupting production.
-+Before you switch, confirm that each event type your handler uses has a thin event equivalent of a snapshot event . For each thin event, your handler makes an API call to fetch the related object. The object reflects its latest state, not its state when the event occurred. The API call uses the API version that your SDK sets, so the object matches the rest of your integration.
-+Thin events
-+Snapshot events
-+Thin events provide a lightweight, version-stable alternative to snapshot events. Instead of receiving full resource objects in webhook payloads, you receive compact notifications and fetch the details you need. The thin event notification payload and destination configuration remain stable across API version upgrades, so you don't need to update your event destinations when you upgrade. Resources and events that you fetch from the API still follow standard API versioning behavior .
-+### Before you begin
-+Make sure you have:
-+- Access to your webhook endpoint code to add a new route
-+- Permission to create event destinations in your Stripe Dashboard or with the API. Use a restricted API key with Write access to event destinations and Read access to the relevant resources rather than your secret key.
-+- Access to a sandbox to validate the migration before touching production
-+- Monitoring and logging to compare behavior between handlers
-+- Signature verification configured for your new endpoint, and your server configured to only accept requests from Stripe's IP addresses
-+Warning
-+Complete this entire migration process in a sandbox before attempting it in live mode.
-+### Add a thin webhook route
-+Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.
-+const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY , {
-+apiVersion : '2026-09-30.endive' , } ) ; const app = express ( ) ; // New thin event endpoint
-+app . post ( '/webhook/thin' ,
-+express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; try { // Verify the signature and parse the thin event notification const thinNotification = client . parseEventNotification (
-+req . body ,
-+sig ,
-+thinWebhookSecret , ) ;
-+console . log ( ` Verified thin event: ${ thinNotification . id } ` ) ; // For now, just acknowledge receipt
-+res . sendStatus ( 200 ) ; } catch ( err ) {
-+console . log ( ` Webhook Error: ${ err . message } ` ) ;
-+res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
-+app . listen ( 3000 , ( ) => console . log ( 'Running on port 3000' ) ) ;
-+Deploy this change and verify that the endpoint is accessible.
-+### Create a thin event destination
-+In the Stripe Dashboard or API, create a new event destination configured for thin events.
-+Use the Dashboard
-+Use the API
-+- Go to Developers > Webhooks .
-+- Click Add destination .
-+- Under Payload style , select Thin .
-+- Subscribe to the same event types your snapshot destination uses, but with the v1. prefix:
-+- customer.created → v1.customer.created
-+- payment_intent.succeeded → v1.payment_intent.succeeded
-+- invoice.paid → v1.invoice.paid
-+- Enter your new endpoint URL (for example, https://example.com/webhook/thin )
-```
-
-### Together AI Pricing (2026-12-02 to 2026-12-03)
+### Together AI adds Step 5 pricing at $1.00, $0.10 cached, $2.70 in 2026 (2026-12-02 to 2026-12-03)
 - URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-03.html
-- Summary: On 2026-12-03, Together AI Pricing added: "$0.10 (cached)".
+- Receipt: changes/together-pricing-2026-12-03.html (Markdown: changes/together-pricing-2026-12-03.md)
+- Summary: Between 2026-12-02 and 2026-12-03, Together AI's pricing page (https://www.together.ai/pricing) added a Step 5 model entry in two table locations, with no prior Step 5 row. The first insertion contributes five lines (Step 5, $1.00, $0.10, cached, $2.70); the second contributes four (Step 5, $1.00, $0.10 cached, $2.70), differing only in line wrapping. Existing GLM-5.3-Flash at $0.15 is unchanged.
 
 ```diff
 --- a
@@ -688,30 +232,195 @@
  $0.15
 ```
 
-### PostHog Pricing (2026-12-02 to 2026-12-03)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-03.html
-- Summary: On 2026-12-03, PostHog Pricing changed wording from "We're transparent about what you actually pay for so you can decide whether to build or bu" to "We're transparent about what you actually pay for with events , recordings , and feature f".
+### Workers Logs pricing shifts to Observability model December 2026 (2026-11-26 to 2026-12-03)
+- URL: https://developers.cloudflare.com/workers/platform/pricing/
+- Receipt: changes/cloudflare-workers-pricing-2026-12-03.html (Markdown: changes/cloudflare-workers-pricing-2026-12-03.md)
+- Summary: On December 3, 2026, Cloudflare's Workers pricing page replaced the standalone Workers Logs table (Free: 200,000 events/day, 3-day retention; Paid: 20M/month included, +$0.60 per additional million, 7-day retention) with Cloudflare Observability pricing effective December 1, 2026. Ingestion and storage allowances now pool across included products at the account level; Enterprise contracts hold until renewal. Source: https://developers.cloudflare.com/workers/platform/pricing/
 
 ```diff
 --- a
 +++ b
-@@ -165,5 +165,5 @@
- - You can set billing limits on most products so you never get a surprise bill
- - We also offer discounts for startups and non-profits
--- We're transparent about what you actually pay for so you can decide whether to build or buy each part of our stack.
-+- We're transparent about what you actually pay for with events , recordings , and feature flags , so you can decide whether to build or buy each part of our stack.
- Estimating usage
- - Not sure what your volume looks like?Generate an AI estimateor add the tracking code to your site and check back in a few days - no credit card required.
-@@ -187,4 +187,8 @@
- ### What does the price of an event include?
- Collecting the event, processing it, storing it, and every query you run on it in PostHog. It also pays for the engineers who keep that pipeline running, so your data arrives complete and correct. Our docs explains each step.
-+### What does the price of a session recording include?
-+Recording the session without slowing your product down, masking private data on the device, storing the recording, and playback for everyone on your team. Our docs explain each step.
-+### What does the price of a feature flag include?
-+Answering on every page load, giving each user the same answer every time, targeting on your user data, and keeping your product working when something fails. You pay per flag request, not per flag, and experiments bill as flag requests too. Our docs explain each step.
- ### How long does PostHog retain data (events, recordings, logs)?
- Events are retained for 1 year on free plans and 2 years on pay-as-you-go plans. Platform packages let you set a custom retention policy to keep events for longer: up to 3 years on Boost, 5 years on Scale, and 7 years on Enterprise. For more information on data retention, see the events data retention docs .
+@@ -95,13 +95,8 @@
+ Existing Workers will not be impacted when changing the default usage model. You may change the usage model for individual Workers without affecting your account-wide default usage model.
+ ## Workers Logs
+-Workers Logs is included in both the Free and Paid Workers plans .
+-Log Events Written | Retention
+-Workers Free | 200,000 per day | 3 Days
+-Workers Paid | 20 million included per month
+-+$0.60 per additional million | 7 Days
+-Pricing change
+-Beginning December 1, 2026, Workers Logs will use Cloudflare Observability pricing . Until then, the Workers Logs pricing in this table applies.
++Workers Logs follows Cloudflare Observability pricing . Ingestion and storage allowances are shared across included products at the account level.
++This pricing applies starting December 1, 2026. Existing Enterprise customers retain their contract terms until renewal. Refer to Existing customers for details.
+ Workers Logs documentation
+-For more information and examples of Workers Logs billing , refer to the Workers Logs documentation .
++For more information, refer to the Workers Logs documentation and the Observability pricing example .
+ ## Workers Trace Events Logpush
+ Workers Logpush is only available on the Workers Paid plan.
+```
+
+### Railway Free plan monthly credits rise $1 to $5 (2026-11-29 to 2026-12-02)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-02.html (Markdown: changes/railway-pricing-2026-12-02.md)
+- Summary: Railway's Free plan monthly usage credits increased from $1 to $5 between the 2026-11-29 and 2026-12-02 captures of https://railway.com/pricing. The trial section and the pricing FAQ both reflect the new $5 monthly credit figure, while the plan's $0 price, sleep behavior, and infrastructure limits remain unchanged.
+
+```diff
+--- a
++++ b
+@@ -7,5 +7,5 @@
+ Trial: higher limits and $5 in credits for your first30 days
+ -
+-$1 of monthly usage credits, services wake on request
++$5 of monthly usage credits, services wake on request
+ -
+ Postgres, Redis, MySQL, MongoDB, and more
+@@ -382,5 +382,5 @@
+ Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
+ What does the Free plan include?
+-The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
++The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
+ Do services on the Free plan sleep or spin down?
+ Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
+```
+
+### Together AI Drops Orpheus TTS $15.00 Listing in 2026 (2026-11-26 to 2026-12-02)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-02.html (Markdown: changes/together-pricing-2026-12-02.md)
+- Summary: Together AI's pricing page at https://www.together.ai/pricing no longer lists Orpheus TTS between the 2026-11-26 and 2026-12-02 captures. Before the change, Orpheus TTS appeared at $15.00, positioned directly after Cartesia Sonic-3 ($65.00) and before Kokoro-82M TTS ($4.00); after, only the $65.00 and $4.00 entries remain in that block, a net reduction of one priced listing.
+
+```diff
+--- a
++++ b
+@@ -339,6 +339,4 @@
+ Cartesia Sonic-3
+ $65.00
+-Orpheus TTS
+-$15.00
+ Kokoro-82M TTS
+ $4.00
+```
+
+### PostHog pricing copy adds feature flags to billed items, 2026 (2026-12-01 to 2026-12-02)
+- URL: https://posthog.com/pricing
+- Receipt: changes/posthog-pricing-2026-12-02.html (Markdown: changes/posthog-pricing-2026-12-02.md)
+- Summary: On 2026-12-02, PostHog's pricing page at https://posthog.com/pricing changed the billing note from 'when you pay for an event or a session recording' to 'when you pay for an event, a session recording, or a feature flag.' No rates, quotas, or plan limits changed; the edit adds feature flags to the enumerated pay-per-use items on the page.
+
+```diff
+--- a
++++ b
+@@ -175,5 +175,5 @@
+ - We don't have loss-leader products that will go up in pricing later or get retired.
+ - We aim to match the cheapest competitor at every scale. Tell us if we're not! (Note: This doesn't include your buddy's two-person startup.)
+-- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
++- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event , a session recording , or a feature flag .
+ - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
+ - We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
+```
+
+### Neon cuts public network transfer overage to $0.09/GB in 2026 (2026-11-26 to 2026-12-02)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-02.html (Markdown: changes/neon-pricing-2026-12-02.md)
+- Summary: Neon lowered its Launch and Scale public network transfer overage rate from $0.10 per GB to $0.09 per GB, a 10% reduction, between the 2026-11-26 and 2026-12-02 snapshots of https://neon.tech/pricing. The 500 GB per project monthly included allowance is unchanged, as is the Free plan's 5 GB per project per month. The page's last-updated date moved from November 4, 2026 to December 1, 2026.
+
+```diff
+--- a
++++ b
+@@ -261,5 +261,5 @@
+ -
+ -
+-500 GB per project included then $0.10/GB
++500 GB per project included then $0.09/GB
+ -
+ -
+@@ -318,5 +318,5 @@
+ -
+ -
+-500 GB per project included then $0.10/GB
++500 GB per project included then $0.09/GB
+ -
+ $0.01 per GB
+@@ -335,5 +335,5 @@
+ -
+ Multiple options
+-Last updated on November 4, 2026
++Last updated on December 1, 2026
+ ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
+ -
+@@ -460,5 +460,5 @@
+ Public network transfer is counted per project, not per account:
+ - Free plan: 5 GB per project per month, across up to 100 projects
+-- Launch and Scale: 500 GB per project per month, then $0.10 per GB
++- Launch and Scale: 500 GB per project per month, then $0.09 per GB
+ Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
+ -
+```
+
+### Fly.io SSL certificates now billed full month, no proration (2026-11-27 to 2026-12-02)
+- URL: https://fly.io/docs/about/pricing/
+- Receipt: changes/fly-pricing-2026-12-02.html (Markdown: changes/fly-pricing-2026-12-02.md)
+- Summary: Fly.io's pricing page changed between November 27 and December 2, 2026, adding a non-proration rule for SSL certificates at https://fly.io/docs/about/pricing/. Previously the page listed $0.10/month per single-hostname certificate and $1/month per wildcard, with the first 10 single-hostname certificates free per organization but said nothing about partial months. It now states certificates are charged the full monthly price if they exist at any point in the month, including brief last-day creation or first-day deletion.
+
+```diff
+--- a
++++ b
+@@ -18,5 +18,5 @@
+ Dedicated IPv4 address | $2/month | Optional. Apps get a shared IPv4 address and IPv6 addresses at no charge
+ Static egress IP | $0.005/hour (~$3.60/month) | Optional
+-SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free
++SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free. Not prorated: you pay the full monthly price for a certificate that exists at any point in the month
+ Outbound data to the internet | $0.02/GB in North America and Europe
+ $0.04/GB in Asia Pacific, Oceania, and South America
+@@ -129,5 +129,5 @@
+ - Single hostname certificates: $0.10/mo
+ - Wildcard certificates: $1/mo
+-Every organization's first 10 single hostname certificates are free.
++Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.
+ ### Data transfer pricing
+ We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:
+```
+
+### Notion narrows 2026 Standard credit coverage for AI Meeting Notes, Autofill (2026-12-02 to 2026-12-02)
+- URL: https://www.notion.com/pricing
+- Receipt: changes/notion-pricing-2026-12-02-491cdc.html (Markdown: changes/notion-pricing-2026-12-02-491cdc.md)
+- Summary: On 2026-12-02, https://www.notion.com/pricing changed its Standard credits description from “Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.” to “Used for work where Notion picks the model, like Notion Agent on Auto.” The same edit appears in both the Workers Beta and Notion AI sections, removing AI Meeting Notes and Database Autofill from the stated examples. No credit quantity or price changed.
+
+```diff
+--- a
++++ b
+@@ -95,5 +95,5 @@
+ Workers Beta
+ -
+-Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
++Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.
+ 1,500 Standard credits / month
+ -
+@@ -184,5 +184,5 @@
+ Granular database permissions
+ Notion AI
+-Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
++Used for work where Notion picks the model, like Notion Agent on Auto.
+ Standard Credits
+ Limited Trial
+```
+
+### OpenAI adds gpt-realtime-2, gpt-live-1 June 2027 shutdowns (2026-12-01 to 2026-12-02)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-02.html (Markdown: changes/openai-deprecations-2026-12-02.md)
+- Summary: OpenAI's deprecations page added two entries between 2026-12-01 and 2026-12-02: gpt-realtime-2 and gpt-live-1 now show Deprecated status, Jun 1, 2027 shutdown dates, and replacement models gpt-realtime-2.1 and gpt-live-1.1, with a Dec 1, 2026 notice date for both. A speech-migration line also gained a GPT-Live guide link. URL: https://platform.openai.com/docs/deprecations.
+
+```diff
+--- a
++++ b
+@@ -44,6 +44,8 @@
+ Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026
+ Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026
++Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026
++Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026
+ Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.
+-For speech migrations, see the Realtime API guide and the transcription guide .
++For speech migrations, see the Realtime API guide , the GPT-Live guide , and the transcription guide .
+ ## Feature and endpoint deprecations
+ Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
 ```
 
 

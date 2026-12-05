@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 import difflib
 import hashlib
@@ -254,6 +255,32 @@ def is_blocked_or_junk(text: str) -> bool:
     return any(marker in lower for marker in BLOCK_MARKERS)
 
 
+_ALNUM_TOK_RE = re.compile(r"[a-z0-9$%]+")
+
+
+def _alnum_stream(text: str) -> str:
+    return " ".join(_ALNUM_TOK_RE.findall(text.lower()))
+
+
+def _semantic_line_bag(lines: list[str]) -> Counter[str]:
+    bag: Counter[str] = Counter()
+    for ln in lines:
+        norm = _alnum_stream(ln)
+        if len(norm) >= 2:
+            bag[norm] += 1
+    return bag
+
+
+def _is_semantic_diff_noise(old_lines: list[str], new_lines: list[str]) -> bool:
+    """Return True if diff is only DOM-block reordering, whitespace, or punctuation."""
+    if _alnum_stream("\n".join(old_lines)) == _alnum_stream("\n".join(new_lines)):
+        return True
+    old_bag = _semantic_line_bag(old_lines)
+    new_bag = _semantic_line_bag(new_lines)
+    net_changed = sum((old_bag - new_bag).values()) + sum((new_bag - old_bag).values())
+    return net_changed < MIN_CHANGED_LINES
+
+
 def evaluate_diff(old_text: str, new_text: str) -> dict | None:
     """Return diff metrics if change is meaningful and non-junk, else None."""
     old_text = normalize_text(old_text)
@@ -264,6 +291,8 @@ def evaluate_diff(old_text: str, new_text: str) -> dict | None:
         return None
     old_lines = old_text.splitlines()
     new_lines = new_text.splitlines()
+    if _is_semantic_diff_noise(old_lines, new_lines):
+        return None
     diff_lines = list(difflib.unified_diff(old_lines, new_lines, fromfile="a", tofile="b", lineterm="", n=2))
     if not diff_lines:
         return None
@@ -281,6 +310,38 @@ def evaluate_diff(old_text: str, new_text: str) -> dict | None:
         "change_ratio": round(ratio, 4),
         "word_count_b": word_count(new_text),
     }
+
+
+def prune_noise_entries(cfg: dict) -> tuple[int, int]:
+    """Remove DOM-reorder/punctuation noise from fresh-changes.json and orphan files."""
+    fresh = load_json(DATA_DIR / "fresh-changes.json", [])
+    kept: list[dict] = []
+    removed: list[dict] = []
+    for e in fresh:
+        rem_lines = [ln[1:] for ln in e.get("unified_diff", "").splitlines() if ln.startswith("-") and not ln.startswith("---")]
+        add_lines = [ln[1:] for ln in e.get("unified_diff", "").splitlines() if ln.startswith("+") and not ln.startswith("+++")]
+        if _is_semantic_diff_noise(rem_lines, add_lines):
+            removed.append(e)
+        else:
+            kept.append(e)
+
+    for e in removed:
+        for rel in (e.get("file"), (e.get("file") or "").removesuffix(".html") + ".md"):
+            if rel:
+                p = ROOT / rel
+                if p.exists():
+                    p.unlink()
+
+    save_json(DATA_DIR / "fresh-changes.json", kept)
+    watchlist = load_json(DATA_DIR / "watchlist.json", [])
+    status_obj = load_json(DATA_DIR / "run-status.json", {})
+    status_obj["fresh_changes_count"] = len(kept)
+    save_json(DATA_DIR / "run-status.json", status_obj)
+    rebuild_site_indexes(cfg, kept, status_obj, watchlist)
+    for e in removed:
+        print(f"PRUNED {e['file']} ({e['summary'][:80]})")
+    print(f"Pruned {len(removed)} noise entries: {len(fresh)} -> {len(kept)} remaining.")
+    return len(fresh), len(kept)
 
 
 def extract_highlights(unified_diff: str, limit: int = 3) -> tuple[list[str], list[str]]:
@@ -560,10 +621,67 @@ def issue_suggest_url(cfg: dict) -> str:
     return f"https://github.com/{repo}/issues/new?{params}"
 
 
+def is_material_entry(entry: dict) -> bool:
+    ag = entry.get("autogeo")
+    return True if not isinstance(ag, dict) else bool(ag.get("material", True))
+
+
+def entry_headline(entry: dict) -> str:
+    ag = entry.get("autogeo")
+    if isinstance(ag, dict) and entry.get("autogeo_status") == "approved" and ag.get("headline"):
+        return str(ag["headline"]).strip()
+    return f"{entry['name']} change ({entry['timestamp_b'][:10]})"
+
+
+def entry_summary(entry: dict) -> str:
+    ag = entry.get("autogeo")
+    if isinstance(ag, dict) and entry.get("autogeo_status") == "approved" and ag.get("summary"):
+        return str(ag["summary"]).strip()
+    return entry["summary"]
+
+
+def render_fresh_change_md(entry: dict, cfg: dict) -> str:
+    headline = entry_headline(entry)
+    summary = entry_summary(entry)
+    date_a = entry["timestamp_a"][:10]
+    date_b = entry["timestamp_b"][:10]
+    base = cfg["base_url"].rstrip("/")
+    ag = entry.get("autogeo") if entry.get("autogeo_status") == "approved" else None
+    if ag and ag.get("bullets"):
+        bullets = [f"- {b}" for b in ag["bullets"]]
+    else:
+        bef, aft = extract_highlights(entry["unified_diff"], limit=3)
+        bullets = [f"- Removed ({date_a}): {b}" for b in bef] + [f"- Added ({date_b}): {a}" for a in aft]
+    if not bullets:
+        bullets = [f"- Updated {entry.get('changed_lines', 'several')} lines between {date_a} and {date_b}."]
+
+    wb_a = entry.get("wayback_a")
+    wb_b = entry.get("wayback_b")
+    cap_a = f"{wb_a['archive_url']} (CDX `{wb_a['cdx_digest']}`)" if wb_a else f"`SHA256 {entry['sha256_a']}`"
+    cap_b = f"{wb_b['archive_url']} (CDX `{wb_b['cdx_digest']}`)" if wb_b else f"`SHA256 {entry['sha256_b']}`"
+    ctx_block = f"\n## Context & Practical Impact\n\n{ag['context']}\n" if (ag and ag.get("context")) else ""
+    return (
+        f"# {headline}\n\n"
+        f"{summary}\n\n"
+        f"## Verified Spec Changes ({date_a} -> {date_b})\n\n"
+        + "\n".join(bullets)
+        + "\n"
+        + ctx_block
+        + f"\n## Sources & Verification\n\n"
+        f"- **Official URL:** {entry['url']}\n"
+        f"- **Earlier Snapshot ({entry['timestamp_a']}):** {cap_a}\n"
+        f"- **Later Snapshot ({entry['timestamp_b']}):** {cap_b}\n"
+        f"- **JSON API:** {base}/api/diff?slug={entry['slug']}\n"
+        f"- **HTML Page:** {base}/{entry['file']}\n"
+        f"- **Custom URL Verifier (Apify):** {cfg['store_url']}\n"
+    )
+
+
 def render_fresh_change_page(entry: dict, cfg: dict) -> str:
     name = entry["name"]
     url = entry["url"]
-    summary = entry["summary"]
+    headline = entry_headline(entry)
+    summary = entry_summary(entry)
     date_a = entry["timestamp_a"][:10]
     date_b = entry["timestamp_b"][:10]
     actor_input = {"urls": [url], "date_start": date_a, "date_end": date_b, "tolerance_days": 3}
@@ -587,24 +705,40 @@ def render_fresh_change_page(entry: dict, cfg: dict) -> str:
     cap_a = f'<a href="{escape(wb_a["archive_url"], quote=True)}">{escape(entry["timestamp_a"])} (Wayback ↗)</a><code>SHA256 {escape(entry["sha256_a"][:24])}… · CDX {escape(wb_a["cdx_digest"])}</code>' if wb_a else f'<span>{escape(entry["timestamp_a"])}</span><code>SHA256 {escape(entry["sha256_a"])}</code>'
     cap_b = f'<a href="{escape(wb_b["archive_url"], quote=True)}">{escape(entry["timestamp_b"])} (Wayback ↗)</a><code>SHA256 {escape(entry["sha256_b"][:24])}… · CDX {escape(wb_b["cdx_digest"])}</code>' if wb_b else f'<span>{escape(entry["timestamp_b"])}</span><code>SHA256 {escape(entry["sha256_b"])}</code>'
 
-    before_lines, after_lines = extract_highlights(entry["unified_diff"], limit=3)
-    before_html = "".join(f"<li><del>{escape(b)}</del></li>" for b in before_lines) or "<li><em>No major lines removed</em></li>"
-    after_html = "".join(f"<li><ins>{escape(a)}</ins></li>" for a in after_lines) or "<li><em>No major lines added</em></li>"
-    answer_box = (
-        f'<section class="answer-box">'
-        f'<h2>What changed on {escape(name)} ({date_b})?</h2>'
-        f'<p>{escape(summary)} Captured between {date_a} and {date_b} ({entry["change_ratio"]:.1%} of lines changed).</p>'
-        f'<div class="before-after">'
-        f'<div><strong>Before ({date_a})</strong><ul>{before_html}</ul></div>'
-        f'<div><strong>After ({date_b})</strong><ul>{after_html}</ul></div>'
-        f'</div></section>\n'
-    )
+    ag = entry.get("autogeo") if entry.get("autogeo_status") == "approved" else None
+    if ag and ag.get("bullets"):
+        bullets_html = "".join(f"<li>{escape(b)}</li>" for b in ag["bullets"])
+        ctx_html = f'<p>{escape(ag["context"])}</p>' if ag.get("context") else ""
+        answer_box = (
+            f'<section class="answer-box">'
+            f'<h2>{escape(headline)}</h2>'
+            f'<p>{escape(summary)}</p>'
+            f'<ul>{bullets_html}</ul>'
+            f'{ctx_html}</section>\n'
+        )
+    else:
+        before_lines, after_lines = extract_highlights(entry["unified_diff"], limit=3)
+        before_html = "".join(f"<li><del>{escape(b)}</del></li>" for b in before_lines) or "<li><em>No major lines removed</em></li>"
+        after_html = "".join(f"<li><ins>{escape(a)}</ins></li>" for a in after_lines) or "<li><em>No major lines added</em></li>"
+        answer_box = (
+            f'<section class="answer-box">'
+            f'<h2>What changed on {escape(name)} ({date_b})?</h2>'
+            f'<p>{escape(summary)} Captured between {date_a} and {date_b} ({entry["change_ratio"]:.1%} of lines changed).</p>'
+            f'<div class="before-after">'
+            f'<div><strong>Before ({date_a})</strong><ul>{before_html}</ul></div>'
+            f'<div><strong>After ({date_b})</strong><ul>{after_html}</ul></div>'
+            f'</div></section>\n'
+        )
 
+    md_rel = Path(entry["file"]).with_suffix(".md").name
     body = (
         f'<main class="detail"><div class="hero"><a href="../index.html">← Change ledger</a>\n'
-        f'<h1>{escape(name)}</h1><p>{escape(summary)}</p></div>'
+        f'<h1>{escape(headline)}</h1><p>{escape(summary)}</p></div>'
         f'<p><a href="{escape(url, quote=True)}">{escape(url)}</a></p>\n'
         f'{answer_box}'
+        f'<p class="meta">Machine-readable: <a href="{escape(md_rel, quote=True)}">Markdown (.md)</a> · '
+        f'<a href="../api/changes.json">All changes (JSON)</a> · '
+        f'<a href="../api/diff?slug={escape(entry["slug"], quote=True)}">Filtered JSON API</a></p>\n'
         f'<div class="actions"><a class="cta" href="{escape(deep_url, quote=True)}">Compare in Apify ↗</a>'
         f'<a class="cta-secondary" href="{escape(issue_suggest_url(cfg), quote=True)}">Suggest a page to watch ↗</a></div>\n'
         f'<details><summary>Reproduce with HistDiff on Apify</summary><p>In Apify, open Input → JSON and paste this input.</p>'
@@ -612,7 +746,7 @@ def render_fresh_change_page(entry: dict, cfg: dict) -> str:
         f'<div class="captures"><section><span class="meta">Earlier snapshot · UTC</span>{cap_a}</section>'
         f'<section><span class="meta">Later snapshot · UTC</span>{cap_b}</section></div>\n'
         f'<p class="stat">{entry["word_count_b"]:,} words in later snapshot · {entry["change_ratio"]:.1%} lines changed</p>\n'
-        f'<details class="diff" open><summary>Full detected diff</summary><pre>{"".join(lines)}</pre></details></main>\n'
+        f'<details class="diff"><summary>Full detected diff</summary><pre>{"".join(lines)}</pre></details></main>\n'
     )
     based_on = [x["archive_url"] for x in (wb_a, wb_b) if x] or [url]
     faq_answer = f"{summary} Source URL: {url}. Compared snapshots from {date_a} to {date_b} ({entry['change_ratio']:.1%} lines changed)."
@@ -620,7 +754,7 @@ def render_fresh_change_page(entry: dict, cfg: dict) -> str:
         "@graph": [
             {
                 "@type": "Article",
-                "headline": f"{name} detected page change ({date_b})",
+                "headline": headline,
                 "description": summary,
                 "about": url,
                 "datePublished": entry["timestamp_b"],
@@ -640,7 +774,7 @@ def render_fresh_change_page(entry: dict, cfg: dict) -> str:
         ]
     }
     return render_page_shell(
-        f"{name} change ({date_b})",
+        headline,
         summary,
         schema,
         body,
@@ -705,10 +839,51 @@ def render_watchlist_page(cfg: dict, watchlist: list[dict], run_status: dict) ->
 
 def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict, watchlist: list[dict]) -> None:
     CHANGES_DIR.mkdir(parents=True, exist_ok=True)
+    pub_entries = [e for e in fresh_entries if is_material_entry(e)]
     for entry in fresh_entries:
+        if not is_material_entry(entry):
+            for rel in (entry.get("file"), (entry.get("file") or "").removesuffix(".html") + ".md"):
+                if rel and (ROOT / rel).exists():
+                    (ROOT / rel).unlink()
+
+    base = cfg["base_url"].rstrip("/")
+    api_items: list[dict] = []
+    for entry in pub_entries:
         rel_path = ROOT / entry["file"]
         rel_path.parent.mkdir(parents=True, exist_ok=True)
         rel_path.write_text(render_fresh_change_page(entry, cfg), encoding="utf-8")
+        md_rel = entry["file"].removesuffix(".html") + ".md"
+        (ROOT / md_rel).write_text(render_fresh_change_md(entry, cfg), encoding="utf-8")
+        ag = entry.get("autogeo") if entry.get("autogeo_status") == "approved" else {}
+        api_items.append(
+            {
+                "slug": entry["slug"],
+                "name": entry["name"],
+                "category": entry.get("category", "Docs/Pricing"),
+                "headline": entry_headline(entry),
+                "summary": entry_summary(entry),
+                "bullets": ag.get("bullets") or [],
+                "context": ag.get("context") or "",
+                "url": entry["url"],
+                "html_url": f"{base}/{entry['file']}",
+                "md_url": f"{base}/{md_rel}",
+                "timestamp_a": entry["timestamp_a"],
+                "timestamp_b": entry["timestamp_b"],
+                "wayback_a": entry.get("wayback_a"),
+                "wayback_b": entry.get("wayback_b"),
+                "word_count_b": entry.get("word_count_b", 0),
+                "change_ratio": entry.get("change_ratio", 0.0),
+            }
+        )
+
+    save_json(
+        ROOT / "api" / "changes.json",
+        {
+            "generated_utc": run_status.get("last_checked_utc") or datetime.now(timezone.utc).isoformat(),
+            "count": len(api_items),
+            "changes": api_items,
+        },
+    )
 
     (ROOT / "watchlist.html").write_text(render_watchlist_page(cfg, watchlist, run_status), encoding="utf-8")
 
@@ -716,24 +891,28 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
     last_checked = run_status.get("last_checked_utc", "pending")[:16].replace("T", " ")
     suggest_href = escape(issue_suggest_url(cfg), quote=True)
 
-    if fresh_entries:
+    if pub_entries:
         fresh_items_html = []
         fresh_llms = []
         fresh_full = []
-        for e in fresh_entries[:30]:
+        for e in pub_entries[:30]:
             dates = f'{e["timestamp_a"][:10]} → {e["timestamp_b"][:10]}'
+            hl = entry_headline(e)
+            sm = entry_summary(e)
+            md_rel = e["file"].removesuffix(".html") + ".md"
             fresh_items_html.append(
                 f'<li><a class="record" href="{escape(e["file"], quote=True)}">'
-                f'<strong>{escape(e["name"])} <span class="badge">NEW</span></strong>'
-                f'<span class="summary">{escape(e["summary"])}</span>'
+                f'<strong>{escape(hl)} <span class="badge">NEW</span></strong>'
+                f'<span class="summary">{escape(sm)}</span>'
                 f'<span class="dates">{dates}</span><span class="arrow" aria-hidden="true">↗</span></a></li>'
             )
-            fresh_llms.append(f'- [{e["name"]}]({e["file"]}) — {e["timestamp_a"][:10]} to {e["timestamp_b"][:10]}. {e["summary"]}')
-        for e in fresh_entries[:15]:
+            fresh_llms.append(f'- [{hl}]({e["file"]}) ([md]({md_rel})) — {e["timestamp_a"][:10]} to {e["timestamp_b"][:10]}. {sm}')
+        for e in pub_entries[:15]:
             diff_preview = "\n".join(e["unified_diff"].splitlines()[:80])
+            md_rel = e["file"].removesuffix(".html") + ".md"
             fresh_full.append(
-                f'### {e["name"]} ({e["timestamp_a"][:10]} to {e["timestamp_b"][:10]})\n'
-                f'- URL: {e["url"]}\n- Receipt: {e["file"]}\n- Summary: {e["summary"]}\n\n```diff\n{diff_preview}\n```\n'
+                f'### {entry_headline(e)} ({e["timestamp_a"][:10]} to {e["timestamp_b"][:10]})\n'
+                f'- URL: {e["url"]}\n- Receipt: {e["file"]} (Markdown: {md_rel})\n- Summary: {entry_summary(e)}\n\n```diff\n{diff_preview}\n```\n'
             )
         fresh_block = f'<ul class="records">{"".join(fresh_items_html)}</ul>'
     else:
@@ -759,36 +938,40 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
         structured.append({"@type": "ListItem", "position": pos, "name": name, "url": filename})
         curated_llms.append(f"- [{name}]({filename}) — {iso_span}. {summary}")
 
-    description = "Automated change ledger for developer pricing, API limits, and archived web pages. Inspect verified diffs and original captures."
+    description = "Verified changelog of AI, cloud, and SaaS pricing, quotas, and API limits backed by Wayback CDX digests."
     body = (
-        f'<main><div class="hero"><h1>Change ledger</h1><p>{description}</p></div>\n'
+        f'<main><div class="hero"><h1>Verified pricing &amp; limits ledger</h1><p>{description}</p></div>\n'
         f'<p>Featured examples: <a href="notion.html">Notion pricing</a> · <a href="figma.html">Figma pricing</a> · '
         f'<a href="watchlist.html">Live watchlist ({watched_n})</a> · '
+        f'<a href="api/changes.json">JSON API</a> · '
         f'<a href="{suggest_href}">Suggest a page to watch ↗</a> · <a href="feed.xml">Atom feed</a></p>\n'
         f'<div class="section-head"><h2>Fresh detected changes</h2><span class="section-meta">Watching {watched_n} pages · Last check {escape(last_checked)} UTC</span></div>\n'
         f'{fresh_block}\n'
         f'<div class="section-head"><h2>Archived proof examples</h2><span class="section-meta">12 verified Wayback comparisons</span></div>\n'
         f'<ul class="records">{"".join(curated_html)}</ul></main>\n'
         f'<section style="max-width:960px;margin:3rem auto;padding:0 1.5rem"><h2>Use histdiff in your workflow</h2>'
-        f'<p><a href="https://github.com/{cfg["github_repo"]}/releases/download/v0.2.0/histdiff-mcp-0.2.0.tgz">Download MCP wrapper v0.2.0</a> · '
-        f'<a href="https://github.com/{cfg["github_repo"]}/releases/download/v0.2.0/histdiff-weekly-slack-monitor.json">Download n8n workflow</a> · '
-        f'<a href="https://github.com/{cfg["github_repo"]}/releases/download/v0.2.0/n8n-setup.md">n8n setup instructions</a></p></section>\n'
+        f'<p><a href="api/changes.json">Free JSON ledger (/api/changes.json)</a> · '
+        f'<a href="api/diff">Filtered API (/api/diff?slug=...)</a> · '
+        f'<a href="https://github.com/{cfg["github_repo"]}/releases/download/v0.2.0/histdiff-mcp-0.2.0.tgz">MCP wrapper v0.2.0</a> · '
+        f'<a href="https://github.com/{cfg["github_repo"]}/releases/download/v0.2.0/histdiff-weekly-slack-monitor.json">n8n workflow</a></p></section>\n'
     )
     index_schema = {
         "@type": "CollectionPage",
-        "name": "histdiff change ledger",
+        "name": "histdiff verified pricing & limits ledger",
         "mainEntity": {"@type": "ItemList", "numberOfItems": len(CURATED_RECORDS), "itemListElement": structured},
     }
     (ROOT / "index.html").write_text(
-        render_page_shell("Change ledger", description, index_schema, body, cfg, depth=0, canonical_rel=""),
+        render_page_shell("Verified pricing & limits ledger", description, index_schema, body, cfg, depth=0, canonical_rel=""),
         encoding="utf-8",
     )
 
     llms_text = (
-        "# histdiff change ledger\n\n"
+        "# histdiff verified pricing & limits ledger\n\n"
         f"> {description}\n\n"
-        "## Live watchlist\n\n"
-        f"- [Monitored Watchlist ({watched_n} pages)](watchlist.html) — Auto-checked twice daily.\n"
+        "## Machine-readable endpoints\n\n"
+        f"- [All material changes JSON]({base}/api/changes.json)\n"
+        f"- [Filtered diff API]({base}/api/diff?slug=mistral-pricing)\n"
+        "- [Monitored Watchlist](watchlist.html)\n"
         "- [Full diff index](llms-full.txt)\n\n"
         "## Fresh detected changes\n\n"
         + "\n".join(fresh_llms)
@@ -812,29 +995,30 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
     )
     (ROOT / "llms-full.txt").write_text(llms_full_text, encoding="utf-8")
 
-    base = cfg["base_url"].rstrip("/")
-    urls = [f"{base}/", f"{base}/watchlist.html", f"{base}/llms.txt", f"{base}/llms-full.txt", f"{base}/feed.xml"]
-    urls.extend(f"{base}/{e['file']}" for e in fresh_entries)
+    urls = [f"{base}/", f"{base}/watchlist.html", f"{base}/llms.txt", f"{base}/llms-full.txt", f"{base}/feed.xml", f"{base}/api/changes.json"]
+    for e in pub_entries:
+        urls.append(f"{base}/{e['file']}")
+        urls.append(f"{base}/{e['file'].removesuffix('.html') + '.md'}")
     urls.extend(f"{base}/{fname}" for _, fname, _, _, _ in CURATED_RECORDS)
     url_xml = "".join(f"  <url><loc>{escape(u)}</loc></url>\n" for u in urls)
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{url_xml}</urlset>\n', encoding="utf-8")
 
     updated = run_status.get("last_checked_utc") or datetime.now(timezone.utc).isoformat()
     feed_entries = []
-    for e in fresh_entries[:20]:
+    for e in pub_entries[:20]:
         link = f"{base}/{e['file']}"
         feed_entries.append(
             f"  <entry>\n"
-            f"    <title>{escape(e['name'])} changed ({e['timestamp_b'][:10]})</title>\n"
+            f"    <title>{escape(entry_headline(e))}</title>\n"
             f"    <link href=\"{escape(link, quote=True)}\"/>\n"
             f"    <id>{escape(link)}</id>\n"
             f"    <updated>{escape(e['timestamp_b'])}</updated>\n"
-            f"    <summary>{escape(e['summary'])}</summary>\n"
+            f"    <summary>{escape(entry_summary(e))}</summary>\n"
             f"  </entry>\n"
         )
     atom = (
         '<?xml version="1.0" encoding="UTF-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
-        f"  <title>histdiff Fresh Change Ledger</title>\n"
+        f"  <title>histdiff Verified Pricing &amp; Limits Ledger</title>\n"
         f"  <link href=\"{escape(base + '/feed.xml', quote=True)}\" rel=\"self\"/>\n"
         f"  <link href=\"{escape(base + '/', quote=True)}\"/>\n"
         f"  <id>{escape(base + '/')}</id>\n"
@@ -1048,6 +1232,7 @@ def main() -> int:
     parser.add_argument("--init-watchlist", action="store_true")
     parser.add_argument("--sync-candidates", action="store_true")
     parser.add_argument("--render-only", action="store_true")
+    parser.add_argument("--prune-noise", action="store_true")
     parser.add_argument("--add-url", type=str, default="")
     parser.add_argument("--name", type=str, default="")
     args = parser.parse_args()
@@ -1061,6 +1246,8 @@ def main() -> int:
         res = add_custom_url(cfg, args.add_url, args.name)
         print(json.dumps(res))
         return 0 if res.get("added") else 2
+    elif args.prune_noise:
+        prune_noise_entries(cfg)
     elif args.render_only:
         watchlist = load_json(DATA_DIR / "watchlist.json", [])
         fresh = load_json(DATA_DIR / "fresh-changes.json", [])

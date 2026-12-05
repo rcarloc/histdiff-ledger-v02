@@ -60,6 +60,13 @@ class LedgerTests(unittest.TestCase):
         self.assertIsNone(ul.evaluate_diff(old_text, old_text))
         self.assertIsNone(ul.evaluate_diff(old_text, "Just a moment... Enable JavaScript and cookies to continue."))
 
+        reordered_lines = base_lines[:4] + base_lines[8:] + base_lines[4:8]
+        self.assertIsNone(ul.evaluate_diff(old_text, "\n".join(reordered_lines)))
+
+        wrapped_lines = list(base_lines)
+        wrapped_lines[4] = "Feature line number 4 with sufficient,\ndescriptive words - for testing."
+        self.assertIsNone(ul.evaluate_diff(old_text, "\n".join(wrapped_lines)))
+
         new_lines = list(base_lines)
         new_lines[4] = "Starter plan increased from $10 per seat to $15 per seat."
         new_lines[5] = "Rate limit updated from 1000 requests per minute to 600 requests per minute."
@@ -103,6 +110,23 @@ class LedgerTests(unittest.TestCase):
             self.assertTrue((ROOT / fname).exists())
 
         self.assertIn('<feed xmlns="http://www.w3.org/2005/Atom">', feed_xml)
+        self.assertIn("api/changes.json", sitemap_xml)
+        self.assertIn("api/changes.json", llms_txt)
+
+        api_changes_path = ROOT / "api" / "changes.json"
+        self.assertTrue(api_changes_path.exists())
+        api_payload = json.loads(api_changes_path.read_text(encoding="utf-8"))
+        self.assertIn("changes", api_payload)
+        base_prefix = cfg["base_url"].rstrip("/") + "/"
+        for item in api_payload["changes"]:
+            self.assertTrue(item["html_url"].startswith(base_prefix))
+            self.assertTrue(item["md_url"].startswith(base_prefix))
+            html_rel = item["html_url"][len(base_prefix):]
+            md_rel = item["md_url"][len(base_prefix):]
+            self.assertTrue(html_rel.endswith(".html"))
+            self.assertTrue(md_rel.endswith(".md"))
+            self.assertTrue((ROOT / html_rel).exists(), f"Missing HTML page: {html_rel}")
+            self.assertTrue((ROOT / md_rel).exists(), f"Missing markdown mirror: {md_rel}")
 
     def test_render_fresh_change_page_structure(self) -> None:
         cfg = ul.load_json(ROOT / "data" / "config.json", {})
@@ -151,7 +175,8 @@ class LedgerTests(unittest.TestCase):
         facet = post["facets"][0]
         raw_bytes = post["text"].encode("utf-8")
         sliced = raw_bytes[facet["index"]["byteStart"]:facet["index"]["byteEnd"]].decode("utf-8")
-        self.assertEqual(sliced, "https://rcarloc.github.io/histdiff-ledger-v02/changes/example-pricing-2026-11-26.html")
+        expected_url = f"{cfg['base_url'].rstrip('/')}/changes/example-pricing-2026-11-26.html"
+        self.assertEqual(sliced, expected_url)
 
 
 if __name__ == "__main__":

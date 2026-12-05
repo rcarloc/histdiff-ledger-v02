@@ -1,148 +1,148 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>histdiff Fresh Change Ledger</title>
-  <link href="https://rcarloc.github.io/histdiff-ledger-v02/feed.xml" rel="self"/>
-  <link href="https://rcarloc.github.io/histdiff-ledger-v02/"/>
-  <id>https://rcarloc.github.io/histdiff-ledger-v02/</id>
+  <title>histdiff Verified Pricing &amp; Limits Ledger</title>
+  <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
+  <link href="https://histdiff-ledger.pages.dev/"/>
+  <id>https://histdiff-ledger.pages.dev/</id>
   <updated>2026-12-05T21:05:46+00:00</updated>
   <entry>
-    <title>Mistral AI Pricing changed (2026-12-05)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-12-05.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/mistral-pricing-2026-12-05.html</id>
+    <title>Mistral AI Project Folders Cut to 2 and 100 in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-05.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-05.html</id>
     <updated>2026-12-05T21:05:46+00:00</updated>
-    <summary>On 2026-12-05, Mistral AI Pricing updated 5 lines of page text.</summary>
+    <summary>Mistral AI&#x27;s pricing page, captured 2026-11-27 and 2026-12-05, changed the Project Folders allowance from &quot;Up to 1,000&quot; to three tier values of 2, 100, and 100. The entry tier drops to 2 folders, a 99.8% reduction from 1,000, while the two higher tiers fall to 100. Source: https://mistral.ai/pricing.</summary>
   </entry>
   <entry>
-    <title>Stripe API Upgrades changed (2026-12-05)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-05.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-05.html</id>
-    <updated>2026-12-05T08:33:58+00:00</updated>
-    <summary>On 2026-12-05, Stripe API Upgrades changed wording from &quot;Both handlers try to insert the same key:&quot; to &quot;Both handlers save the same key in your processed-event store:&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits changed (2026-12-05)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-05.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-limits-2026-12-05.html</id>
-    <updated>2026-12-05T08:33:58+00:00</updated>
-    <summary>On 2026-12-05, Vercel Limits changed wording from &quot;Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-gr&quot; to &quot;Integration retrieval per minute (Single). | api-integrations-integration-get | 100 | 60 |&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-04.html</id>
+    <title>Anthropic Claude Enterprise file checks enter beta, December 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04-c76abb.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04-c76abb.html</id>
     <updated>2026-12-04T21:20:17+00:00</updated>
-    <summary>On 2026-12-04, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
+    <summary>Anthropic&#x27;s release notes overview added a December 4, 2026 entry introducing beta file checks for Inference hooks, available to Claude Enterprise organizations. Previously the page&#x27;s newest entry was December 3, 2026; the delta is one new section, with no changes to that prior Terraform provider note. The new control lets an AI security server allow or deny some files members upload on claude.ai before storage. URL: https://docs.anthropic.com/en/release-notes/overview</summary>
   </entry>
   <entry>
-    <title>Anthropic Release Notes changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04-c76abb.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04-c76abb.html</id>
+    <title>PostHog Replay Vision Credits Cut 2500 to 1000 in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-04.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-04.html</id>
     <updated>2026-12-04T21:20:17+00:00</updated>
-    <summary>On 2026-12-04, Anthropic Release Notes added: &quot;December 4, 2026&quot;.</summary>
+    <summary>Between 3 and 4 December 2026, the PostHog pricing page (https://posthog.com/pricing) changed the Replay Vision allocation in two plan blocks from 2,500 credits, stated as worth $25, to 1,000 credits, stated as worth $10 — a reduction of 1,500 credits, with stated worth falling from $25 to $10. The adjacent PostHog Desktop Beta line stayed at 2,000 credits worth $20.</summary>
   </entry>
   <entry>
-    <title>PostHog Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T21:20:17+00:00</updated>
-    <summary>On 2026-12-04, PostHog Pricing changed wording from &quot;2500 credits (worth $25)&quot; to &quot;1,000 credits (worth $10)&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cohere Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cohere-pricing-2026-12-04.html</id>
+    <title>Anthropic launches beta Terraform provider December 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04.html</id>
     <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot;.</summary>
+    <summary>Anthropic added a December 3, 2026 release note launching a beta Terraform provider, absent from the December 2, 2026 page. The provider manages organization resources and Claude Managed Agents resources, with broader coverage on Google Cloud and AWS and a narrower Bedrock set. Source: https://docs.anthropic.com/en/release-notes/overview.</summary>
   </entry>
   <entry>
-    <title>Anthropic Release Notes changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/anthropic-release-notes-2026-12-04.html</id>
+    <title>Slack Enterprise+ drops $45 list price, adds CRM 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-04.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-04.html</id>
     <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Anthropic Release Notes added: &quot;December 3, 2026&quot;.</summary>
+    <summary>Between 2026-11-28 and 2026-12-04, Slack&#x27;s pricing page at https://slack.com/pricing removed the published Enterprise+ rate of $45 USD per user/month when paying annually, replacing it with &quot;Contact sales for pricing.&quot; The same update introduces Slack CRM, described as free with Business+ and built on Salesforce, while recasting prior CRM capabilities as Slack CRM features available upon request.</summary>
   </entry>
   <entry>
-    <title>Slack Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/slack-pricing-2026-12-04.html</id>
+    <title>Vercel Pricing Adds $200 Priority Projects, Raises Firewall Limits 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-04.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-04.html</id>
     <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Slack Pricing changed wording from &quot;per user / month, when paying annually&quot; to &quot;Includes Slack CRM&quot;.</summary>
+    <summary>Between 2026-11-26 and 2026-12-04, Vercel&#x27;s pricing page (https://vercel.com/pricing) adds a Priority Projects add-on at $200 per project per month and Page Integrity at $2 per 1,000 views. Higher Firewall Limits rise from 100 rules / 100 IPs / 30 bypasses to 500 rules / 500 IPs / 200 bypasses. Unverified Bot Visibility &amp; Rules, Firewall &amp; Bot Anomaly Alerts and Traffic Sources were added with &#x27;-&#x27; values, not &#x27;Custom&#x27;. No earlier Wayback snapshot existed.</summary>
   </entry>
   <entry>
-    <title>Linear Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/linear-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Linear Pricing updated 2 lines of page text.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/vercel-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Vercel Pricing added: &quot;Priority Projects&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Stripe Pricing changed (2026-12-04)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-pricing-2026-12-04.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>On 2026-12-04, Stripe Pricing added: &quot;AI model access, routing, and governance&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Stripe API Upgrades changed (2026-12-03)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-03.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-03.html</id>
+    <title>Together AI adds Step 5 pricing at $1.00, $0.10 cached, $2.70 in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-03.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-03.html</id>
     <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>On 2026-12-03, Stripe API Upgrades changed wording from &quot;Review each event destination that receives snapshot events, including webhook endpoints a&quot; to &quot;We recommend using thin events instead of snapshot events for your event destinations. Thi&quot;.</summary>
+    <summary>Between 2026-12-02 and 2026-12-03, Together AI&#x27;s pricing page (https://www.together.ai/pricing) added a Step 5 model entry in two table locations, with no prior Step 5 row. The first insertion contributes five lines (Step 5, $1.00, $0.10, cached, $2.70); the second contributes four (Step 5, $1.00, $0.10 cached, $2.70), differing only in line wrapping. Existing GLM-5.3-Flash at $0.15 is unchanged.</summary>
   </entry>
   <entry>
-    <title>Together AI Pricing changed (2026-12-03)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-03.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-03.html</id>
+    <title>Workers Logs pricing shifts to Observability model December 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-03.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-03.html</id>
     <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>On 2026-12-03, Together AI Pricing added: &quot;$0.10 (cached)&quot;.</summary>
+    <summary>On December 3, 2026, Cloudflare&#x27;s Workers pricing page replaced the standalone Workers Logs table (Free: 200,000 events/day, 3-day retention; Paid: 20M/month included, +$0.60 per additional million, 7-day retention) with Cloudflare Observability pricing effective December 1, 2026. Ingestion and storage allowances now pool across included products at the account level; Enterprise contracts hold until renewal. Source: https://developers.cloudflare.com/workers/platform/pricing/</summary>
   </entry>
   <entry>
-    <title>PostHog Pricing changed (2026-12-03)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-03.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/posthog-pricing-2026-12-03.html</id>
-    <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>On 2026-12-03, PostHog Pricing changed wording from &quot;We&#x27;re transparent about what you actually pay for so you can decide whether to build or bu&quot; to &quot;We&#x27;re transparent about what you actually pay for with events , recordings , and feature f&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Workers Pricing changed (2026-12-03)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/cloudflare-workers-pricing-2026-12-03.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/cloudflare-workers-pricing-2026-12-03.html</id>
-    <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>On 2026-12-03, Cloudflare Workers Pricing changed wording from &quot;Workers Logs is included in both the Free and Paid Workers plans .&quot; to &quot;Workers Logs follows Cloudflare Observability pricing . Ingestion and storage allowances a&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Docker Hub Usage Limits changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/docker-hub-limits-2026-12-02.html</id>
+    <title>Railway Free plan monthly credits rise $1 to $5</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Docker Hub Usage Limits changed wording from &quot;For more details, see Pull usage and limits&quot; to &quot;For more details, see Pull usage and limits .&quot;.</summary>
+    <summary>Railway&#x27;s Free plan monthly usage credits increased from $1 to $5 between the 2026-11-29 and 2026-12-02 captures of https://railway.com/pricing. The trial section and the pricing FAQ both reflect the new $5 monthly credit figure, while the plan&#x27;s $0 price, sleep behavior, and infrastructure limits remain unchanged.</summary>
   </entry>
   <entry>
-    <title>Railway Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/railway-pricing-2026-12-02.html</id>
+    <title>Together AI Drops Orpheus TTS $15.00 Listing in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Railway Pricing changed wording from &quot;$1 of monthly usage credits, services wake on request&quot; to &quot;$5 of monthly usage credits, services wake on request&quot;.</summary>
+    <summary>Together AI&#x27;s pricing page at https://www.together.ai/pricing no longer lists Orpheus TTS between the 2026-11-26 and 2026-12-02 captures. Before the change, Orpheus TTS appeared at $15.00, positioned directly after Cartesia Sonic-3 ($65.00) and before Kokoro-82M TTS ($4.00); after, only the $65.00 and $4.00 entries remain in that block, a net reduction of one priced listing.</summary>
   </entry>
   <entry>
-    <title>Stripe API Upgrades changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02-d34971.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/stripe-upgrades-2026-12-02-d34971.html</id>
+    <title>PostHog pricing copy adds feature flags to billed items, 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Stripe API Upgrades changed wording from &quot;intent = client . v1 . payment_intents . retrieve ( &#x27;pi_1DlIVK2eZvKYlo2CW4yj5l2C&#x27; , { } , &quot; to &quot;intent = client . v1 . payment_intents . retrieve ( &#x27;{{PAYMENT_INTENT_ID}}&#x27; , { } , { stri&quot;.</summary>
+    <summary>On 2026-12-02, PostHog&#x27;s pricing page at https://posthog.com/pricing changed the billing note from &#x27;when you pay for an event or a session recording&#x27; to &#x27;when you pay for an event, a session recording, or a feature flag.&#x27; No rates, quotas, or plan limits changed; the edit adds feature flags to the enumerated pay-per-use items on the page.</summary>
   </entry>
   <entry>
-    <title>Together AI Pricing changed (2026-12-02)</title>
-    <link href="https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-02.html"/>
-    <id>https://rcarloc.github.io/histdiff-ledger-v02/changes/together-pricing-2026-12-02.html</id>
+    <title>Neon cuts public network transfer overage to $0.09/GB in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, Together AI Pricing updated 2 lines of page text.</summary>
+    <summary>Neon lowered its Launch and Scale public network transfer overage rate from $0.10 per GB to $0.09 per GB, a 10% reduction, between the 2026-11-26 and 2026-12-02 snapshots of https://neon.tech/pricing. The 500 GB per project monthly included allowance is unchanged, as is the Free plan&#x27;s 5 GB per project per month. The page&#x27;s last-updated date moved from November 4, 2026 to December 1, 2026.</summary>
+  </entry>
+  <entry>
+    <title>Fly.io SSL certificates now billed full month, no proration</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>Fly.io&#x27;s pricing page changed between November 27 and December 2, 2026, adding a non-proration rule for SSL certificates at https://fly.io/docs/about/pricing/. Previously the page listed $0.10/month per single-hostname certificate and $1/month per wildcard, with the first 10 single-hostname certificates free per organization but said nothing about partial months. It now states certificates are charged the full monthly price if they exist at any point in the month, including brief last-day creation or first-day deletion.</summary>
+  </entry>
+  <entry>
+    <title>Notion narrows 2026 Standard credit coverage for AI Meeting Notes, Autofill</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02-491cdc.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02-491cdc.html</id>
+    <updated>2026-12-02T22:10:58+00:00</updated>
+    <summary>On 2026-12-02, https://www.notion.com/pricing changed its Standard credits description from “Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.” to “Used for work where Notion picks the model, like Notion Agent on Auto.” The same edit appears in both the Workers Beta and Notion AI sections, removing AI Meeting Notes and Database Autofill from the stated examples. No credit quantity or price changed.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI adds gpt-realtime-2, gpt-live-1 June 2027 shutdowns</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>OpenAI&#x27;s deprecations page added two entries between 2026-12-01 and 2026-12-02: gpt-realtime-2 and gpt-live-1 now show Deprecated status, Jun 1, 2027 shutdown dates, and replacement models gpt-realtime-2.1 and gpt-live-1.1, with a Dec 1, 2026 notice date for both. A speech-migration line also gained a GPT-Live guide link. URL: https://platform.openai.com/docs/deprecations.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic 2026 notes add Bedrock agents, remove Fable 5.2</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>As of December 2, 2026, Anthropic&#x27;s release notes add a December 1, 2026 entry launching Claude Managed Agents in beta on Amazon Bedrock, operated and billed by AWS with IAM access control. The same diff removes the November 9, 2026 Claude Fable 5.2 and Mythos 5.2 launch text, including 1M-token context, 128k output, $8/$40 per MTok pricing, and prefix-check enforcement. URL: https://docs.anthropic.com/en/release-notes/overview</summary>
+  </entry>
+  <entry>
+    <title>Notion Business/Enterprise seats add Standard and Select AI credit quotas, 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>Between 2026-12-01 and 2026-12-02, Notion&#x27;s pricing FAQ at https://www.notion.com/pricing went from no AI credit explanation to defining two monthly credit pools for each Business and Enterprise seat: Standard credits for Auto-selected models and Select credits for user-chosen models and owned Custom Agents. Admins can now buy additional workspace credits for shared agents, Workers, and high-consumption models; no numeric allowances were published.</summary>
+  </entry>
+  <entry>
+    <title>Figma Pricing Adds Check Designs Feature December 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>On 2026-12-02, Figma&#x27;s pricing page added a &#x27;Check designs&#x27; item under Approved libraries, described as a one-click way to find and fix design-system inconsistencies; the 2026-11-26 version had no such entry. The diff shows no price, quota, or plan-name change, so the update documents a capability rather than an advertised cost change. URL: https://www.figma.com/pricing/</summary>
+  </entry>
+  <entry>
+    <title>Vercel adds documented rate limit response headers in 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>Between 2026-12-01 and 2026-12-02, the Vercel Limits page at https://vercel.com/docs/limits added a &quot;Rate limit headers&quot; section and a matching table-of-contents entry that did not exist before. The docs now specify four response headers: X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, and Retry-After, the last sent only on HTTP 429 responses. No numeric limits or quotas were changed.</summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot removes Claude Opus 4.8 fast mode preview 2026</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-02.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-02.html</id>
+    <updated>2026-12-02T11:32:42+00:00</updated>
+    <summary>Between the 2026-11-26 and 2026-12-02 snapshots of GitHub Copilot Plans (https://docs.github.com/en/copilot/get-started/plans-for-github-copilot), the model list dropped one entry: &quot;Claude Opus 4.8 (fast mode) (preview)&quot; went from present to absent. Net change is one removed model line, appearing twice (two tables). No pricing, quota, or policy edits shipped in this diff.</summary>
   </entry>
 </feed>
