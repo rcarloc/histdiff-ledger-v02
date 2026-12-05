@@ -9,6 +9,8 @@
 
 ## Fresh detected changes
 
+- [Stripe API Upgrades](changes/stripe-upgrades-2026-12-05.html) — 2026-12-03 to 2026-12-05. On 2026-12-05, Stripe API Upgrades changed wording from "Both handlers try to insert the same key:" to "Both handlers save the same key in your processed-event store:".
+- [Vercel Limits](changes/vercel-limits-2026-12-05.html) — 2026-12-02 to 2026-12-05. On 2026-12-05, Vercel Limits changed wording from "Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-gr" to "Integration retrieval per minute (Single). | api-integrations-integration-get | 100 | 60 |".
 - [Railway Pricing](changes/railway-pricing-2026-12-04.html) — 2026-12-02 to 2026-12-04. On 2026-12-04, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Anthropic Release Notes](changes/anthropic-release-notes-2026-12-04-c76abb.html) — 2026-12-04 to 2026-12-04. On 2026-12-04, Anthropic Release Notes added: "December 4, 2026".
 - [PostHog Pricing](changes/posthog-pricing-2026-12-04.html) — 2026-12-03 to 2026-12-04. On 2026-12-04, PostHog Pricing changed wording from "2500 credits (worth $25)" to "1,000 credits (worth $10)".
@@ -37,8 +39,6 @@
 - [OpenAI Deprecations](changes/openai-deprecations-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, OpenAI Deprecations changed wording from "For speech migrations, see the Realtime API guide and the transcription guide ." to "Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026".
 - [Anthropic Release Notes](changes/anthropic-release-notes-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, Anthropic Release Notes changed wording from "We've launched Claude Fable 5.2 ( claude-fable-5-2 ), built for demanding reasoning and lo" to "December 1, 2026".
 - [Notion Pricing](changes/notion-pricing-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, Notion Pricing added: "How do AI credits work?".
-- [Figma Pricing](changes/figma-pricing-2026-12-02.html) — 2026-11-26 to 2026-12-02. On 2026-12-02, Figma Pricing added: "Check designs".
-- [Vercel Limits](changes/vercel-limits-2026-12-02.html) — 2026-12-01 to 2026-12-02. On 2026-12-02, Vercel Limits added: "Rate limit headers".
 
 ## Archived proof examples
 

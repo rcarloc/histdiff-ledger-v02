@@ -4,6 +4,169 @@
 
 ## Fresh detected changes
 
+### Stripe API Upgrades (2026-12-03 to 2026-12-05)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-05.html
+- Summary: On 2026-12-05, Stripe API Upgrades changed wording from "Both handlers try to insert the same key:" to "Both handlers save the same key in your processed-event store:".
+
+```diff
+--- a
++++ b
+@@ -185,51 +185,12 @@
+ - Thin handler: idempotencyKey = event.snapshot_event |  | event.id → "evt_abc123"
+ -
+-Both handlers try to insert the same key:
+-- Snapshot handler: INSERT INTO ... VALUES ('evt_abc123', ...) > succeeds
+-- Thin handler: INSERT INTO ... VALUES ('evt_abc123', ...) > unique constraint violation
++Both handlers save the same key in your processed-event store:
++- The first handler saves evt_abc123 and creates the customer.
++- The second handler finds evt_abc123 and skips the event.
+ -
+ Result: The customer is created once.
+-First, set up an idempotency database table:
+-CREATE TABLE event_idempotency (
+-idempotency_key TEXT PRIMARY KEY ,
+-event_type TEXT NOT NULL ,
+-processed_at INTEGER NOT NULL ) ;
+-Next, implement the idempotency helper:
+-// Try to insert idempotency key. Returns true if successfully inserted, false if duplicate. function tryInsertIdempotencyKey ( idempotencyKey , eventType ) { // ON CONFLICT DO NOTHING skips the insert when the key already exists, so the // result doesn't depend on driver-specific error codes. Use your database's // equivalent (for example, INSERT IGNORE in MySQL). const result = db
+-. prepare ( `
+-INSERT INTO event_idempotency (idempotency_key, event_type, processed_at)
+-VALUES (?, ?, ?)
+-ON CONFLICT (idempotency_key) DO NOTHING
+-` , ) . run ( idempotencyKey , eventType , Date . now ( ) ) ; return result . changes === 1 ; // false means duplicate - event already processed }
+-If processing fails after the key is inserted, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event, and the event is never processed:
+-// Delete an idempotency key so that Stripe's retry processes the event again. function releaseIdempotencyKey ( idempotencyKey ) {
+-db . prepare ( 'DELETE FROM event_idempotency WHERE idempotency_key = ?' ) . run (
+-idempotencyKey , ) ; }
+-Update both handlers to use this pattern. First, update the snapshot handler :
+-const stripe = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY ) ;
+-app . post ( '/webhook/snapshot' ,
+-express . raw ( { type : 'application/json' } ) , ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const snapshotWebhookSecret = process . env . SNAPSHOT_WEBHOOK_SECRET ; let insertedKey = null ; try { const event = stripe . webhooks . constructEvent (
+-req . body ,
+-sig ,
+-snapshotWebhookSecret , ) ; // For snapshot events, idempotency key is just the event ID const idempotencyKey = event . id ; // Try to insert idempotency key. If fails (duplicate), skip processing. if ( ! tryInsertIdempotencyKey ( idempotencyKey , event . type ) ) {
+-console . log ( ` Already processed: ${ idempotencyKey } ` ) ; return res . sendStatus ( 200 ) ; }
+-insertedKey = idempotencyKey ; // Process the event if ( event . type === 'customer.created' ) { createCustomerInDatabase ( event . data . object ) ; }
+-res . sendStatus ( 200 ) ; } catch ( err ) { // Release the key so that Stripe's retry processes the event again if ( insertedKey ) releaseIdempotencyKey ( insertedKey ) ;
+-console . log ( ` Webhook Error: ${ err . message } ` ) ;
+-res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
+-Next, update the thin handler :
+-const SHADOW_MODE = process . env . SHADOW_MODE !== 'false' ;
+-app . post ( '/webhook/thin' ,
+-express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; let insertedKey = null ; try { const thinNotification = client . parseEventNotification (
+-req . body ,
+-sig ,
+-thinWebhookSecret , ) ; const event = await thinNotification . fetchEvent ( ) ; // For the thin version of snapshot events, use snapshot_event if present, otherwise event ID const idempotencyKey = event . snapshot_event |  | event . id ; // Check idempotency first to avoid unnecessary work if ( ! SHADOW_MODE ) { // Try to insert idempotency key. If fails (duplicate), skip processing. if ( ! tryInsertIdempotencyKey ( idempotencyKey , event . type ) ) {
+-console . log ( ` Already processed: ${ idempotencyKey } ` ) ; return res . sendStatus ( 200 ) ; }
+-insertedKey = idempotencyKey ; } // Process the event if ( event . type === 'v1.customer.created' ) { const customer = await thinNotification . fetchRelatedObject ( ) ; if ( ! SHADOW_MODE ) { // Process the event createCustomerInDatabase ( customer ) ; } else {
+-console . log ( ` [SHADOW] Would create customer: ${ customer . id } ` ) ;
+-console . log ( ` [SHADOW] Idempotency key: ${ idempotencyKey } ` ) ; } }
+-res . sendStatus ( 200 ) ; } catch ( err ) { // Release the key so that Stripe's retry processes the event again if ( insertedKey ) releaseIdempotencyKey ( insertedKey ) ;
+-console . log ( ` Webhook Error: ${ err . message } ` ) ;
+-res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
++// Snapshot handler const idempotencyKey = event . id ; // Thin handler. snapshot_event is the snapshot event ID when Stripe sent both. const idempotencyKey = event . snapshot_event |  | event . id ;
++Save that key before you process the event. If processing fails, delete the key before you return an error. Otherwise, when Stripe retries the delivery, your handler finds the key and skips the event.
++If you already store processed events, save this key there. For a complete handler, including one example table, see Handle duplicate snapshot and thin events .
+ Monitor the cutover
+ With both handlers writing to your database:
+@@ -241,5 +202,5 @@
+ Keep the overlap window short (a few hours to a day at most). This limits the period during which you process events twice, and it simplifies troubleshooting if issues arise.
+ ### Retire the snapshot destination
+-After the thin event handler processes events reliably for a comfortable period of time, you can retire the snapshot destination.
++After the thin handler processes events reliably, disable the snapshot destination. Keep the snapshot handler code until the thin handler has succeeded for one full cycle of your slowest event. For a monthly Billing event, that means one billing cycle.
+ Phase 1: Disable (keep code in place)
+ - In the Stripe Dashboard, go to Event destinations .
+```
+
+### Vercel Limits (2026-12-02 to 2026-12-05)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-05.html
+- Summary: On 2026-12-05, Vercel Limits changed wording from "Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-gr" to "Integration retrieval per minute (Single). | api-integrations-integration-get | 100 | 60 |".
+
+```diff
+--- a
++++ b
+@@ -157,8 +157,5 @@
+ Abuse report creation per minute. | api-abuse-create-report | 200 | 60 | owner
+ Artifacts requests per minute (Free). | api-artifacts-free | 300 | 60 | owner
+-Requests per minute to fetch the microfrontends groups for a team. | api-microfrontends-groups | 30 | 60 | owner
+-Requests per minute to fetch the microfrontends config for a team. | api-microfrontends-config | 30 | 60 | owner
+ Requests per minute to fetch the deployment of the best default app. | api-microfrontends-best-default-app-deployment | 30 | 60 | owner
+-Artifacts requests per minute (Paid). | api-artifacts-paid | 30000 | 60 | owner
+ Remote Cache purge requests per minute. | api-artifacts-remote-caching-purge | 5 | 60 | owner
+ Project production deployment per minute. | api-projects-production-deployment | 500 | 60 | user
+@@ -169,10 +166,7 @@
+ Project expiration unlock requests per minute. | api-projects-expiration-unlock | 200 | 60 | owner
+ Project release configuration updates per minute. | api-projects-rolling-release | 100 | 60 | owner
+-Project domains get per minute. | api-projects-domains-get | 500 | 60 | user
+ Get project domains count per minute. | api-projects-domains-get-count | 100 | 60 | user
+-Project domains verification per minute. | api-projects-domains-verify | 100 | 60 | user
+ Project branches get per minute. | api-projects-branches-get | 100 | 60 | user
+ Project branches get search per minute. | api-projects-branches-get-search | 500 | 60 | user
+-Project domain creation, update, or remove per minute. | api-projects-domains-post | 100 | 60 | owner
+ Project protection bypass creation, update, or remove per minute. | api-projects-protection-bypass-patch | 100 | 60 | owner
+ Listing Deployment Protection Exceptions per minute | api-projects-deployment-protection-exceptions-list | 250 | 60 | owner
+@@ -186,7 +180,5 @@
+ Project client certificate retrievals per minute. | api-projects-client-cert-get | 300 | 60 | owner
+ Project environment variable batch deletions per minute. | api-projects-environment-variable-batch-delete | 60 | 60 | owner
+-Project environment variable pulls per minute. | api-environment-pull | 500 | 60 | owner
+ Custom deployment suffix changes per hour. | api-custom-suffix | 5 | 3600 | owner
+-Deploy hook triggers per hour. | api-deploy-hook-trigger | 60 | 3600 | owner
+ Deployments retrieval per minute. | api-deployments-get | 500 | 60 | user
+ Deployments retrieval per minute (Enterprise). | api-deployments-get-enterprise | 2000 | 60 | user
+@@ -230,69 +222,11 @@
+ Domain DNSSEC DS record creation per minute. | api-domains-create-dnssec | 30 | 60 | owner
+ Domain DNSSEC DS record deletion per minute. | api-domains-delete-dnssec | 30 | 60 | owner
+-Events retrieval per minute. | api-events-get | 60 | 60 | user
+-Event types listing per minute. | api-events-list-types | 60 | 60 | user
+-Events retrieval per minute. | api-events-audit-log-post | 10 | 60 | user
+-Download Audit Log exports per minute. | api-events-audit-log-get | 5 | 60 | user
+-Setup up Audit Log Stream per minute | api-events-audit-log-stream | 10 | 60 | user
+-Check Audit Log Stream status per minute | api-events-audit-log-stream-status | 30 | 60 | user
+-Plan retrieval per minute. | api-plan-get | 120 | 60 | owner
+-Plan update per hour. | api-plan-put | 60 | 3600 | owner
+ Requests to self-unblock per hour. | api-plan-increase-block-threshold | 5 | 3600 | owner
+-Team deletion per hour. | api-teams-delete | 20 | 3600 | user
+-Team retrieval per minute. | api-teams-get | 600 | 60 | user
+-Team retrieval per minute. | api-teams-get-available-roles | 600 | 60 | user
+-Team update per hour. | api-teams-patch | 100 | 3600 | user
+ Requests per minute to patch the microfrontends groups for a team. | api-teams-microfrontends-patch | 10 | 60 | user
+-Team SSO configuration per hour. | api-teams-sso-configure | 100 | 3600 | user
+-Team creation per day (Free). | api-teams-post-free | 5 | 86400 | user
+-Team creation per day (Paid). | api-teams-post-paid | 25 | 86400 | user
+-Team slug creation per hour. | api-teams-post-slug | 200 | 3600 | user
+-Team slug update per week. | api-teams-update-slug | 6 | 604800 | owner
+-Team exclusivity creation per team per hour. | api-teams-post-git-exclusivity | 10 | 3600 | owner
+ Team exclusivity update per team per hour. | api-teams-patch-git-exclusivity | 10 | 3600 | owner
+-Team exclusivity delete per team per hour. | api-teams-delete-git-exclusivity | 10 | 3600 | owner
+-Team exclusivity list per user per minute. | api-teams-list-git-exclusivity | 120 | 60 | user
+-Git exclusivity get per user per minute. | api-teams-get-git-exclusivity | 120 | 60 | user
+-Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
+-Team member deletion per ten minutes. | api-team-members-delete | 500 | 600 | owner
+-Team member retrieval per minute. | api-team-members-get | 120 | 60 | owner
+-Team member update per ten minutes. | api-team-members-patch | 40 | 600 | owner
+ Team member creation per hour (Free). | api-team-members-post-free | 50 | 3600 | owner
+ Team member creation per hour (Paid). | api-team-members-post-paid | 150 | 3600 | owner
+ Team member creation per hour (Enterprise). | api-team-members-post-enterprise | 300 | 3600 | owner
+-Team member creation (batch) | api-team-members-post-batch | 1 | 1 | owner
+-Team invite requests per hour. | api-team-members-post-request | 10 | 3600 | user
+ Team invite retrieval per minute. | api-team-members-get-invite | 120 | 60 | owner
+-Requests to bulk update project retention per minute. | api-teams-bulk-update-project-retention | 1 | 60 | owner
+-Requests to list teams eligible for merge per minute. | api-merge-list | 60 | 60 | user
+-Requests to get the status of a merge per minute. | api-merge-status | 120 | 60 | user
+-Requests to create merge plans per minute. | api-merge-plan | 20 | 60 | user
+-Requests to create merge plans per minute. | api-merge-start | 20 | 60 | user
+-Organizations retrieval per minute. | api-organizations-get | 120 | 60 | owner
+-User retrieval per minute. | api-www-user-get | 500 | 60 | owner
+-User update per minute. | api-www-user-patch | 60 | 60 | owner
+-Username update per week. | api-www-user-update-username | 6 | 604800 | owner
+-Uploads per day (Free). | api-upload-free | 5000 | 86400 | owner
+-Uploads per day (Pro). | api-upload-paid | 40000 | 86400 | owner
+-Uploads per day (Enterprise). | api-upload-enterprise | 80000 | 86400 | owner
+-API key creation per team per hour. | api-keys-post-team | 500 | 3600 | team
+```
+
 ### Railway Pricing (2026-12-02 to 2026-12-04)
 - URL: https://railway.com/pricing
 - Receipt: changes/railway-pricing-2026-12-04.html
@@ -556,48 +719,6 @@
 +For more information, refer to the Workers Logs documentation and the Observability pricing example .
  ## Workers Trace Events Logpush
  Workers Logpush is only available on the Workers Paid plan.
-```
-
-### Docker Hub Usage Limits (2026-11-27 to 2026-12-02)
-- URL: https://docs.docker.com/docker-hub/usage/
-- Receipt: changes/docker-hub-limits-2026-12-02.html
-- Summary: On 2026-12-02, Docker Hub Usage Limits changed wording from "For more details, see Pull usage and limits" to "For more details, see Pull usage and limits .".
-
-```diff
---- a
-+++ b
-@@ -15,6 +15,5 @@
- Personal (authenticated) | 200 | Unlimited | Up to 1
- Unauthenticated users | 100 per IPv4 address or IPv6 /64 subnet | Not applicable | Not applicable
--For more details, see Pull usage and limits
--.
-+For more details, see Pull usage and limits .
- ## Fair use
- When utilizing the Docker Platform, users should be aware that excessive data
-```
-
-### Railway Pricing (2026-11-29 to 2026-12-02)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-12-02.html
-- Summary: On 2026-12-02, Railway Pricing changed wording from "$1 of monthly usage credits, services wake on request" to "$5 of monthly usage credits, services wake on request".
-
-```diff
---- a
-+++ b
-@@ -7,5 +7,5 @@
- Trial: higher limits and $5 in credits for your first30 days
- -
--$1 of monthly usage credits, services wake on request
-+$5 of monthly usage credits, services wake on request
- -
- Postgres, Redis, MySQL, MongoDB, and more
-@@ -382,5 +382,5 @@
- Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
- What does the Free plan include?
--The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
- Do services on the Free plan sleep or spin down?
- Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
 ```
 
 
