@@ -4,6 +4,24 @@
 
 ## Fresh detected changes
 
+### Render Pricing change (2026-12-06) (2026-11-26 to 2026-12-06)
+- URL: https://render.com/pricing
+- Receipt: changes/render-pricing-2026-12-06.html (Markdown: changes/render-pricing-2026-12-06.md)
+- Summary: On 2026-12-06, Render Pricing added: "Start for free".
+
+```diff
+--- a
++++ b
+@@ -1,4 +1,7 @@
+ Pricing | Render
+ # Predictable pricing that scales with you.
++## Start for free
++Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
++Deploy for free Deploy for free
+ Hobby
+ Pro
+```
+
 ### Mistral AI Project Folders Cut to 2 and 100 in 2026 (2026-11-27 to 2026-12-05)
 - URL: https://mistral.ai/pricing
 - Receipt: changes/mistral-pricing-2026-12-05.html (Markdown: changes/mistral-pricing-2026-12-05.md)
@@ -401,26 +419,6 @@
 +Used for work where Notion picks the model, like Notion Agent on Auto.
  Standard Credits
  Limited Trial
-```
-
-### OpenAI adds gpt-realtime-2, gpt-live-1 June 2027 shutdowns (2026-12-01 to 2026-12-02)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-02.html (Markdown: changes/openai-deprecations-2026-12-02.md)
-- Summary: OpenAI's deprecations page added two entries between 2026-12-01 and 2026-12-02: gpt-realtime-2 and gpt-live-1 now show Deprecated status, Jun 1, 2027 shutdown dates, and replacement models gpt-realtime-2.1 and gpt-live-1.1, with a Dec 1, 2026 notice date for both. A speech-migration line also gained a GPT-Live guide link. URL: https://platform.openai.com/docs/deprecations.
-
-```diff
---- a
-+++ b
-@@ -44,6 +44,8 @@
- Apr 1, 2027 | gpt-5.4-nano , gpt-5.4-nano-2026-03-17 | Deprecated | gpt-6-luna | Oct 1, 2026
- Apr 1, 2027 | gpt-5.1 , gpt-5.1-2025-11-13 | Deprecated | gpt-6.2-sol | Oct 1, 2026
-+Jun 1, 2027 | gpt-realtime-2 | Deprecated | gpt-realtime-2.1 | Dec 1, 2026
-+Jun 1, 2027 | gpt-live-1 | Deprecated | gpt-live-1.1 | Dec 1, 2026
- Fine-tuned versions of the models listed above follow the same shutdown schedule as their underlying base models.
--For speech migrations, see the Realtime API guide and the transcription guide .
-+For speech migrations, see the Realtime API guide , the GPT-Live guide , and the transcription guide .
- ## Feature and endpoint deprecations
- Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
 ```
 
 

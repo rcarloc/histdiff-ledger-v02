@@ -1,5 +1,26 @@
 [
   {
+    "slug": "render-pricing",
+    "name": "Render Pricing",
+    "category": "Dev Pricing",
+    "url": "https://render.com/pricing",
+    "file": "changes/render-pricing-2026-12-06.html",
+    "summary": "On 2026-12-06, Render Pricing added: \"Start for free\".",
+    "timestamp_a": "2026-11-26T04:13:05+00:00",
+    "timestamp_b": "2026-12-06T08:20:25+00:00",
+    "sha256_a": "17299ffc07c35dad908513b44f8e3e2f0300f484065c3741ea473903466ef6ce",
+    "sha256_b": "4dd1df80e91f26254a5b9651917928b034a0bfaebbcd5be2edbb204f9cfedca3",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261206082035",
+      "archive_url": "https://web.archive.org/web/20261206082035id_/https://render.com/pricing",
+      "cdx_digest": "7KVLAHAHA2FGNOZT4RVUYZZO4L6ACWDM"
+    },
+    "word_count_b": 3033,
+    "change_ratio": 0.0043,
+    "unified_diff": "--- a\n+++ b\n@@ -1,4 +1,7 @@\n Pricing | Render\n # Predictable pricing that scales with you.\n+## Start for free\n+Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.\n+Deploy for free Deploy for free\n Hobby\n Pro"
+  },
+  {
     "slug": "mistral-pricing",
     "name": "Mistral AI Pricing",
     "category": "AI Pricing",
