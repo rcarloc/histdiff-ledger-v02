@@ -4,6 +4,24 @@
 
 ## Fresh detected changes
 
+### Render Pricing change (2026-12-07) (2026-12-06 to 2026-12-07)
+- URL: https://render.com/pricing
+- Receipt: changes/render-pricing-2026-12-07.html (Markdown: changes/render-pricing-2026-12-07.md)
+- Summary: On 2026-12-07, Render Pricing removed: "Start for free".
+
+```diff
+--- a
++++ b
+@@ -1,7 +1,4 @@
+ Pricing | Render
+ # Predictable pricing that scales with you.
+-## Start for free
+-Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
+-Deploy for free Deploy for free
+ Hobby
+ Pro
+```
+
 ### Render Pricing change (2026-12-06) (2026-11-26 to 2026-12-06)
 - URL: https://render.com/pricing
 - Receipt: changes/render-pricing-2026-12-06.html (Markdown: changes/render-pricing-2026-12-06.md)
@@ -395,30 +413,6 @@
 +Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.
  ### Data transfer pricing
  We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:
-```
-
-### Notion narrows 2026 Standard credit coverage for AI Meeting Notes, Autofill (2026-12-02 to 2026-12-02)
-- URL: https://www.notion.com/pricing
-- Receipt: changes/notion-pricing-2026-12-02-491cdc.html (Markdown: changes/notion-pricing-2026-12-02-491cdc.md)
-- Summary: On 2026-12-02, https://www.notion.com/pricing changed its Standard credits description from “Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.” to “Used for work where Notion picks the model, like Notion Agent on Auto.” The same edit appears in both the Workers Beta and Notion AI sections, removing AI Meeting Notes and Database Autofill from the stated examples. No credit quantity or price changed.
-
-```diff
---- a
-+++ b
-@@ -95,5 +95,5 @@
- Workers Beta
- -
--Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
-+Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.
- 1,500 Standard credits / month
- -
-@@ -184,5 +184,5 @@
- Granular database permissions
- Notion AI
--Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.
-+Used for work where Notion picks the model, like Notion Agent on Auto.
- Standard Credits
- Limited Trial
 ```
 
 

@@ -4,7 +4,14 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-06T21:03:39+00:00</updated>
+  <updated>2026-12-07T09:08:35+00:00</updated>
+  <entry>
+    <title>Render Pricing change (2026-12-07)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-07.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-07.html</id>
+    <updated>2026-12-07T09:08:35+00:00</updated>
+    <summary>On 2026-12-07, Render Pricing removed: &quot;Start for free&quot;.</summary>
+  </entry>
   <entry>
     <title>Render Pricing change (2026-12-06)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-06.html"/>
@@ -137,12 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-02.html</id>
     <updated>2026-12-02T11:32:42+00:00</updated>
     <summary>On 2026-12-02, Figma&#x27;s pricing page added a &#x27;Check designs&#x27; item under Approved libraries, described as a one-click way to find and fix design-system inconsistencies; the 2026-11-26 version had no such entry. The diff shows no price, quota, or plan-name change, so the update documents a capability rather than an advertised cost change. URL: https://www.figma.com/pricing/</summary>
-  </entry>
-  <entry>
-    <title>Vercel adds documented rate limit response headers in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>Between 2026-12-01 and 2026-12-02, the Vercel Limits page at https://vercel.com/docs/limits added a &quot;Rate limit headers&quot; section and a matching table-of-contents entry that did not exist before. The docs now specify four response headers: X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Reset, and Retry-After, the last sent only on HTTP 429 responses. No numeric limits or quotas were changed.</summary>
   </entry>
 </feed>
