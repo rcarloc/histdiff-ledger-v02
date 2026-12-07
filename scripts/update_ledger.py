@@ -914,7 +914,15 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
                 f'### {entry_headline(e)} ({e["timestamp_a"][:10]} to {e["timestamp_b"][:10]})\n'
                 f'- URL: {e["url"]}\n- Receipt: {e["file"]} (Markdown: {md_rel})\n- Summary: {entry_summary(e)}\n\n```diff\n{diff_preview}\n```\n'
             )
-        fresh_block = f'<ul class="records">{"".join(fresh_items_html)}</ul>'
+        fresh_block = (
+            f'<div class="filter-bar">'
+            f'<input id="ledger-filter" type="search" placeholder="Filter detected changes (e.g. openai, pricing, stripe, docs)..." aria-label="Filter detected changes">'
+            f'<span id="filter-count" class="section-meta">{len(fresh_items_html)} shown</span>'
+            f'<button id="export-csv" type="button" class="cta-secondary">Export CSV</button>'
+            f'</div>'
+            f'<ul class="records" id="fresh-list">{"".join(fresh_items_html)}</ul>'
+            f'<script>(function(){{var inp=document.getElementById("ledger-filter"),ul=document.getElementById("fresh-list"),cnt=document.getElementById("filter-count"),btn=document.getElementById("export-csv");if(!inp||!ul)return;var rows=[].slice.call(ul.children);function vis(){{var q=inp.value.trim().toLowerCase(),n=0;rows.forEach(function(li){{var show=!q||li.textContent.toLowerCase().indexOf(q)!==-1;li.style.display=show?"":"none";if(show)n++;}});if(cnt)cnt.textContent=n+" shown";}}inp.addEventListener("input",vis);if(btn)btn.addEventListener("click",function(){{var csv=["Title,Summary,Dates,URL"];rows.forEach(function(li){{if(li.style.display==="none")return;var a=li.querySelector("a");if(!a)return;var cols=[(a.querySelector("strong")||{{}}).textContent||"",(a.querySelector(".summary")||{{}}).textContent||"",(a.querySelector(".dates")||{{}}).textContent||"",a.href||""];csv.push(cols.map(function(v){{return \'"\'+String(v).replace(/NEW/g,"").trim().replace(/"/g,\'""\')+\'"\';}}).join(","));}});var blob=new Blob([csv.join("\\n")],{{type:"text/csv"}});var url=URL.createObjectURL(blob);var link=document.createElement("a");link.href=url;link.download="histdiff-changes.csv";link.click();URL.revokeObjectURL(url);}});}})();</script>'
+        )
     else:
         fresh_llms = ["- No substantive changes detected yet since watchlist initialization."]
         fresh_full = ["No substantive fresh changes published yet."]
@@ -938,9 +946,12 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
         structured.append({"@type": "ListItem", "position": pos, "name": name, "url": filename})
         curated_llms.append(f"- [{name}]({filename}) — {iso_span}. {summary}")
 
+    apify_href = escape(cfg.get("apify_actor_url", "https://apify.com/accommodating_fuel/histdiff"), quote=True)
     description = "Verified changelog of AI, cloud, and SaaS pricing, quotas, and API limits backed by Wayback CDX digests."
     body = (
-        f'<main><div class="hero"><h1>Verified pricing &amp; limits ledger</h1><p>{description}</p></div>\n'
+        f'<main><div class="hero"><h1>Verified pricing &amp; limits ledger</h1><p>{description}</p>'
+        f'<div class="actions"><a class="cta" href="{apify_href}">Run custom 2-date diff on Apify ↗</a>'
+        f'<a class="cta-secondary" href="{suggest_href}">Suggest a page to watch ↗</a></div></div>\n'
         f'<p>Featured examples: <a href="notion.html">Notion pricing</a> · <a href="figma.html">Figma pricing</a> · '
         f'<a href="watchlist.html">Live watchlist ({watched_n})</a> · '
         f'<a href="api/changes.json">JSON API</a> · '
