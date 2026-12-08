@@ -837,6 +837,39 @@ def render_watchlist_page(cfg: dict, watchlist: list[dict], run_status: dict) ->
     return render_page_shell("Watchlist", desc, schema, body, cfg, depth=0, canonical_rel="watchlist.html")
 
 
+def render_compare_page(cfg: dict) -> str:
+    apify_href = escape(cfg.get("apify_actor_url", "https://apify.com/accommodating_fuel/histdiff"), quote=True)
+    desc = "Free Wayback Machine 2-date diff launcher and browser-side text/Markdown comparison tool. Generate CDX links, Apify JSON input, or diff two captures instantly."
+    body = (
+        f'<main><div class="hero"><a href="index.html">← Change ledger</a><h1>Wayback diff tool</h1><p>{desc}</p></div>\n'
+        f'<section class="tool-card"><h2>1. Launch 2-date Wayback comparison</h2>\n'
+        f'<div class="tool-grid"><label>Public URL<input id="cmp-url" type="url" value="https://openai.com/pricing"></label>'
+        f'<label>Start date<input id="cmp-a" type="date" value="2025-01-01"></label>'
+        f'<label>End date<input id="cmp-b" type="date" value="2026-12-01"></label></div>\n'
+        f'<div class="actions"><a id="btn-apify" class="cta" href="{apify_href}" target="_blank" rel="noopener">Run automated Markdown diff on Apify ↗</a>'
+        f'<a id="btn-wb-changes" class="cta-secondary" href="https://web.archive.org/web/changes/https://openai.com/pricing" target="_blank" rel="noopener">Wayback Changes view ↗</a>'
+        f'<a id="btn-cdx" class="cta-secondary" href="https://web.archive.org/cdx/search/cdx?url=openai.com/pricing&amp;output=json&amp;collapse=digest&amp;limit=20" target="_blank" rel="noopener">CDX JSON captures ↗</a></div>\n'
+        f'<p class="section-meta">Ready-to-paste Apify Actor JSON input:</p>'
+        f'<pre id="cmp-json" class="code-box"></pre></section>\n'
+        f'<section class="tool-card"><h2>2. Instant client-side line diff (no login)</h2>\n'
+        f'<div class="before-after"><label>Earlier capture text / Markdown<textarea id="txt-a" rows="7" placeholder="Paste earlier page text..."></textarea></label>'
+        f'<label>Later capture text / Markdown<textarea id="txt-b" rows="7" placeholder="Paste later page text..."></textarea></label></div>\n'
+        f'<div class="actions"><button id="btn-diff" type="button" class="cta">Compare text now</button>'
+        f'<span id="diff-stats" class="section-meta"></span></div>'
+        f'<pre id="diff-out" class="code-box"></pre></section></main>\n'
+        f'<script>(function(){{var u=document.getElementById("cmp-url"),a=document.getElementById("cmp-a"),b=document.getElementById("cmp-b"),j=document.getElementById("cmp-json"),wb=document.getElementById("btn-wb-changes"),cdx=document.getElementById("btn-cdx"),ta=document.getElementById("txt-a"),tb=document.getElementById("txt-b"),btn=document.getElementById("btn-diff"),out=document.getElementById("diff-out"),st=document.getElementById("diff-stats");function sync(){{var raw=(u.value||"").trim()||"https://openai.com/pricing";j.textContent=JSON.stringify({{urls:[raw],date_start:a.value,date_end:b.value,tolerance_days:45,min_words:50}},null,2);wb.href="https://web.archive.org/web/changes/"+encodeURI(raw);cdx.href="https://web.archive.org/cdx/search/cdx?url="+encodeURIComponent(raw)+"&from="+a.value.replace(/-/g,"")+"&to="+b.value.replace(/-/g,"")+"&output=json&collapse=digest&limit=25";}}[u,a,b].forEach(function(el){{el.addEventListener("input",sync);}});sync();btn.addEventListener("click",function(){{var la=(ta.value||"").split(/\\r?\\n/),lb=(tb.value||"").split(/\\r?\\n/),sa=new Set(la),sb=new Set(lb),res=[],add=0,del=0;la.forEach(function(l){{if(l&&!sb.has(l)){{res.push("- "+l);del++;}}}});lb.forEach(function(l){{if(l&&!sa.has(l)){{res.push("+ "+l);add++;}}}});st.textContent=add+" added, "+del+" removed";out.textContent=res.length?res.join("\\n"):"No line differences found.";}});}})();</script>\n'
+    )
+    schema = {
+        "@type": "WebApplication",
+        "name": "HistDiff Wayback Machine Diff Tool",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "url": f'{cfg["base_url"].rstrip("/")}/compare.html',
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+    }
+    return render_page_shell("Wayback Machine Diff Tool", desc, schema, body, cfg, depth=0, canonical_rel="compare.html")
+
+
 def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict, watchlist: list[dict]) -> None:
     CHANGES_DIR.mkdir(parents=True, exist_ok=True)
     pub_entries = [e for e in fresh_entries if is_material_entry(e)]
@@ -886,6 +919,7 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
     )
 
     (ROOT / "watchlist.html").write_text(render_watchlist_page(cfg, watchlist, run_status), encoding="utf-8")
+    (ROOT / "compare.html").write_text(render_compare_page(cfg), encoding="utf-8")
 
     watched_n = run_status.get("watched_count", len(watchlist))
     last_checked = run_status.get("last_checked_utc", "pending")[:16].replace("T", " ")
@@ -951,6 +985,7 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
     body = (
         f'<main><div class="hero"><h1>Verified pricing &amp; limits ledger</h1><p>{description}</p>'
         f'<div class="actions"><a class="cta" href="{apify_href}">Run custom 2-date diff on Apify ↗</a>'
+        f'<a class="cta-secondary" href="compare.html">Free Wayback diff tool</a>'
         f'<a class="cta-secondary" href="{suggest_href}">Suggest a page to watch ↗</a></div></div>\n'
         f'<p>Featured examples: <a href="notion.html">Notion pricing</a> · <a href="figma.html">Figma pricing</a> · '
         f'<a href="watchlist.html">Live watchlist ({watched_n})</a> · '
@@ -983,6 +1018,7 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
         f"- [All material changes JSON]({base}/api/changes.json)\n"
         f"- [Filtered diff API]({base}/api/diff?slug=mistral-pricing)\n"
         "- [Monitored Watchlist](watchlist.html)\n"
+        "- [Free Wayback Diff Tool](compare.html)\n"
         "- [Full diff index](llms-full.txt)\n\n"
         "## Fresh detected changes\n\n"
         + "\n".join(fresh_llms)
@@ -1006,7 +1042,7 @@ def rebuild_site_indexes(cfg: dict, fresh_entries: list[dict], run_status: dict,
     )
     (ROOT / "llms-full.txt").write_text(llms_full_text, encoding="utf-8")
 
-    urls = [f"{base}/", f"{base}/watchlist.html", f"{base}/llms.txt", f"{base}/llms-full.txt", f"{base}/feed.xml", f"{base}/api/changes.json"]
+    urls = [f"{base}/", f"{base}/compare.html", f"{base}/watchlist.html", f"{base}/llms.txt", f"{base}/llms-full.txt", f"{base}/feed.xml", f"{base}/api/changes.json"]
     for e in pub_entries:
         urls.append(f"{base}/{e['file']}")
         urls.append(f"{base}/{e['file'].removesuffix('.html') + '.md'}")

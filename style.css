@@ -15,6 +15,12 @@ footer{margin-top:42px;padding-bottom:35px}.actions{display:flex;flex-wrap:wrap;
 .cta-secondary{border:1px solid var(--green);color:var(--green);padding:7px 13px;border-radius:4px;text-decoration:none;background:transparent;font:inherit;cursor:pointer}
 .filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
 .filter-bar input{flex:1 1 260px;padding:8px 12px;border:1px solid var(--line);border-radius:4px;font:inherit;background:#fff;color:var(--ink)}
+.tool-card{border:1px solid var(--line);background:#fff;padding:18px 20px;margin:20px 0;border-radius:4px}
+.tool-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin:14px 0}
+.tool-card label{display:flex;flex-direction:column;gap:6px;font:.85rem/1.4 Consolas,monospace;color:var(--soft)}
+.tool-card input,.tool-card textarea{padding:8px 10px;border:1px solid var(--line);border-radius:4px;font:14px/1.4 Consolas,monospace;color:var(--ink);background:#fafaf5}
+.code-box{background:#f1f3e7;border:1px solid var(--line);padding:12px;font:13px/1.5 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+@media(max-width:760px){.tool-grid{grid-template-columns:1fr}}
 .section-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.75rem;margin:28px 0 12px}
 .section-meta{font:.85rem/1.5 Consolas,monospace;color:var(--soft)}
 .status-box{border:1px solid var(--line);background:#f1f3e7;padding:14px 16px;margin-bottom:24px;font:.92rem/1.5 Consolas,monospace;color:var(--soft)}

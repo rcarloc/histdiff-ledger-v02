@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://histdiff-ledger.pages.dev/</loc></url>
+  <url><loc>https://histdiff-ledger.pages.dev/compare.html</loc></url>
   <url><loc>https://histdiff-ledger.pages.dev/watchlist.html</loc></url>
   <url><loc>https://histdiff-ledger.pages.dev/llms.txt</loc></url>
   <url><loc>https://histdiff-ledger.pages.dev/llms-full.txt</loc></url>
