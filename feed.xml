@@ -4,7 +4,70 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-08T11:24:55+00:00</updated>
+  <updated>2026-12-08T23:53:16+00:00</updated>
+  <entry>
+    <title>Railway Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare D1 Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-d1-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-d1-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Cloudflare D1 Pricing changed wording from &quot;Do queries I run from the dashboard or Wrangler (the CLI) count as billable usage?&quot; to &quot;Do queries I run from the dashboard or the CLI count as billable usage?&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare R2 Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Cloudflare R2 Pricing changed wording from &quot;For the Infrequent Access storage class, data retrieval fees apply. There are no charges f&quot; to &quot;For the Infrequent Access storage class, data retrieval fees apply. There are no charges f&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe API Upgrades change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Stripe API Upgrades changed wording from &quot;const express = require ( &#x27;express&#x27; ) ; const client = require ( &#x27;stripe&#x27; ) ( process . en&quot; to &quot;ThinWebhookHandler.java&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Anthropic Release Notes added: &quot;December 8, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>PostHog Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, PostHog Pricing changed wording from &quot;Add a product 13 more&quot; to &quot;Unlimited tickets and seats&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08-c567a2.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08-c567a2.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Neon Pricing changed wording from &quot;Last updated on December 7, 2026&quot; to &quot;Last updated on December 8, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08-9ce357.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08-9ce357.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Vercel Limits added: &quot;Organization team deletion per minute. | api-organizations-delete-team | 60 | 60 | owner&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Workers Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T23:53:16+00:00</updated>
+    <summary>On 2026-12-08, Cloudflare Workers Pricing changed wording from &quot;Storage | 10 GB-month / month | $0.015 / GB-month | $0.01 / GB-month&quot; to &quot;R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027. Existi&quot;.</summary>
+  </entry>
   <entry>
     <title>Upstash Pricing change (2026-12-08)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/upstash-pricing-2026-12-08.html"/>
@@ -81,68 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04.html</id>
     <updated>2026-12-04T01:33:27+00:00</updated>
     <summary>Anthropic added a December 3, 2026 release note launching a beta Terraform provider, absent from the December 2, 2026 page. The provider manages organization resources and Claude Managed Agents resources, with broader coverage on Google Cloud and AWS and a narrower Bedrock set. Source: https://docs.anthropic.com/en/release-notes/overview.</summary>
-  </entry>
-  <entry>
-    <title>Slack Enterprise+ drops $45 list price, adds CRM 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-04.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>Between 2026-11-28 and 2026-12-04, Slack&#x27;s pricing page at https://slack.com/pricing removed the published Enterprise+ rate of $45 USD per user/month when paying annually, replacing it with &quot;Contact sales for pricing.&quot; The same update introduces Slack CRM, described as free with Business+ and built on Salesforce, while recasting prior CRM capabilities as Slack CRM features available upon request.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Pricing Adds $200 Priority Projects, Raises Firewall Limits 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-04.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>Between 2026-11-26 and 2026-12-04, Vercel&#x27;s pricing page (https://vercel.com/pricing) adds a Priority Projects add-on at $200 per project per month and Page Integrity at $2 per 1,000 views. Higher Firewall Limits rise from 100 rules / 100 IPs / 30 bypasses to 500 rules / 500 IPs / 200 bypasses. Unverified Bot Visibility &amp; Rules, Firewall &amp; Bot Anomaly Alerts and Traffic Sources were added with &#x27;-&#x27; values, not &#x27;Custom&#x27;. No earlier Wayback snapshot existed.</summary>
-  </entry>
-  <entry>
-    <title>Together AI adds Step 5 pricing at $1.00, $0.10 cached, $2.70 in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-03.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-03.html</id>
-    <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>Between 2026-12-02 and 2026-12-03, Together AI&#x27;s pricing page (https://www.together.ai/pricing) added a Step 5 model entry in two table locations, with no prior Step 5 row. The first insertion contributes five lines (Step 5, $1.00, $0.10, cached, $2.70); the second contributes four (Step 5, $1.00, $0.10 cached, $2.70), differing only in line wrapping. Existing GLM-5.3-Flash at $0.15 is unchanged.</summary>
-  </entry>
-  <entry>
-    <title>Workers Logs pricing shifts to Observability model December 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-03.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-03.html</id>
-    <updated>2026-12-03T15:35:01+00:00</updated>
-    <summary>On December 3, 2026, Cloudflare&#x27;s Workers pricing page replaced the standalone Workers Logs table (Free: 200,000 events/day, 3-day retention; Paid: 20M/month included, +$0.60 per additional million, 7-day retention) with Cloudflare Observability pricing effective December 1, 2026. Ingestion and storage allowances now pool across included products at the account level; Enterprise contracts hold until renewal. Source: https://developers.cloudflare.com/workers/platform/pricing/</summary>
-  </entry>
-  <entry>
-    <title>Railway Free plan monthly credits rise $1 to $5</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>Railway&#x27;s Free plan monthly usage credits increased from $1 to $5 between the 2026-11-29 and 2026-12-02 captures of https://railway.com/pricing. The trial section and the pricing FAQ both reflect the new $5 monthly credit figure, while the plan&#x27;s $0 price, sleep behavior, and infrastructure limits remain unchanged.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Drops Orpheus TTS $15.00 Listing in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>Together AI&#x27;s pricing page at https://www.together.ai/pricing no longer lists Orpheus TTS between the 2026-11-26 and 2026-12-02 captures. Before the change, Orpheus TTS appeared at $15.00, positioned directly after Cartesia Sonic-3 ($65.00) and before Kokoro-82M TTS ($4.00); after, only the $65.00 and $4.00 entries remain in that block, a net reduction of one priced listing.</summary>
-  </entry>
-  <entry>
-    <title>PostHog pricing copy adds feature flags to billed items, 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, PostHog&#x27;s pricing page at https://posthog.com/pricing changed the billing note from &#x27;when you pay for an event or a session recording&#x27; to &#x27;when you pay for an event, a session recording, or a feature flag.&#x27; No rates, quotas, or plan limits changed; the edit adds feature flags to the enumerated pay-per-use items on the page.</summary>
-  </entry>
-  <entry>
-    <title>Neon cuts public network transfer overage to $0.09/GB in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>Neon lowered its Launch and Scale public network transfer overage rate from $0.10 per GB to $0.09 per GB, a 10% reduction, between the 2026-11-26 and 2026-12-02 snapshots of https://neon.tech/pricing. The 500 GB per project monthly included allowance is unchanged, as is the Free plan&#x27;s 5 GB per project per month. The page&#x27;s last-updated date moved from November 4, 2026 to December 1, 2026.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io SSL certificates now billed full month, no proration</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>Fly.io&#x27;s pricing page changed between November 27 and December 2, 2026, adding a non-proration rule for SSL certificates at https://fly.io/docs/about/pricing/. Previously the page listed $0.10/month per single-hostname certificate and $1/month per wildcard, with the first 10 single-hostname certificates free per organization but said nothing about partial months. It now states certificates are charged the full monthly price if they exist at any point in the month, including brief last-day creation or first-day deletion.</summary>
   </entry>
 </feed>

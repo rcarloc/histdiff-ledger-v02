@@ -4,6 +4,366 @@
 
 ## Fresh detected changes
 
+### Railway Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-08.html (Markdown: changes/railway-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
+
+```diff
+--- a
++++ b
+@@ -116,32 +116,4 @@
+ $0.05 per GB
+ for sandboxes
+-## Commonly Asked Questions
+-Which plan is right for me?
+-Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
+-What does the Free plan include?
+-The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
+-Do services on the Free plan sleep or spin down?
+-Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
+-How does the trial work?
+-Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
+-How does the Hobby plan included usage work?
+-Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
+-Does included usage on Hobby accumulate?
+-Included usage is reset at the end of every billing cycle and does not accumulate over time.
+-How are sandboxes billed?
+-Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
+-How can I get a receipt?
+-When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
+-How to add company details on my invoice?
+-Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
+-What payment methods are accepted?
+-Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
+-Can I try Railway without a credit card?
+-Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
+-Can I upgrade or downgrade at any time?
+-You can upgrade any time, and when you do, you will get to the features of your new plan, as well as access to more powerful resources, immediately. When you downgrade, the changes will take effect at the beginning of your next billing cycle.
+-What happens when I cancel my subscription?
+-When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
+-For more information, check out the docs. .
+ ## Compare features
+ Free
+@@ -406,2 +378,30 @@
+ Dillon Chen
+ Founder at Common
++## Commonly Asked Questions
++Which plan is right for me?
++Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
++What does the Free plan include?
++The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
++Do services on the Free plan sleep or spin down?
++Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
++How does the trial work?
++Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
++How does the Hobby plan included usage work?
++Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
++Does included usage on Hobby accumulate?
++Included usage is reset at the end of every billing cycle and does not accumulate over time.
++How are sandboxes billed?
++Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
++How can I get a receipt?
++When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
++How to add company details on my invoice?
++Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
++What payment methods are accepted?
++Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
++Can I try Railway without a credit card?
++Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
++Can I upgrade or downgrade at any time?
++You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes. A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
++What happens when I cancel my subscription?
++When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
++For more information, check out the docs. .
+```
+
+### Cloudflare D1 Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
+- URL: https://developers.cloudflare.com/d1/platform/pricing/
+- Receipt: changes/cloudflare-d1-pricing-2026-12-08.html (Markdown: changes/cloudflare-d1-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Cloudflare D1 Pricing changed wording from "Do queries I run from the dashboard or Wrangler (the CLI) count as billable usage?" to "Do queries I run from the dashboard or the CLI count as billable usage?".
+
+```diff
+--- a
++++ b
+@@ -43,6 +43,6 @@
+ ### Does D1 charge additional for additional compute?
+ D1 itself does not charge for additional compute. Workers querying D1 and computing results: for example, serializing results into JSON and/or running queries, are billed per Workers pricing , in addition to your D1 specific usage.
+-### Do queries I run from the dashboard or Wrangler (the CLI) count as billable usage?
+-Yes, any queries you run against your database, including inserting ( INSERT ) existing data into a new database, table scans ( SELECT * FROM table ), or creating indexes count as either reads or writes.
++### Do queries I run from the dashboard or the CLI count as billable usage?
++Yes, any queries you run against your remote database - whether from the dashboard, cf , or Wrangler - including inserting ( INSERT ) existing data into a new database, table scans ( SELECT * FROM table ), or creating indexes count as either reads or writes.
+ ### Can I use an index to reduce the number of rows read by a query?
+ Yes, you can use an index to reduce the number of rows read by a query. Creating indexes for your most queried tables and filtered columns reduces how much data is scanned and improves query performance at the same time. If you have a read-heavy workload (most common), this can be particularly advantageous. Writing to columns referenced in an index will add at least one (1) additional row written to account for updating the index, but this is typically offset by the reduction in rows read due to the benefits of an index.
+```
+
+### Cloudflare R2 Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
+- URL: https://developers.cloudflare.com/r2/pricing/
+- Receipt: changes/cloudflare-r2-pricing-2026-12-08.html (Markdown: changes/cloudflare-r2-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Cloudflare R2 Pricing changed wording from "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f" to "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f".
+
+```diff
+--- a
++++ b
+@@ -3,15 +3,22 @@
+ - Class A operations which are more expensive and tend to mutate state.
+ - Class B operations which tend to read existing state.
+-For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress bandwidth for any storage class.
++For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress for any storage class.
+ All included usage is on a monthly basis.
+ Note
+ To learn about potential cost savings from using R2, refer to the R2 pricing calculator ↗︎ .
+ ## R2 pricing
++Standard storage pricing change
++R2 Standard storage pricing is changing from $0.015 / GB-month to $0.0185 / GB-month:
++- New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 / GB-month from the start.
++- Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 / GB-month rate until March 15, 2027, then pay $0.0185 / GB-month.
++- Contract customers: Your current contract rates stay the same until your contract renews.
++All other R2 rates stay the same, and egress remains free.
+ Standard storage | Infrequent Access storage
+-Storage | $0.015 / GB-month | $0.01 / GB-month
++Storage | $0.0185 / GB-month | $0.01 / GB-month
+ Class A Operations | $4.50 / million requests | $9.00 / million requests
+ Class B Operations | $0.36 / million requests | $0.90 / million requests
+ Data Retrieval (processing) | None | $0.01 / GB
+ Egress (data transfer to Internet) | Free 1 | Free 1
++Bandwidth | Default: up to 100 Gbps upload and 100 Gbps download per account 2 | Default: up to 100 Gbps upload and 100 Gbps download per account 2
+ Buckets per account | First 100,000 included + $0.10 per additional bucket per month | First 100,000 included + $0.10 per additional bucket per month
+ The bucket allowance is shared across all storage classes and applies regardless of your Workers plan. Refer to R2 limits for bucket creation limits and how to request a limit increase.
+@@ -44,4 +51,10 @@
+ ### Free operations
+ Free operations include DeleteObject , DeleteBucket and AbortMultipartUpload .
++### Bandwidth
++Each Cloudflare account has a default R2 bandwidth limit of up to 100 Gbps for uploads and 100 Gbps for downloads. For more details, refer to R2 bandwidth limits .
++If your workload needs faster throughput for data ingestion or delivery, high-bandwidth options are available:
++- Reserved bandwidth: Guaranteed bandwidth through dedicated network links, reserved for your usage. Dedicated network links are available in increments of 100 Gbps.
++- Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's shared network.
++To learn more, contact the Cloudflare Sales team ↗︎ or your account team.
+ ### Data retrieval
+ Data retrieval fees apply when you access or retrieve data from the Infrequent Access storage class. This includes any time objects are read or copied.
+@@ -63,12 +76,13 @@
+ To learn about potential cost savings from using R2, refer to the R2 pricing calculator ↗︎ .
+ ## R2 billing examples
++R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027, and these examples use the new rate. Existing pay-as-you-go subscriptions move to the new rate on March 15, 2027.
+ ### Standard storage example
+ If a user writes 1,000 objects in R2 Standard storage for 1 month with an average size of 1 GB and reads each object 1,000 times during the month, the estimated cost for the month would be:
+ Usage | Free Tier | Billable Quantity | Price
+-Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | 10 GB-months | 990 GB-months | $14.85
++Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | 10 GB-months | 990 GB-months | $18.32
+ Class A Operations | (1,000 objects) * (1 write per object) = 1,000 writes | 1 million | 0 | $0.00
+ Class B Operations | (1,000 objects) * (1,000 reads per object) = 1 million reads | 10 million | 0 | $0.00
+ Data retrieval (processing) | (1,000 objects) * (1 GB per object) = 1,000 GB | NA | None | $0.00
+-TOTAL | $14.85
++TOTAL | $18.32
+ ### Infrequent access example
+ If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read 1,000 times, the estimated cost for the month would be:
+@@ -101,4 +115,6 @@
+ -
+ Egressing directly from R2, including via the Workers API , S3 API , and r2.dev domains does not incur data transfer (egress) charges and is free. If you connect other metered services to an R2 bucket, you may be charged by those services. ↩ ↩2 ↩3
++-
++The bandwidth limit is shared across all storage classes in an account. For faster throughput options, including reserved bandwidth and higher bandwidth limits, refer to Bandwidth . ↩ ↩2
+ Was this helpful?
+ Yes No
+```
+
+### Stripe API Upgrades change (2026-12-08) (2026-12-05 to 2026-12-08)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-08.html (Markdown: changes/stripe-upgrades-2026-12-08.md)
+- Summary: On 2026-12-08, Stripe API Upgrades changed wording from "const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . en" to "ThinWebhookHandler.java".
+
+```diff
+--- a
++++ b
+@@ -106,16 +106,26 @@
+ ### Add a thin webhook route
+ Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.
+-const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY , {
+-apiVersion : '2026-09-30.endive' , } ) ; const app = express ( ) ; // New thin event endpoint
+-app . post ( '/webhook/thin' ,
+-express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; try { // Verify the signature and parse the thin event notification const thinNotification = client . parseEventNotification (
+-req . body ,
+-sig ,
+-thinWebhookSecret , ) ;
+-console . log ( ` Verified thin event: ${ thinNotification . id } ` ) ; // For now, just acknowledge receipt
+-res . sendStatus ( 200 ) ; } catch ( err ) {
+-console . log ( ` Webhook Error: ${ err . message } ` ) ;
+-res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
+-app . listen ( 3000 , ( ) => console . log ( 'Running on port 3000' ) ) ;
++ThinWebhookHandler.java
++Select a language
++Java
++Node.js
++Python
++.NET
++Ruby
++PHP
++Go
++No results
++import com . stripe . StripeClient ; import com . stripe . events . V 1 CustomerCreatedEvent ; import com . stripe . events . V 1 CustomerCreatedEventNotification ; import com . stripe . model . Customer ; import com . stripe . model . v2 . core . EventNotification ; import com . sun . net . httpserver . HttpExchange ; import com . sun . net . httpserver . HttpHandler ; import com . sun . net . httpserver . HttpServer ; import java . io . IOException ; import java . net . InetSocketAddress ; import java . nio . charset . StandardCharsets ; public class ThinWebhookHandler { private static final int MAX_BODY_BYTES = 65536 ; private static final StripeClient client = new StripeClient ( System . getenv ( "STRIPE_SECRET_KEY" ) ) ; private static final String webhookSecret = System . getenv ( "THIN_WEBHOOK_SECRET" ) ; public static void main ( String [ ] args ) throws IOException { HttpServer server = HttpServer . create ( new InetSocketAddress ( 3000 ) , 0 ) ;
++server . createContext ( "/webhook/thin" , new WebhookHandler ( ) ) ;
++server . start ( ) ; } static class WebhookHandler implements HttpHandler { @Override public void handle ( HttpExchange exchange ) throws IOException { if ( ! "POST" . equals ( exchange . getRequestMethod ( ) ) ) {
++exchange . sendResponseHeaders ( 405 , - 1 ) ;
++exchange . close ( ) ; return ; } // Set this limit to match expected payload sizes; read one extra byte to detect oversized bodies. byte [ ] payloadBytes = exchange . getRequestBody ( ) . readNBytes ( MAX_BODY_BYTES + 1 ) ; if ( payloadBytes . length > MAX_BODY_BYTES ) {
++exchange . sendResponseHeaders ( 413 , - 1 ) ;
++exchange . close ( ) ; return ; } String payload = new String ( payloadBytes , StandardCharsets . UTF_ 8 ) ; String sigHeader = exchange . getRequestHeaders ( ) . getFirst ( "Stripe-Signature" ) ; EventNotification notification ; try {
++notification = client . parseEventNotification ( payload , sigHeader , webhookSecret ) ; } catch ( Exception e ) { System . err . println ( "Webhook Error: " + e . getMessage ( ) ) ;
++exchange . sendResponseHeaders ( 400 , - 1 ) ;
++exchange . close ( ) ; return ; }
++exchange . sendResponseHeaders ( 200 , - 1 ) ;
++exchange . close ( ) ; } } }
+ Deploy this change and verify that the endpoint is accessible.
+ ### Create a thin event destination
+@@ -138,28 +148,65 @@
+ -
+ Enable a shadow mode flag (add it at the top of your file):
+-// Enable shadow mode via environment variable const SHADOW_MODE = process . env . SHADOW_MODE !== 'false' ;
++Select a language
++Java
++Node.js
++Python
++.NET
++Ruby
++PHP
++Go
++No results
++private static final boolean SHADOW_MODE = ! "false" . equals ( System . getenv ( "SHADOW_MODE" ) ) ;
+ -
+ Fetch the complete event (add after signature verification):
+-// Fetch the complete event from the notification const event = await thinNotification . fetchEvent ( ) ;
+-console . log ( ` Processing ${ event . type } (thin ID: ${ event . id } ) ` ) ; // For the thin version of snapshot events, log the original snapshot event ID if ( event . snapshot_event ) {
+-console . log ( ` Correlated snapshot event: ${ event . snapshot_event } ` ) ; }
++Select a language
++Java
++Node.js
++Python
++.NET
++Ruby
++PHP
++Go
++No results
++if ( notification instanceof V 1 CustomerCreatedEventNotification ) { V 1 CustomerCreatedEventNotification customerNotification = ( V 1 CustomerCreatedEventNotification ) notification ; V 1 CustomerCreatedEvent event = customerNotification . fetchEvent ( ) ; System . out . println ( "Processing " + event . getType ( ) + " (thin event ID: " + event . getId ( ) + ")" ) ; if ( event . getSnapshotEvent ( ) != null ) { System . out . println ( "Correlated snapshot event: " + event . getSnapshotEvent ( ) ) ; } }
+ -
+ Fetch related object and shadow log (add event handling logic):
+-// Fetch the latest state of the related resource if ( event . type === 'v1.customer.created' ) { const customer = await thinNotification . fetchRelatedObject ( ) ; if ( SHADOW_MODE ) { // SHADOW MODE: Log what you would do, but don't do it yet
+-console . log ( ` [SHADOW] Would create customer record: ${ customer . id } ` ) ; // recordMetric('customer.created.thin', 1); } else { // Production mode: Actually write to database await createCustomerInDatabase ( customer ) ; } }
++Select a language
++Java
++Node.js
++Python
++.NET
++Ruby
+```
+
+### Anthropic Release Notes change (2026-12-08) (2026-12-04 to 2026-12-08)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-08.html (Markdown: changes/anthropic-release-notes-2026-12-08.md)
+- Summary: On 2026-12-08, Anthropic Release Notes added: "December 8, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,8 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 8, 2026
++- Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management .
++- Compliance API keys restricted to one organization can read more of the Activity Feed . They return sign-ins, sign-outs, and changes to the parent organization's security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false . See Activities copied to each organization .
++- We've launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access .
+ ### December 4, 2026
+ - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
+@@ -140,4 +144,5 @@
+ - Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {"type": "between_tools"} instead of "disabled" , at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn't accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See What's new in Claude Sonnet 5.5 for each change and the Claude Sonnet 5.5 migration guide for before-and-after requests. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5 .
+ - Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren't affected. See Thinking blocks stay with the account that produced them .
++- The Compliance API Activity Feed now records a system_actor on memory activities from Anthropic's bulk migration off the legacy memory experience . The actor's service is memory-migration . These memory activities used to have a user_actor for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
+ ### September 24, 2026
+ - We're resuming billing for refusals that arrive before any output when stop_details.category is "bio" , "frontier_llm" , or "reasoning_extraction" , the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged. This change applies on all platforms. See How refusals are billed .
+```
+
+### PostHog Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
+- URL: https://posthog.com/pricing
+- Receipt: changes/posthog-pricing-2026-12-08.html (Markdown: changes/posthog-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, PostHog Pricing changed wording from "Add a product 13 more" to "Unlimited tickets and seats".
+
+```diff
+--- a
++++ b
+@@ -39,4 +39,6 @@
+ Inbox
+ 1,000 credits, first month only
++Support
++Unlimited tickets and seats
+ Workflows
+ 10K messages per channel
+@@ -78,4 +80,6 @@
+ Inbox
+ 1,000 credits, first month only
++Support
++Unlimited tickets and seats
+ Workflows
+ 10K messages per channel
+@@ -148,5 +152,5 @@
+ PostHog AI
+ $0
+-Add a product 13 more
++Add a product 14 more
+ Platform packages $0
+ See all products and per-unit rates
+```
+
+### Neon Pricing change (2026-12-08) (2026-12-08 to 2026-12-08)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-08-c567a2.html (Markdown: changes/neon-pricing-2026-12-08-c567a2.md)
+- Summary: On 2026-12-08, Neon Pricing changed wording from "Last updated on December 7, 2026" to "Last updated on December 8, 2026".
+
+```diff
+--- a
++++ b
+@@ -341,5 +341,5 @@
+ -
+ Multiple options
+-Last updated on December 7, 2026
++Last updated on December 8, 2026
+ ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
+ -
+```
+
+### Vercel Limits change (2026-12-08) (2026-12-08 to 2026-12-08)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-08-9ce357.html (Markdown: changes/vercel-limits-2026-12-08-9ce357.md)
+- Summary: On 2026-12-08, Vercel Limits added: "Organization team deletion per minute. | api-organizations-delete-team | 60 | 60 | owner".
+
+```diff
+--- a
++++ b
+@@ -372,5 +372,7 @@
+ Requests to create merge plans per minute. | api-merge-plan | 20 | 60 | user
+ Requests to create merge plans per minute. | api-merge-start | 20 | 60 | user
++Organization team deletion per minute. | api-organizations-delete-team | 60 | 60 | owner
+ Organizations retrieval per minute. | api-organizations-get | 120 | 60 | owner
++Organization team creation or addition per minute. | api-organizations-post-team | 60 | 60 | owner
+ User retrieval per minute. | api-www-user-get | 500 | 60 | owner
+ User update per minute. | api-www-user-patch | 60 | 60 | owner
+```
+
+### Cloudflare Workers Pricing change (2026-12-08) (2026-12-03 to 2026-12-08)
+- URL: https://developers.cloudflare.com/workers/platform/pricing/
+- Receipt: changes/cloudflare-workers-pricing-2026-12-08.html (Markdown: changes/cloudflare-workers-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Cloudflare Workers Pricing changed wording from "Storage | 10 GB-month / month | $0.015 / GB-month | $0.01 / GB-month" to "R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027. Existi".
+
+```diff
+--- a
++++ b
+@@ -258,6 +258,7 @@
+ - Class B operations which tend to read existing state.
+ There are no charges for egress bandwidth.
++R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027. Existing pay-as-you-go subscriptions move to the new rate on March 15, 2027.
+ Free | Standard storage | Infrequent Access storage
+-Storage | 10 GB-month / month | $0.015 / GB-month | $0.01 / GB-month
++Storage | 10 GB-month / month | $0.0185 / GB-month | $0.01 / GB-month
+ Class A Operations | 1 million requests / month | $4.50 / million requests | $9.00 / million requests
+ Class B Operations | 10 million requests / month | $0.36 / million requests | $0.90 / million requests
+```
+
 ### Upstash Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
 - URL: https://upstash.com/pricing
 - Receipt: changes/upstash-pricing-2026-12-08.html (Markdown: changes/upstash-pricing-2026-12-08.md)
@@ -244,279 +604,6 @@
 -Deploy for free Deploy for free
  Hobby
  Pro
-```
-
-### Render Pricing change (2026-12-06) (2026-11-26 to 2026-12-06)
-- URL: https://render.com/pricing
-- Receipt: changes/render-pricing-2026-12-06.html (Markdown: changes/render-pricing-2026-12-06.md)
-- Summary: On 2026-12-06, Render Pricing added: "Start for free".
-
-```diff
---- a
-+++ b
-@@ -1,4 +1,7 @@
- Pricing | Render
- # Predictable pricing that scales with you.
-+## Start for free
-+Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
-+Deploy for free Deploy for free
- Hobby
- Pro
-```
-
-### Mistral AI Project Folders Cut to 2 and 100 in 2026 (2026-11-27 to 2026-12-05)
-- URL: https://mistral.ai/pricing
-- Receipt: changes/mistral-pricing-2026-12-05.html (Markdown: changes/mistral-pricing-2026-12-05.md)
-- Summary: Mistral AI's pricing page, captured 2026-11-27 and 2026-12-05, changed the Project Folders allowance from "Up to 1,000" to three tier values of 2, 100, and 100. The entry tier drops to 2 folders, a 99.8% reduction from 1,000, while the two higher tiers fall to 100. Source: https://mistral.ai/pricing.
-
-```diff
---- a
-+++ b
-@@ -150,6 +150,7 @@
- Project folders
- Group chats into organized, context-rich workspaces.
--Up to 1,000
--Up to 1,000
-+2
-+100
-+100
- Image generation
- Generate and edit high-quality AI images, turning ideas into visuals with just a few words.
-```
-
-### Anthropic Claude Enterprise file checks enter beta, December 2026 (2026-12-04 to 2026-12-04)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-04-c76abb.html (Markdown: changes/anthropic-release-notes-2026-12-04-c76abb.md)
-- Summary: Anthropic's release notes overview added a December 4, 2026 entry introducing beta file checks for Inference hooks, available to Claude Enterprise organizations. Previously the page's newest entry was December 3, 2026; the delta is one new section, with no changes to that prior Terraform provider note. The new control lets an AI security server allow or deny some files members upload on claude.ai before storage. URL: https://docs.anthropic.com/en/release-notes/overview
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,6 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 4, 2026
-+- File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
- ### December 3, 2026
- - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
-```
-
-### PostHog Replay Vision Credits Cut 2500 to 1000 in 2026 (2026-12-03 to 2026-12-04)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-04.html (Markdown: changes/posthog-pricing-2026-12-04.md)
-- Summary: Between 3 and 4 December 2026, the PostHog pricing page (https://posthog.com/pricing) changed the Replay Vision allocation in two plan blocks from 2,500 credits, stated as worth $25, to 1,000 credits, stated as worth $10 — a reduction of 1,500 credits, with stated worth falling from $25 to $10. The adjacent PostHog Desktop Beta line stayed at 2,000 credits worth $20.
-
-```diff
---- a
-+++ b
-@@ -44,5 +44,5 @@
- 10 GB ingested
- Replay Vision
--2500 credits (worth $25)
-+1,000 credits (worth $10)
- PostHog Desktop Beta
- 2000 credits (worth $20)
-@@ -83,5 +83,5 @@
- 10 GB ingested
- Replay Vision
--2500 credits (worth $25)
-+1,000 credits (worth $10)
- PostHog Desktop Beta
- 2000 credits (worth $20)
-```
-
-### Anthropic launches beta Terraform provider December 2026 (2026-12-02 to 2026-12-04)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-04.html (Markdown: changes/anthropic-release-notes-2026-12-04.md)
-- Summary: Anthropic added a December 3, 2026 release note launching a beta Terraform provider, absent from the December 2, 2026 page. The provider manages organization resources and Claude Managed Agents resources, with broader coverage on Google Cloud and AWS and a narrower Bedrock set. Source: https://docs.anthropic.com/en/release-notes/overview.
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,6 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 3, 2026
-+- We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
- ### December 1, 2026
- - We've launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock .
-```
-
-### Slack Enterprise+ drops $45 list price, adds CRM 2026 (2026-11-28 to 2026-12-04)
-- URL: https://slack.com/pricing
-- Receipt: changes/slack-pricing-2026-12-04.html (Markdown: changes/slack-pricing-2026-12-04.md)
-- Summary: Between 2026-11-28 and 2026-12-04, Slack's pricing page at https://slack.com/pricing removed the published Enterprise+ rate of $45 USD per user/month when paying annually, replacing it with "Contact sales for pricing." The same update introduces Slack CRM, described as free with Business+ and built on Salesforce, while recasting prior CRM capabilities as Slack CRM features available upon request.
-
-```diff
---- a
-+++ b
-@@ -35,4 +35,5 @@
- EMM integration support
- Native data loss prevention
-+Slack CRM
- Recommended for you
- Pro
-@@ -65,4 +66,5 @@
- EMM integration support
- Native data loss prevention
-+Slack CRM
- Recommended for you
- Best value
-@@ -75,4 +77,5 @@
- Get Started
- Get Started
-+Includes Slack CRM
- Unlimited message history
- Every message, file, and conversation shared in Slack is saved and fully searchable.
-@@ -103,9 +106,10 @@
- EMM integration support
- Native data loss prevention
-+Add Slack CRM Free
-+A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date. Track pipeline, collaborate in deal channels and stay on top of next steps. Free with Business+. Built on Salesforce.
- Recommended for you
- Enterprise+
- Maximize performance on the most comprehensive work OS
--$45 USD
--per user / month, when paying annually
-+Contact sales for pricing
- Contact Sales
- Unlimited message history
-@@ -140,4 +144,5 @@
- Native data loss prevention
- Data loss prevention in Slack Connect scans messages and files sent by members of your organization to reduce the risk of sharing confidential, malicious, or personally identifiable content with external orgs.
-+Slack CRM
- * Terms apply
- ### Terms & Conditions
-@@ -206,16 +211,20 @@
- Enterprise search
- Search across connected apps, databases, and systems with enterprise search.
--CRM capabilities New
-+Slack CRM New
-+Sales Tracker
-+Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.
-+Upon Request
-+Pre-built Slackbot Skills
-+Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot's Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.
-+Upon Request
-+Deal channels
-+Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.
-+Upon Request
-+Meeting insights
-+Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.
-+Upon Request
-+Access Salesforce in Slack
- Bring Salesforce data into Slack channels
--Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.
--Track leads & deals
--Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.
--Upon Request
--Manage support emails
--Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.
--Upon Request
--Prepare for meetings
--Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.
--Upon Request
-+For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.
- Automation tools
- Integrations with other apps
-@@ -367,16 +376,20 @@
- Enterprise search
- Search across connected apps, databases, and systems with enterprise search.
--CRM capabilities
-+Slack CRM New
-+Sales Tracker
-+Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.
-+Upon Request
-+Pre-built Slackbot Skills
-```
-
-### Vercel Pricing Adds $200 Priority Projects, Raises Firewall Limits 2026 (2026-11-26 to 2026-12-04)
-- URL: https://vercel.com/pricing
-- Receipt: changes/vercel-pricing-2026-12-04.html (Markdown: changes/vercel-pricing-2026-12-04.md)
-- Summary: Between 2026-11-26 and 2026-12-04, Vercel's pricing page (https://vercel.com/pricing) adds a Priority Projects add-on at $200 per project per month and Page Integrity at $2 per 1,000 views. Higher Firewall Limits rise from 100 rules / 100 IPs / 30 bypasses to 500 rules / 500 IPs / 200 bypasses. Unverified Bot Visibility & Rules, Firewall & Bot Anomaly Alerts and Traffic Sources were added with '-' values, not 'Custom'. No earlier Wayback snapshot existed.
-
-```diff
---- a
-+++ b
-@@ -103,4 +103,22 @@
- Custom
- Attack Challenge Mode
-+Priority Projects
-+Add-on
-+$200 / project / month
-+Custom
-+Unverified Bot Visibility & Rules
-+-
-+Firewall & Bot Anomaly Alerts
-+-
-+Traffic Sources (managed ruleset & conditions)
-+-
-+Higher Firewall Limits
-+-
-+100 rules / 100 IPs / 30 bypasses
-+500 rules / 500 IPs / 200 bypasses
-+Page Integrity
-+-
-+$2 per 1,000 views
-+Custom
- Regional pricing ↗
- ### Content, Caching & Optimization
-```
-
-### Together AI adds Step 5 pricing at $1.00, $0.10 cached, $2.70 in 2026 (2026-12-02 to 2026-12-03)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-03.html (Markdown: changes/together-pricing-2026-12-03.md)
-- Summary: Between 2026-12-02 and 2026-12-03, Together AI's pricing page (https://www.together.ai/pricing) added a Step 5 model entry in two table locations, with no prior Step 5 row. The first insertion contributes five lines (Step 5, $1.00, $0.10, cached, $2.70); the second contributes four (Step 5, $1.00, $0.10 cached, $2.70), differing only in line wrapping. Existing GLM-5.3-Flash at $0.15 is unchanged.
-
-```diff
---- a
-+++ b
-@@ -83,4 +83,9 @@
- (cached)
- $2.50
-+Step 5
-+$1.00
-+$0.10
-+(cached)
-+$2.70
- GLM-5.3-Flash
- $0.15
-@@ -186,4 +191,8 @@
- $0.042 (cached)
- $2.50
-+Step 5
-+$1.00
-+$0.10 (cached)
-+$2.70
- GLM-5.3-Flash
- $0.15
-```
-
-### Workers Logs pricing shifts to Observability model December 2026 (2026-11-26 to 2026-12-03)
-- URL: https://developers.cloudflare.com/workers/platform/pricing/
-- Receipt: changes/cloudflare-workers-pricing-2026-12-03.html (Markdown: changes/cloudflare-workers-pricing-2026-12-03.md)
-- Summary: On December 3, 2026, Cloudflare's Workers pricing page replaced the standalone Workers Logs table (Free: 200,000 events/day, 3-day retention; Paid: 20M/month included, +$0.60 per additional million, 7-day retention) with Cloudflare Observability pricing effective December 1, 2026. Ingestion and storage allowances now pool across included products at the account level; Enterprise contracts hold until renewal. Source: https://developers.cloudflare.com/workers/platform/pricing/
-
-```diff
---- a
-+++ b
-@@ -95,13 +95,8 @@
- Existing Workers will not be impacted when changing the default usage model. You may change the usage model for individual Workers without affecting your account-wide default usage model.
- ## Workers Logs
--Workers Logs is included in both the Free and Paid Workers plans .
--Log Events Written | Retention
--Workers Free | 200,000 per day | 3 Days
--Workers Paid | 20 million included per month
--+$0.60 per additional million | 7 Days
--Pricing change
--Beginning December 1, 2026, Workers Logs will use Cloudflare Observability pricing . Until then, the Workers Logs pricing in this table applies.
-+Workers Logs follows Cloudflare Observability pricing . Ingestion and storage allowances are shared across included products at the account level.
-+This pricing applies starting December 1, 2026. Existing Enterprise customers retain their contract terms until renewal. Refer to Existing customers for details.
- Workers Logs documentation
--For more information and examples of Workers Logs billing , refer to the Workers Logs documentation .
-+For more information, refer to the Workers Logs documentation and the Observability pricing example .
- ## Workers Trace Events Logpush
- Workers Logpush is only available on the Workers Paid plan.
 ```
 
 
