@@ -1,7 +1,55 @@
 {
-  "generated_utc": "2026-12-08T02:45:10+00:00",
-  "count": 40,
+  "generated_utc": "2026-12-08T11:24:55+00:00",
+  "count": 42,
   "changes": [
+    {
+      "slug": "upstash-pricing",
+      "name": "Upstash Pricing",
+      "category": "Dev Pricing",
+      "headline": "Upstash Pricing change (2026-12-08)",
+      "summary": "On 2026-12-08, Upstash Pricing added: \"Can I get a free Redis database without signing up?\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://upstash.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/upstash-pricing-2026-12-08.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/upstash-pricing-2026-12-08.md",
+      "timestamp_a": "2026-11-26T22:05:44+00:00",
+      "timestamp_b": "2026-12-08T11:24:55+00:00",
+      "wayback_a": {
+        "timestamp": "20260705151239",
+        "archive_url": "https://web.archive.org/web/20260705151239id_/https://upstash.com/pricing",
+        "cdx_digest": "6OMQMVKYMIM76JSL5FPDDPAEYBNJH7R3"
+      },
+      "wayback_b": null,
+      "word_count_b": 2200,
+      "change_ratio": 0.0138
+    },
+    {
+      "slug": "vercel-limits",
+      "name": "Vercel Limits",
+      "category": "Dev Docs",
+      "headline": "Vercel Limits change (2026-12-08)",
+      "summary": "On 2026-12-08, Vercel Limits changed wording from \"Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-dri\" to \"Drive filesystem reads per minute for Hobby plan that first have to get the drive or snaps\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://vercel.com/docs/limits",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08.md",
+      "timestamp_a": "2026-12-05T08:33:58+00:00",
+      "timestamp_b": "2026-12-08T11:24:55+00:00",
+      "wayback_a": {
+        "timestamp": "20261205083406",
+        "archive_url": "https://web.archive.org/web/20261205083406id_/https://vercel.com/docs/limits",
+        "cdx_digest": "L2WIRTF77J7GUY4OL74DWXVYGILOKI44"
+      },
+      "wayback_b": {
+        "timestamp": "20261208112502",
+        "archive_url": "https://web.archive.org/web/20261208112502id_/https://vercel.com/docs/limits",
+        "cdx_digest": "DNXD6XJ5STOPZZRNVMCTXYA3GQTIDZS5"
+      },
+      "word_count_b": 8398,
+      "change_ratio": 0.0155
+    },
     {
       "slug": "cohere-pricing",
       "name": "Cohere Pricing",

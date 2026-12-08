@@ -4,7 +4,21 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-08T02:45:10+00:00</updated>
+  <updated>2026-12-08T11:24:55+00:00</updated>
+  <entry>
+    <title>Upstash Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/upstash-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/upstash-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T11:24:55+00:00</updated>
+    <summary>On 2026-12-08, Upstash Pricing added: &quot;Can I get a free Redis database without signing up?&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-08.html</id>
+    <updated>2026-12-08T11:24:55+00:00</updated>
+    <summary>On 2026-12-08, Vercel Limits changed wording from &quot;Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-dri&quot; to &quot;Drive filesystem reads per minute for Hobby plan that first have to get the drive or snaps&quot;.</summary>
+  </entry>
   <entry>
     <title>Cohere Pricing change (2026-12-08)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.html"/>
@@ -130,19 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-02.html</id>
     <updated>2026-12-02T22:10:58+00:00</updated>
     <summary>Fly.io&#x27;s pricing page changed between November 27 and December 2, 2026, adding a non-proration rule for SSL certificates at https://fly.io/docs/about/pricing/. Previously the page listed $0.10/month per single-hostname certificate and $1/month per wildcard, with the first 10 single-hostname certificates free per organization but said nothing about partial months. It now states certificates are charged the full monthly price if they exist at any point in the month, including brief last-day creation or first-day deletion.</summary>
-  </entry>
-  <entry>
-    <title>Notion narrows 2026 Standard credit coverage for AI Meeting Notes, Autofill</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02-491cdc.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02-491cdc.html</id>
-    <updated>2026-12-02T22:10:58+00:00</updated>
-    <summary>On 2026-12-02, https://www.notion.com/pricing changed its Standard credits description from “Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.” to “Used for work where Notion picks the model, like Notion Agent on Auto.” The same edit appears in both the Workers Beta and Notion AI sections, removing AI Meeting Notes and Database Autofill from the stated examples. No credit quantity or price changed.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI adds gpt-realtime-2, gpt-live-1 June 2027 shutdowns</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>OpenAI&#x27;s deprecations page added two entries between 2026-12-01 and 2026-12-02: gpt-realtime-2 and gpt-live-1 now show Deprecated status, Jun 1, 2027 shutdown dates, and replacement models gpt-realtime-2.1 and gpt-live-1.1, with a Dec 1, 2026 notice date for both. A speech-migration line also gained a GPT-Live guide link. URL: https://platform.openai.com/docs/deprecations.</summary>
   </entry>
 </feed>

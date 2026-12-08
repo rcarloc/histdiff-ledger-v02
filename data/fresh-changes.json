@@ -1,5 +1,51 @@
 [
   {
+    "slug": "upstash-pricing",
+    "name": "Upstash Pricing",
+    "category": "Dev Pricing",
+    "url": "https://upstash.com/pricing",
+    "file": "changes/upstash-pricing-2026-12-08.html",
+    "summary": "On 2026-12-08, Upstash Pricing added: \"Can I get a free Redis database without signing up?\".",
+    "timestamp_a": "2026-11-26T22:05:44+00:00",
+    "timestamp_b": "2026-12-08T11:24:55+00:00",
+    "sha256_a": "891ff4a2fbfeb9d3dfc6aab5f6a47e3392445604f80db7f1c7f4ab6b7e44fc0f",
+    "sha256_b": "b261d65df08e7e50f0e11dbbd2d860e2e78cf13a6c77bfc2922712cc5d9bb2f5",
+    "wayback_a": {
+      "timestamp": "20260705151239",
+      "archive_url": "https://web.archive.org/web/20260705151239id_/https://upstash.com/pricing",
+      "cdx_digest": "6OMQMVKYMIM76JSL5FPDDPAEYBNJH7R3"
+    },
+    "wayback_b": null,
+    "word_count_b": 2200,
+    "change_ratio": 0.0138,
+    "unified_diff": "--- a\n+++ b\n@@ -122,4 +122,7 @@\n ### What is included in free tier?\n Free tier includes 250MB data size and 500K commands per month.\n+### Can I get a free Redis database without signing up?\n+Yes. Send a POST request to https://upstash.com/start-redis and you get a free Redis database instantly, with no signup, credit card, or API key. The response is markdown with credentials and a quickstart, so AI agents can start using it right away.\n+The database is deleted after 3 days unless you claim it into your account from the console link in the response. Once claimed, it follows the pricing on this page.\n ### Are paid databases' first 250MB data and 500K commands free?\n No. Once you upgrade to a paid tier, you will be charged for data size and commands according to that plan."
+  },
+  {
+    "slug": "vercel-limits",
+    "name": "Vercel Limits",
+    "category": "Dev Docs",
+    "url": "https://vercel.com/docs/limits",
+    "file": "changes/vercel-limits-2026-12-08.html",
+    "summary": "On 2026-12-08, Vercel Limits changed wording from \"Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-dri\" to \"Drive filesystem reads per minute for Hobby plan that first have to get the drive or snaps\".",
+    "timestamp_a": "2026-12-05T08:33:58+00:00",
+    "timestamp_b": "2026-12-08T11:24:55+00:00",
+    "sha256_a": "2426a5927c54e88c831fe5e89fc211b0951c71395a8a2ac7c6f80424e23312a3",
+    "sha256_b": "c586281bb88d8760bc9cbd88fa0ab4519523be30904a91de244874693656aeb6",
+    "wayback_a": {
+      "timestamp": "20261205083406",
+      "archive_url": "https://web.archive.org/web/20261205083406id_/https://vercel.com/docs/limits",
+      "cdx_digest": "L2WIRTF77J7GUY4OL74DWXVYGILOKI44"
+    },
+    "wayback_b": {
+      "timestamp": "20261208112502",
+      "archive_url": "https://web.archive.org/web/20261208112502id_/https://vercel.com/docs/limits",
+      "cdx_digest": "DNXD6XJ5STOPZZRNVMCTXYA3GQTIDZS5"
+    },
+    "word_count_b": 8398,
+    "change_ratio": 0.0155,
+    "unified_diff": "--- a\n+++ b\n@@ -512,7 +512,10 @@\n Sandbox control plane requests per minute for Hobby plan. | api-sandboxes-control-plane-hobby | 1000 | 60 | owner\n Drive control plane requests per minute for Hobby plan. | api-drives-control-plane-hobby | 1000 | 60 | owner\n-Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-drives-fs-read-hobby | 10 | 60 | owner\n-Drive filesystem reads per minute for Pro plan. Each read starts a drive cell. | api-drives-fs-read-pro | 30 | 60 | owner\n-Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell. | api-drives-fs-read-enterprise | 60 | 60 | owner\n+Drive filesystem reads per minute for Hobby plan that first have to get the drive or snapshot ready. | api-drives-fs-read-hobby | 10 | 60 | owner\n+Drive filesystem reads per minute for Pro plan that first have to get the drive or snapshot ready. | api-drives-fs-read-pro | 30 | 60 | owner\n+Drive filesystem reads per minute for Enterprise plan that first have to get the drive or snapshot ready. | api-drives-fs-read-enterprise | 60 | 60 | owner\n+Drive filesystem reads per minute for Hobby plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-hobby | 100 | 60 | owner\n+Drive filesystem reads per minute for Pro plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-pro | 300 | 60 | owner\n+Drive filesystem reads per minute for Enterprise plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-enterprise | 600 | 60 | owner\n Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby | 60 | 60 | owner\n Drive filesystem writes per minute for Pro plan. A drive takes one write at a time. | api-drives-fs-write-pro | 300 | 60 | owner"
+  },
+  {
     "slug": "cohere-pricing",
     "name": "Cohere Pricing",
     "category": "AI Pricing",

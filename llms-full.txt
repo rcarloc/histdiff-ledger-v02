@@ -4,6 +4,48 @@
 
 ## Fresh detected changes
 
+### Upstash Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
+- URL: https://upstash.com/pricing
+- Receipt: changes/upstash-pricing-2026-12-08.html (Markdown: changes/upstash-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Upstash Pricing added: "Can I get a free Redis database without signing up?".
+
+```diff
+--- a
++++ b
+@@ -122,4 +122,7 @@
+ ### What is included in free tier?
+ Free tier includes 250MB data size and 500K commands per month.
++### Can I get a free Redis database without signing up?
++Yes. Send a POST request to https://upstash.com/start-redis and you get a free Redis database instantly, with no signup, credit card, or API key. The response is markdown with credentials and a quickstart, so AI agents can start using it right away.
++The database is deleted after 3 days unless you claim it into your account from the console link in the response. Once claimed, it follows the pricing on this page.
+ ### Are paid databases' first 250MB data and 500K commands free?
+ No. Once you upgrade to a paid tier, you will be charged for data size and commands according to that plan.
+```
+
+### Vercel Limits change (2026-12-08) (2026-12-05 to 2026-12-08)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-08.html (Markdown: changes/vercel-limits-2026-12-08.md)
+- Summary: On 2026-12-08, Vercel Limits changed wording from "Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-dri" to "Drive filesystem reads per minute for Hobby plan that first have to get the drive or snaps".
+
+```diff
+--- a
++++ b
+@@ -512,7 +512,10 @@
+ Sandbox control plane requests per minute for Hobby plan. | api-sandboxes-control-plane-hobby | 1000 | 60 | owner
+ Drive control plane requests per minute for Hobby plan. | api-drives-control-plane-hobby | 1000 | 60 | owner
+-Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-drives-fs-read-hobby | 10 | 60 | owner
+-Drive filesystem reads per minute for Pro plan. Each read starts a drive cell. | api-drives-fs-read-pro | 30 | 60 | owner
+-Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell. | api-drives-fs-read-enterprise | 60 | 60 | owner
++Drive filesystem reads per minute for Hobby plan that first have to get the drive or snapshot ready. | api-drives-fs-read-hobby | 10 | 60 | owner
++Drive filesystem reads per minute for Pro plan that first have to get the drive or snapshot ready. | api-drives-fs-read-pro | 30 | 60 | owner
++Drive filesystem reads per minute for Enterprise plan that first have to get the drive or snapshot ready. | api-drives-fs-read-enterprise | 60 | 60 | owner
++Drive filesystem reads per minute for Hobby plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-hobby | 100 | 60 | owner
++Drive filesystem reads per minute for Pro plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-pro | 300 | 60 | owner
++Drive filesystem reads per minute for Enterprise plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-enterprise | 600 | 60 | owner
+ Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby | 60 | 60 | owner
+ Drive filesystem writes per minute for Pro plan. A drive takes one write at a time. | api-drives-fs-write-pro | 300 | 60 | owner
+```
+
 ### Cohere Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
 - URL: https://cohere.com/pricing
 - Receipt: changes/cohere-pricing-2026-12-08.html (Markdown: changes/cohere-pricing-2026-12-08.md)
@@ -475,47 +517,6 @@
 +For more information, refer to the Workers Logs documentation and the Observability pricing example .
  ## Workers Trace Events Logpush
  Workers Logpush is only available on the Workers Paid plan.
-```
-
-### Railway Free plan monthly credits rise $1 to $5 (2026-11-29 to 2026-12-02)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-12-02.html (Markdown: changes/railway-pricing-2026-12-02.md)
-- Summary: Railway's Free plan monthly usage credits increased from $1 to $5 between the 2026-11-29 and 2026-12-02 captures of https://railway.com/pricing. The trial section and the pricing FAQ both reflect the new $5 monthly credit figure, while the plan's $0 price, sleep behavior, and infrastructure limits remain unchanged.
-
-```diff
---- a
-+++ b
-@@ -7,5 +7,5 @@
- Trial: higher limits and $5 in credits for your first30 days
- -
--$1 of monthly usage credits, services wake on request
-+$5 of monthly usage credits, services wake on request
- -
- Postgres, Redis, MySQL, MongoDB, and more
-@@ -382,5 +382,5 @@
- Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
- What does the Free plan include?
--The Free plan costs $0 per month and includes $1 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
- Do services on the Free plan sleep or spin down?
- Yes. Free plan services are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Hobby and above run always-on.
-```
-
-### Together AI Drops Orpheus TTS $15.00 Listing in 2026 (2026-11-26 to 2026-12-02)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-02.html (Markdown: changes/together-pricing-2026-12-02.md)
-- Summary: Together AI's pricing page at https://www.together.ai/pricing no longer lists Orpheus TTS between the 2026-11-26 and 2026-12-02 captures. Before the change, Orpheus TTS appeared at $15.00, positioned directly after Cartesia Sonic-3 ($65.00) and before Kokoro-82M TTS ($4.00); after, only the $65.00 and $4.00 entries remain in that block, a net reduction of one priced listing.
-
-```diff
---- a
-+++ b
-@@ -339,6 +339,4 @@
- Cartesia Sonic-3
- $65.00
--Orpheus TTS
--$15.00
- Kokoro-82M TTS
- $4.00
 ```
 
 
