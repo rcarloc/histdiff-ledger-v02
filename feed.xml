@@ -4,7 +4,28 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-07T09:08:35+00:00</updated>
+  <updated>2026-12-08T02:45:10+00:00</updated>
+  <entry>
+    <title>Cohere Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T02:45:10+00:00</updated>
+    <summary>On 2026-12-08, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T02:45:10+00:00</updated>
+    <summary>On 2026-12-08, Neon Pricing changed wording from &quot;Last updated on December 1, 2026&quot; to &quot;5 GB of egress per project&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Notion Pricing change (2026-12-08)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.html</id>
+    <updated>2026-12-08T02:45:10+00:00</updated>
+    <summary>On 2026-12-08, Notion Pricing changed wording from &quot;* Plans may not be available for every workspace.&quot; to &quot;Plus $10 per seat/month Get started&quot;.</summary>
+  </entry>
   <entry>
     <title>Render Pricing change (2026-12-07)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-07.html"/>
@@ -123,26 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-02.html</id>
     <updated>2026-12-02T11:32:42+00:00</updated>
     <summary>OpenAI&#x27;s deprecations page added two entries between 2026-12-01 and 2026-12-02: gpt-realtime-2 and gpt-live-1 now show Deprecated status, Jun 1, 2027 shutdown dates, and replacement models gpt-realtime-2.1 and gpt-live-1.1, with a Dec 1, 2026 notice date for both. A speech-migration line also gained a GPT-Live guide link. URL: https://platform.openai.com/docs/deprecations.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic 2026 notes add Bedrock agents, remove Fable 5.2</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>As of December 2, 2026, Anthropic&#x27;s release notes add a December 1, 2026 entry launching Claude Managed Agents in beta on Amazon Bedrock, operated and billed by AWS with IAM access control. The same diff removes the November 9, 2026 Claude Fable 5.2 and Mythos 5.2 launch text, including 1M-token context, 128k output, $8/$40 per MTok pricing, and prefix-check enforcement. URL: https://docs.anthropic.com/en/release-notes/overview</summary>
-  </entry>
-  <entry>
-    <title>Notion Business/Enterprise seats add Standard and Select AI credit quotas, 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>Between 2026-12-01 and 2026-12-02, Notion&#x27;s pricing FAQ at https://www.notion.com/pricing went from no AI credit explanation to defining two monthly credit pools for each Business and Enterprise seat: Standard credits for Auto-selected models and Select credits for user-chosen models and owned Custom Agents. Admins can now buy additional workspace credits for shared agents, Workers, and high-consumption models; no numeric allowances were published.</summary>
-  </entry>
-  <entry>
-    <title>Figma Pricing Adds Check Designs Feature December 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-02.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-02.html</id>
-    <updated>2026-12-02T11:32:42+00:00</updated>
-    <summary>On 2026-12-02, Figma&#x27;s pricing page added a &#x27;Check designs&#x27; item under Approved libraries, described as a one-click way to find and fix design-system inconsistencies; the 2026-11-26 version had no such entry. The diff shows no price, quota, or plan-name change, so the update documents a capability rather than an advertised cost change. URL: https://www.figma.com/pricing/</summary>
   </entry>
 </feed>

@@ -4,6 +4,188 @@
 
 ## Fresh detected changes
 
+### Cohere Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
+- URL: https://cohere.com/pricing
+- Receipt: changes/cohere-pricing-2026-12-08.html (Markdown: changes/cohere-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl".
+
+```diff
+--- a
++++ b
+@@ -1,4 +1,6 @@
+ Pricing | Secure and Scalable Enterprise AI | Cohere
+ Skip to content
++Transcribe 2 is here: the most accurate open-weight speech recognition model. Now available in Nano.
++Learn more
+ -
+ Products
+@@ -213,50 +215,4 @@
+ Speak to sales
+ Model Vault Pricing
+-Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
+-All prices in USD. Pricing does not indicate GPU availability.
+-## Frequently asked questions
+--
+-How do I inquire about model customization and private deployment?
+-Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
+--
+-How do I get a Trial API key?
+-When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
+--
+-How do I get a Production API key?
+-To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
+--
+-What's the difference between a Trial API key and Production API key?
+-API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
+--
+-Are there any account limitations upon signup?
+-Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
+--
+-What's the difference between an organization and a personal account?
+-At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
+--
+-Which model should I pick?
+-Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
+--
+-When do I get billed?
+-API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.
+--
+-The endpoint I'm using is billed by token. What is a token?
+-Language models understand "tokens" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .
+--
+-Where do I find pricing for our legacy models?
+-For existing customers:
+-- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output
+-- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output
+-- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output
+-- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output
+-Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output
+--
+-What is the cost for accessing the research Aya models via the API?
+-Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .
+--
+-How is a "search" defined for Rerank pricing?
+-A single search unit is defined as one query with up to 100 documents to be ranked.
+-If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.
+-This ensures consistent performance and accurate pricing when working with longer documents.
+ GPU Type
+ Model Vault Encrypted
+@@ -298,4 +254,50 @@
+ $12.50
+ $10.00
++Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
++All prices in USD. Pricing does not indicate GPU availability.
++## Frequently asked questions
++-
++How do I inquire about model customization and private deployment?
++Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
++-
++How do I get a Trial API key?
++When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
++-
++How do I get a Production API key?
++To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
++-
++What's the difference between a Trial API key and Production API key?
++API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
++-
++Are there any account limitations upon signup?
+```
+
+### Neon Pricing change (2026-12-08) (2026-12-02 to 2026-12-08)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-08.html (Markdown: changes/neon-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Neon Pricing changed wording from "Last updated on December 1, 2026" to "5 GB of egress per project".
+
+```diff
+--- a
++++ b
+@@ -14,4 +14,6 @@
+ -
+ 1 GB of storage per project
++-
++5 GB of egress per project
+ -
+ Sizes up to 2 CU (8 GB RAM)
+@@ -43,4 +45,6 @@
+ $0.35 per GB-month
+ -
++500 GB of egress per project
++-
+ Sizes up to 16 CU (64 GB RAM)
+ -
+@@ -70,4 +74,6 @@
+ -
+ $0.35 per GB-month
++-
++500 GB of egress per project
+ -
+ Sizes up to 56 CU (224 GB RAM)
+@@ -335,5 +341,5 @@
+ -
+ Multiple options
+-Last updated on December 1, 2026
++Last updated on December 7, 2026
+ ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
+ -
+@@ -401,5 +407,5 @@
+ ### What happens when I hit Free plan limits?
+ The Free plan is permanent, not a trial, and doesn't require a credit card. Most limits are per project, and none of them delete your data:
+-- If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period
++- If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period. Your other projects keep running, each with its own 100 CU-hours and 5 GB.
+ - If a project exceeds 1 GB of Postgres storage, or your projects exceed 20 GB in total, operations that increase storage fail until you free space
+ - Branch creation fails once a project has 10 branches
+@@ -461,4 +467,5 @@
+ - Free plan: 5 GB per project per month, across up to 100 projects
+ - Launch and Scale: 500 GB per project per month, then $0.09 per GB
++There's no account-wide egress total. For example, 10 Free projects can each use 5 GB in the same month, and a project that uses up its 5 GB doesn't affect your other projects.
+ Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
+ -
+```
+
+### Notion Pricing change (2026-12-08) (2026-12-02 to 2026-12-08)
+- URL: https://www.notion.com/pricing
+- Receipt: changes/notion-pricing-2026-12-08.html (Markdown: changes/notion-pricing-2026-12-08.md)
+- Summary: On 2026-12-08, Notion Pricing changed wording from "* Plans may not be available for every workspace." to "Plus $10 per seat/month Get started".
+
+```diff
+--- a
++++ b
+@@ -11,5 +11,5 @@
+ For individuals to organize personal projects and life.
+ Sign up
+-### Plus*
++### Plus
+ $10 per seat / month
+ For small teams and professionals to work together.
+@@ -59,5 +59,5 @@
+ For growing businesses to streamline teamwork.
+ Get started
+-### Enterprise*
++### Enterprise
+ Custom pricing
+ For organizations to operate with scalability, control, and security.
+@@ -131,10 +131,9 @@
+ Nick Erdenberger GTM, OpenAI
+ Watch video
+-* Plans may not be available for every workspace.
+ ## Plans and features
+ Free $0 per seat/month Sign up
+-Plus* $10 per seat/month Get started
++Plus $10 per seat/month Get started
+ Business $20 per seat/month Get started
+-Enterprise* Custom pricing Contact us
++Enterprise Custom pricing Contact us
+ Content
+ Blocks are pieces of content you add to a page (e.g. to-do checkboxes, paragraphs, bullet points, etc.).
+@@ -323,5 +322,4 @@
+ Customer success manager
+ Custom
+-* Plans may not be available for every workspace.
+ ## Questions & answers
+ How does Notion AI use my data?
+```
+
 ### Render Pricing change (2026-12-07) (2026-12-06 to 2026-12-07)
 - URL: https://render.com/pricing
 - Receipt: changes/render-pricing-2026-12-07.html (Markdown: changes/render-pricing-2026-12-07.md)
@@ -334,85 +516,6 @@
 -$15.00
  Kokoro-82M TTS
  $4.00
-```
-
-### PostHog pricing copy adds feature flags to billed items, 2026 (2026-12-01 to 2026-12-02)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-02.html (Markdown: changes/posthog-pricing-2026-12-02.md)
-- Summary: On 2026-12-02, PostHog's pricing page at https://posthog.com/pricing changed the billing note from 'when you pay for an event or a session recording' to 'when you pay for an event, a session recording, or a feature flag.' No rates, quotas, or plan limits changed; the edit adds feature flags to the enumerated pay-per-use items on the page.
-
-```diff
---- a
-+++ b
-@@ -175,5 +175,5 @@
- - We don't have loss-leader products that will go up in pricing later or get retired.
- - We aim to match the cheapest competitor at every scale. Tell us if we're not! (Note: This doesn't include your buddy's two-person startup.)
--- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event or a session recording .
-+- We don't charge extra to store your events or to query them. Here's what you actually get when you pay for an event , a session recording , or a feature flag .
- - We have significant revenue and are default alive . We don't rely on investors to grow, and we're stable. This goes a long way to avoiding the average dumb VC-backed company stuff - like running out of money or selling to a lame bigger company.
- - We have an open source product too. It is MIT licensed if you want to use it in a big organization that isn't ready to move to PostHog Cloud yet.
-```
-
-### Neon cuts public network transfer overage to $0.09/GB in 2026 (2026-11-26 to 2026-12-02)
-- URL: https://neon.tech/pricing
-- Receipt: changes/neon-pricing-2026-12-02.html (Markdown: changes/neon-pricing-2026-12-02.md)
-- Summary: Neon lowered its Launch and Scale public network transfer overage rate from $0.10 per GB to $0.09 per GB, a 10% reduction, between the 2026-11-26 and 2026-12-02 snapshots of https://neon.tech/pricing. The 500 GB per project monthly included allowance is unchanged, as is the Free plan's 5 GB per project per month. The page's last-updated date moved from November 4, 2026 to December 1, 2026.
-
-```diff
---- a
-+++ b
-@@ -261,5 +261,5 @@
- -
- -
--500 GB per project included then $0.10/GB
-+500 GB per project included then $0.09/GB
- -
- -
-@@ -318,5 +318,5 @@
- -
- -
--500 GB per project included then $0.10/GB
-+500 GB per project included then $0.09/GB
- -
- $0.01 per GB
-@@ -335,5 +335,5 @@
- -
- Multiple options
--Last updated on November 4, 2026
-+Last updated on December 1, 2026
- ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
- -
-@@ -460,5 +460,5 @@
- Public network transfer is counted per project, not per account:
- - Free plan: 5 GB per project per month, across up to 100 projects
--- Launch and Scale: 500 GB per project per month, then $0.10 per GB
-+- Launch and Scale: 500 GB per project per month, then $0.09 per GB
- Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
- -
-```
-
-### Fly.io SSL certificates now billed full month, no proration (2026-11-27 to 2026-12-02)
-- URL: https://fly.io/docs/about/pricing/
-- Receipt: changes/fly-pricing-2026-12-02.html (Markdown: changes/fly-pricing-2026-12-02.md)
-- Summary: Fly.io's pricing page changed between November 27 and December 2, 2026, adding a non-proration rule for SSL certificates at https://fly.io/docs/about/pricing/. Previously the page listed $0.10/month per single-hostname certificate and $1/month per wildcard, with the first 10 single-hostname certificates free per organization but said nothing about partial months. It now states certificates are charged the full monthly price if they exist at any point in the month, including brief last-day creation or first-day deletion.
-
-```diff
---- a
-+++ b
-@@ -18,5 +18,5 @@
- Dedicated IPv4 address | $2/month | Optional. Apps get a shared IPv4 address and IPv6 addresses at no charge
- Static egress IP | $0.005/hour (~$3.60/month) | Optional
--SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free
-+SSL certificates | $0.10/month per single hostname; $1/month per wildcard | First 10 single-hostname certificates are free. Not prorated: you pay the full monthly price for a certificate that exists at any point in the month
- Outbound data to the internet | $0.02/GB in North America and Europe
- $0.04/GB in Asia Pacific, Oceania, and South America
-@@ -129,5 +129,5 @@
- - Single hostname certificates: $0.10/mo
- - Wildcard certificates: $1/mo
--Every organization's first 10 single hostname certificates are free.
-+Every organization's first 10 single hostname certificates are free. Certificate prices aren't prorated. You pay the full monthly price for each certificate that exists at any point during a month, even if you add the certificate on the last day of the month, or delete the certificate or its app on the first.
- ### Data transfer pricing
- We bill for data leaving your app destined for the public internet or for apps or Machines in other regions, including:
 ```
 
 

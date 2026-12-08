@@ -1,7 +1,73 @@
 {
-  "generated_utc": "2026-12-07T09:08:35+00:00",
-  "count": 37,
+  "generated_utc": "2026-12-08T02:45:10+00:00",
+  "count": 40,
   "changes": [
+    {
+      "slug": "cohere-pricing",
+      "name": "Cohere Pricing",
+      "category": "AI Pricing",
+      "headline": "Cohere Pricing change (2026-12-08)",
+      "summary": "On 2026-12-08, Cohere Pricing changed wording from \"Reserved capacity available. Please contact sales for details. Monthly and annual commit p\" to \"Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://cohere.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.md",
+      "timestamp_a": "2026-12-04T01:33:27+00:00",
+      "timestamp_b": "2026-12-08T02:45:10+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 1512,
+      "change_ratio": 0.2975
+    },
+    {
+      "slug": "neon-pricing",
+      "name": "Neon Pricing",
+      "category": "Dev Pricing",
+      "headline": "Neon Pricing change (2026-12-08)",
+      "summary": "On 2026-12-08, Neon Pricing changed wording from \"Last updated on December 1, 2026\" to \"5 GB of egress per project\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://neon.tech/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.md",
+      "timestamp_a": "2026-12-02T22:10:58+00:00",
+      "timestamp_b": "2026-12-08T02:45:10+00:00",
+      "wayback_a": {
+        "timestamp": "20250518053555",
+        "archive_url": "https://web.archive.org/web/20250518053555id_/https://neon.tech/pricing",
+        "cdx_digest": "KPOBMH2NTCBVECYLHW2PIHI6RBJ6VTNX"
+      },
+      "wayback_b": null,
+      "word_count_b": 4390,
+      "change_ratio": 0.0203
+    },
+    {
+      "slug": "notion-pricing",
+      "name": "Notion Pricing",
+      "category": "SaaS Pricing",
+      "headline": "Notion Pricing change (2026-12-08)",
+      "summary": "On 2026-12-08, Notion Pricing changed wording from \"* Plans may not be available for every workspace.\" to \"Plus $10 per seat/month Get started\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://www.notion.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.md",
+      "timestamp_a": "2026-12-02T22:10:58+00:00",
+      "timestamp_b": "2026-12-08T02:45:10+00:00",
+      "wayback_a": {
+        "timestamp": "20261202175932",
+        "archive_url": "https://web.archive.org/web/20261202175932id_/https://www.notion.com/pricing",
+        "cdx_digest": "W2GPFKBACL7JLN7P6UPK4INGVLIICZTX"
+      },
+      "wayback_b": {
+        "timestamp": "20261208024518",
+        "archive_url": "https://web.archive.org/web/20261208024518id_/https://www.notion.com/pricing",
+        "cdx_digest": "T7ZMMUYYCSPBL5TNNKOOADH4KHTJPMOM"
+      },
+      "word_count_b": 3561,
+      "change_ratio": 0.0258
+    },
     {
       "slug": "render-pricing",
       "name": "Render Pricing",
