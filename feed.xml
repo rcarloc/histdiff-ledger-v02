@@ -4,7 +4,56 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-09T12:06:30+00:00</updated>
+  <updated>2026-12-10T03:54:39+00:00</updated>
+  <entry>
+    <title>Turso Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Turso Pricing changed wording from &quot;Turso is joining Supabase to give every agent its own database Read the news →&quot; to &quot;Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Together AI Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Together AI Pricing removed: &quot;Tev1 4B Experimental&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Mistral AI Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Mistral AI Pricing changed wording from &quot;Education plan&quot; to &quot;Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and speci&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Anthropic Release Notes added: &quot;December 9, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Render Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Render Pricing changed wording from &quot;Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 200 connections | 256mb&quot; to &quot;Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 250 connections | 256mb&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Linear Pricing changed wording from &quot;Not included&quot; to &quot;Not included&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-10.html</id>
+    <updated>2026-12-10T03:54:39+00:00</updated>
+    <summary>On 2026-12-10, Vercel Limits changed wording from &quot;Vercel Workflows limits the size and throughput of each workflow run, including events and&quot; to &quot;Vercel Workflows limits the size and throughput of each workflow run, including events per&quot;.</summary>
+  </entry>
   <entry>
     <title>Railway Pricing change (2026-12-08)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html"/>
@@ -95,54 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html</id>
     <updated>2026-12-08T02:45:10+00:00</updated>
     <summary>On 2026-12-08, Neon Pricing changed wording from &quot;Last updated on December 1, 2026&quot; to &quot;5 GB of egress per project&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Notion Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/notion-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T02:45:10+00:00</updated>
-    <summary>On 2026-12-08, Notion Pricing changed wording from &quot;* Plans may not be available for every workspace.&quot; to &quot;Plus $10 per seat/month Get started&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-07)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-07.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-07.html</id>
-    <updated>2026-12-07T09:08:35+00:00</updated>
-    <summary>On 2026-12-07, Render Pricing removed: &quot;Start for free&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-06)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-06.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-06.html</id>
-    <updated>2026-12-06T08:20:25+00:00</updated>
-    <summary>On 2026-12-06, Render Pricing added: &quot;Start for free&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Mistral AI Project Folders Cut to 2 and 100 in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-05.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-05.html</id>
-    <updated>2026-12-05T21:05:46+00:00</updated>
-    <summary>Mistral AI&#x27;s pricing page, captured 2026-11-27 and 2026-12-05, changed the Project Folders allowance from &quot;Up to 1,000&quot; to three tier values of 2, 100, and 100. The entry tier drops to 2 folders, a 99.8% reduction from 1,000, while the two higher tiers fall to 100. Source: https://mistral.ai/pricing.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Claude Enterprise file checks enter beta, December 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04-c76abb.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04-c76abb.html</id>
-    <updated>2026-12-04T21:20:17+00:00</updated>
-    <summary>Anthropic&#x27;s release notes overview added a December 4, 2026 entry introducing beta file checks for Inference hooks, available to Claude Enterprise organizations. Previously the page&#x27;s newest entry was December 3, 2026; the delta is one new section, with no changes to that prior Terraform provider note. The new control lets an AI security server allow or deny some files members upload on claude.ai before storage. URL: https://docs.anthropic.com/en/release-notes/overview</summary>
-  </entry>
-  <entry>
-    <title>PostHog Replay Vision Credits Cut 2500 to 1000 in 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-04.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-04.html</id>
-    <updated>2026-12-04T21:20:17+00:00</updated>
-    <summary>Between 3 and 4 December 2026, the PostHog pricing page (https://posthog.com/pricing) changed the Replay Vision allocation in two plan blocks from 2,500 credits, stated as worth $25, to 1,000 credits, stated as worth $10 — a reduction of 1,500 credits, with stated worth falling from $25 to $10. The adjacent PostHog Desktop Beta line stayed at 2,000 credits worth $20.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic launches beta Terraform provider December 2026</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-04.html</id>
-    <updated>2026-12-04T01:33:27+00:00</updated>
-    <summary>Anthropic added a December 3, 2026 release note launching a beta Terraform provider, absent from the December 2, 2026 page. The provider manages organization resources and Claude Managed Agents resources, with broader coverage on Google Cloud and AWS and a narrower Bedrock set. Source: https://docs.anthropic.com/en/release-notes/overview.</summary>
   </entry>
 </feed>

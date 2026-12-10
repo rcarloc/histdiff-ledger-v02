@@ -4,6 +4,346 @@
 
 ## Fresh detected changes
 
+### Turso Pricing change (2026-12-10) (2026-11-26 to 2026-12-10)
+- URL: https://turso.tech/pricing
+- Receipt: changes/turso-pricing-2026-12-10.html (Markdown: changes/turso-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Turso Pricing changed wording from "Turso is joining Supabase to give every agent its own database Read the news →" to "Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv".
+
+```diff
+--- a
++++ b
+@@ -1,4 +1,4 @@
+ Turso Database Pricing
+-Turso is joining Supabase to give every agent its own database Read the news →
++Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Service. Read the terms →
+ # Generous pricing for every stage .
+ Start free, no credit card required. The same architecture carries you from your first prototype to your ten-millionth customer. When a database is as lightweight as a file, creating one costs almost nothing.
+```
+
+### Together AI Pricing change (2026-12-10) (2026-12-03 to 2026-12-10)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-10.html (Markdown: changes/together-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Together AI Pricing removed: "Tev1 4B Experimental".
+
+```diff
+--- a
++++ b
+@@ -36,8 +36,8 @@
+ output
+ GLM-5.3
+-$1.40
+-$0.26
+-(cached)
+-$4.40
++$1.26
++$0.234
++(cached)
++$3.96
+ DeepSeek V4.1 Flash 1017
+ $0.30
+@@ -108,12 +108,4 @@
+ (cached)
+ $0.60
+-Tev1 4B Experimental
+-$0.042
+-$0.00
+-DeepSeek V4 Pro 0813
+-$1.32
+-$0.13
+-(cached)
+-$3.96
+ Qwen3.7-Max
+ $2.50
+@@ -147,7 +139,4 @@
+ (cached)
+ $1.20
+-gpt-oss-120B
+-$0.15
+-$0.60
+ Qwen3.5 9B
+ $0.17
+```
+
+### Mistral AI Pricing change (2026-12-10) (2026-12-05 to 2026-12-10)
+- URL: https://mistral.ai/pricing
+- Receipt: changes/mistral-pricing-2026-12-10.html (Markdown: changes/mistral-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Mistral AI Pricing changed wording from "Education plan" to "Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and speci".
+
+```diff
+--- a
++++ b
+@@ -24,5 +24,4 @@
+ Popular
+ Pro
+-Education plan
+ Full access to Vibe for all-day coding and long-running tasks.
+ $14.99
+@@ -31,6 +30,4 @@
+ Including taxes
+ Subject to fair usage limits and Mistral's Terms of Service .
+-Valid for a maximum of 12 months for verified students at accredited higher institutions and if you haven't used Vibe (or Le Chat) before. Price not inclusive of taxes.
+-I'm a student
+ -
+ More access and usage.
+@@ -45,16 +42,4 @@
+ -
+ Better image generation and editing.
+--
+-Chat and email support.
+--
+-More access and usage.
+--
+-More messages and web searches.
+--
+-Get more complex tasks done.
+--
+-All-day coding in the CLI, IDE, or on web.
+--
+-More image generations.
+ -
+ Chat and email support.
+@@ -96,4 +81,7 @@
+ White label.
+ Contact Sales
++## API Pricing
++Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
++View API pricing
+ Free
+ Start Free
+@@ -211,6 +199,4 @@
+ Can I self-host Mistral's models?
+ Yes, you can self-host our models anywhere. Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and production use.
+-Are there discounts for students?
+-Verified students can get Mistral Pro for $5.99 / month (normally $14.99).
+ Do you offer enterprise solutions and support?
+ Yes, the Mistral Enterprise plan includes custom SLAs, dedicated support, and private deployments. Contact us for more details.
+```
+
+### Anthropic Release Notes change (2026-12-10) (2026-12-08 to 2026-12-10)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-10.html (Markdown: changes/anthropic-release-notes-2026-12-10.md)
+- Summary: On 2026-12-10, Anthropic Release Notes added: "December 9, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,15 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 9, 2026
++- We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .
++- You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.
++- We've launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is "running" . Claude keeps working, and you send the tool's result when it's ready. Declare the new wait tool in tools , and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its capabilities.async_tools.supported value from the Models API Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. . To get the types, update to the latest version of the SDK .
++- A Compliance Access Key with the read:compliance_org_data scope can now read your organization's connectors and connector requests through the Admin API's Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests .
++- The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels) .
++- We've launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {"type": "enabled"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.
++- API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account's org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI .
++- Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
++- You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent's running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
++- We've added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
+ ### December 8, 2026
+ - Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management .
+@@ -19,4 +30,5 @@
+ - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
+ ### December 3, 2026
++- The Compliance API's remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt . See Poll for sessions with new activity .
+ - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
+ ### December 1, 2026
+```
+
+### Render Pricing change (2026-12-10) (2026-12-07 to 2026-12-10)
+- URL: https://render.com/pricing
+- Receipt: changes/render-pricing-2026-12-10.html (Markdown: changes/render-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Render Pricing changed wording from "Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 200 connections | 256mb" to "Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 250 connections | 256mb".
+
+```diff
+--- a
++++ b
+@@ -159,6 +159,6 @@
+ Cache pages, results, fragments
+ Free ( limitations apply ) | $0/month | 25 MB RAM | -- | 50 connections | free
+-Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 200 connections | 256mb
+-Standard CPU | $20/month | 1 GB RAM | 2.5 GB storage | 250 connections | 1g
++Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 250 connections | 256mb
++Standard CPU | $20/month | 1 GB RAM | 2.5 GB storage | 1,000 connections | 1g
+ Standard CPU | $60/month | 3 GB RAM | 3 GB storage | 3,000 connections | 3g
+ Standard CPU | $100/month | 5 GB RAM | 5 GB storage | 5,000 connections | 5g
+@@ -197,15 +197,19 @@
+ Fully managed durable execution
+ -
+-Sub-second task spin-up
+--
+-Automatic task retries
+--
+-Run up to 10,000 CPUs of parallel task compute
+-Up to 1 CPU | $0.20 / active CPU hour; $0.05 / active GB hour | Up to 4GB RAM | flex
+-2 CPU | $0.40/hour | 4 GB RAM | 2c-4g
+-2 CPU | $0.70/hour | 8 GB RAM | 2c-8g
+-4 CPU | $1.00/hour | 8 GB RAM | 4c-8g
+-4 CPU | $1.50/hour | 16 GB RAM | 4c-16g
+-8 CPU | $2.50/hour | 32 GB RAM | 8c-32g
++Sub-second spin-up
++-
++Flex plan billed on active CPU and memory
++-
++Run state retention for $0.25/GB
++-
++Run up to 10,000 CPUs of parallel compute
++-
++Higher limits on request
++Up to 1 CPU | $0.20 / active CPU hour | Up to 4GB RAM | $0.05 / active GB hour | flex
++2 CPU | $0.40/hour | 4 GB RAM | Included in hourly price | 2c-4g
++2 CPU | $0.70/hour | 8 GB RAM | Included in hourly price | 2c-8g
++4 CPU | $1.00/hour | 8 GB RAM | Included in hourly price | 4c-8g
++4 CPU | $1.50/hour | 16 GB RAM | Included in hourly price | 4c-16g
++8 CPU | $2.50/hour | 32 GB RAM | Included in hourly price | 8c-32g
+ Expand compute table Expand compute table
+ Sandboxes
+@@ -279,5 +283,5 @@
+ Cron jobs
+ Workflows
+-Parallel task compute
++Parallel compute
+ 10,000 CPU
+ 40,000 GB RAM
+@@ -287,5 +291,5 @@
+ 40,000 GB RAM
+ Custom
+-New task compute per minute
++New compute per minute
+ 16 CPU
+ 64 GB RAM
+@@ -295,4 +299,9 @@
+ 128 GB RAM
+ Custom
++Run state retention
++$0.25 per GB
++$0.25 per GB
++$0.25 per GB
++$0.25 per GB
+ Sandboxes
+ Default concurrent sandboxes
+@@ -529,10 +538,12 @@
+ Cron jobs
+ Workflows
+-Parallel task compute
++Parallel compute
+ 10,000 CPU
+ 40,000 GB RAM
+-New task compute per minute
++New compute per minute
+ 16 CPU
+ 64 GB RAM
++Run state retention
++$0.25 per GB
+ Sandboxes
+```
+
+### Linear Pricing change (2026-12-10) (2026-12-04 to 2026-12-10)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-10.html (Markdown: changes/linear-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Linear Pricing changed wording from "Not included" to "Not included".
+
+```diff
+--- a
++++ b
+@@ -85,4 +85,9 @@
+ Included
+ Included
++Documents
++Included
++Included
++Included
++Included
+ Customer requests
+ Included
+@@ -120,5 +125,52 @@
+ Included
+ Included
+-Diffs
++Issue SLAs
++Not included
++Not included
++Included
++Included
++Triage responsibility
++Not included
++Not included
++Included
++Included
++Triage rules
++Not included
++Not included
++Included
++Included
++Releases
++Not included
++Not included
++15 pipelines
++Unlimited
++Sub-initiatives
++Not included
++Not included
++Not included
++Included
++Code
++Workbench
++Included
++Included
++Included
++Included
++Cloud coding agent
++Usage-based
++Usage-based
++Usage-based
++Usage-based
++BYOK
++Usage-based
++Usage-based
++Usage-based
++Usage-based
++Code intelligence
++Not included
++Not included
++Included
++Included
++Reviews Full pricing details →
++Review queue
+ Included
+ Included
+@@ -130,29 +182,9 @@
+ Included
+ Included
+-Issue SLAs
+-Not included
+-Not included
+-Included
+-Included
+-Triage responsibility
+-Not included
+-Not included
+-Included
+-Included
+-Triage rules
+```
+
+### Vercel Limits change (2026-12-10) (2026-12-08 to 2026-12-10)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-10.html (Markdown: changes/vercel-limits-2026-12-10.md)
+- Summary: On 2026-12-10, Vercel Limits changed wording from "Vercel Workflows limits the size and throughput of each workflow run, including events and" to "Vercel Workflows limits the size and throughput of each workflow run, including events per".
+
+```diff
+--- a
++++ b
+@@ -103,5 +103,5 @@
+ See the Cron Jobs limits section for more information about the limits of Cron Jobs on Vercel.
+ ## Vercel Workflows limits
+-Vercel Workflows limits the size and throughput of each workflow run, including events and steps per run, payload size, stored data per run, and stream throughput. It also rate limits the requests your team's workflows make to the Workflows backend, such as creating events, writing to streams, and reading run data. Requests over the rate limit are retried automatically with backoff, so hitting it slows your workflows down but does not cause them to fail. See Workflow limits and Workflow rate limits for the values on each plan.
++Vercel Workflows limits the size and throughput of each workflow run, including events per run, payload size, stored data per run, and stream throughput. It also rate limits the requests your team's workflows make to the Workflows backend, such as creating events, writing to streams, and reading run data. Requests over the rate limit are retried automatically with backoff, so hitting it slows your workflows down but does not cause them to fail. See Workflow limits and Workflow rate limits for the values on each plan.
+ ## Vercel Functions
+ Vercel Functions run on Fluid compute , which is enabled by default for new projects. Its key limits per plan:
+```
+
 ### Railway Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
 - URL: https://railway.com/pricing
 - Receipt: changes/railway-pricing-2026-12-08.html (Markdown: changes/railway-pricing-2026-12-08.md)
@@ -343,267 +683,6 @@
 +Organization team creation or addition per minute. | api-organizations-post-team | 60 | 60 | owner
  User retrieval per minute. | api-www-user-get | 500 | 60 | owner
  User update per minute. | api-www-user-patch | 60 | 60 | owner
-```
-
-### Cloudflare Workers Pricing change (2026-12-08) (2026-12-03 to 2026-12-08)
-- URL: https://developers.cloudflare.com/workers/platform/pricing/
-- Receipt: changes/cloudflare-workers-pricing-2026-12-08.html (Markdown: changes/cloudflare-workers-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Cloudflare Workers Pricing changed wording from "Storage | 10 GB-month / month | $0.015 / GB-month | $0.01 / GB-month" to "R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027. Existi".
-
-```diff
---- a
-+++ b
-@@ -258,6 +258,7 @@
- - Class B operations which tend to read existing state.
- There are no charges for egress bandwidth.
-+R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027. Existing pay-as-you-go subscriptions move to the new rate on March 15, 2027.
- Free | Standard storage | Infrequent Access storage
--Storage | 10 GB-month / month | $0.015 / GB-month | $0.01 / GB-month
-+Storage | 10 GB-month / month | $0.0185 / GB-month | $0.01 / GB-month
- Class A Operations | 1 million requests / month | $4.50 / million requests | $9.00 / million requests
- Class B Operations | 10 million requests / month | $0.36 / million requests | $0.90 / million requests
-```
-
-### Upstash Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
-- URL: https://upstash.com/pricing
-- Receipt: changes/upstash-pricing-2026-12-08.html (Markdown: changes/upstash-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Upstash Pricing added: "Can I get a free Redis database without signing up?".
-
-```diff
---- a
-+++ b
-@@ -122,4 +122,7 @@
- ### What is included in free tier?
- Free tier includes 250MB data size and 500K commands per month.
-+### Can I get a free Redis database without signing up?
-+Yes. Send a POST request to https://upstash.com/start-redis and you get a free Redis database instantly, with no signup, credit card, or API key. The response is markdown with credentials and a quickstart, so AI agents can start using it right away.
-+The database is deleted after 3 days unless you claim it into your account from the console link in the response. Once claimed, it follows the pricing on this page.
- ### Are paid databases' first 250MB data and 500K commands free?
- No. Once you upgrade to a paid tier, you will be charged for data size and commands according to that plan.
-```
-
-### Vercel Limits change (2026-12-08) (2026-12-05 to 2026-12-08)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-08.html (Markdown: changes/vercel-limits-2026-12-08.md)
-- Summary: On 2026-12-08, Vercel Limits changed wording from "Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-dri" to "Drive filesystem reads per minute for Hobby plan that first have to get the drive or snaps".
-
-```diff
---- a
-+++ b
-@@ -512,7 +512,10 @@
- Sandbox control plane requests per minute for Hobby plan. | api-sandboxes-control-plane-hobby | 1000 | 60 | owner
- Drive control plane requests per minute for Hobby plan. | api-drives-control-plane-hobby | 1000 | 60 | owner
--Drive filesystem reads per minute for Hobby plan. Each read starts a drive cell. | api-drives-fs-read-hobby | 10 | 60 | owner
--Drive filesystem reads per minute for Pro plan. Each read starts a drive cell. | api-drives-fs-read-pro | 30 | 60 | owner
--Drive filesystem reads per minute for Enterprise plan. Each read starts a drive cell. | api-drives-fs-read-enterprise | 60 | 60 | owner
-+Drive filesystem reads per minute for Hobby plan that first have to get the drive or snapshot ready. | api-drives-fs-read-hobby | 10 | 60 | owner
-+Drive filesystem reads per minute for Pro plan that first have to get the drive or snapshot ready. | api-drives-fs-read-pro | 30 | 60 | owner
-+Drive filesystem reads per minute for Enterprise plan that first have to get the drive or snapshot ready. | api-drives-fs-read-enterprise | 60 | 60 | owner
-+Drive filesystem reads per minute for Hobby plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-hobby | 100 | 60 | owner
-+Drive filesystem reads per minute for Pro plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-pro | 300 | 60 | owner
-+Drive filesystem reads per minute for Enterprise plan of a drive or snapshot that is still ready from an earlier read. | api-drives-fs-warm-read-enterprise | 600 | 60 | owner
- Drive filesystem writes per minute for Hobby plan. A drive takes one write at a time. | api-drives-fs-write-hobby | 60 | 60 | owner
- Drive filesystem writes per minute for Pro plan. A drive takes one write at a time. | api-drives-fs-write-pro | 300 | 60 | owner
-```
-
-### Cohere Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
-- URL: https://cohere.com/pricing
-- Receipt: changes/cohere-pricing-2026-12-08.html (Markdown: changes/cohere-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Cohere Pricing changed wording from "Reserved capacity available. Please contact sales for details. Monthly and annual commit p" to "Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl".
-
-```diff
---- a
-+++ b
-@@ -1,4 +1,6 @@
- Pricing | Secure and Scalable Enterprise AI | Cohere
- Skip to content
-+Transcribe 2 is here: the most accurate open-weight speech recognition model. Now available in Nano.
-+Learn more
- -
- Products
-@@ -213,50 +215,4 @@
- Speak to sales
- Model Vault Pricing
--Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
--All prices in USD. Pricing does not indicate GPU availability.
--## Frequently asked questions
---
--How do I inquire about model customization and private deployment?
--Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
---
--How do I get a Trial API key?
--When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
---
--How do I get a Production API key?
--To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
---
--What's the difference between a Trial API key and Production API key?
--API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
---
--Are there any account limitations upon signup?
--Every account begins as a personal account and only has access to Trial API keys. As a personal account, you will not be able to add other members until you become part of an organization.
---
--What's the difference between an organization and a personal account?
--At Cohere, an organization is a group of personal accounts that share a singular billing portal. Organizations are not automatically given Production API key access, and a member of the organization must still fill out our application form for production access. Personal accounts cannot share billing information with other accounts.
---
--Which model should I pick?
--Your model selection reflects your relative prioritization of model performance and speed. Larger models offer better performance and are capable of more complex tasks, while smaller models have faster response times.
---
--When do I get billed?
--API calls made from a Trial API key will be free. API calls made from a Production key will be billed on a pay-as-you-go basis. Your bill will be issued at the end of every calendar month or when you reach $250 in outstanding balances.
---
--The endpoint I'm using is billed by token. What is a token?
--Language models understand "tokens" rather than characters or bytes. The number of tokens per word depends on the complexity of the text. Simple text may approach 1 token per word on average, while complex texts may use less common words that require 3-4 tokens per word on average. For more details on tokens, refer to this page .
---
--Where do I find pricing for our legacy models?
--For existing customers:
--- Command pricing is $1.00/1M tokens for input and $2.00/1M tokens for output
--- Command-light pricing is $0.30/1M tokens for input and $0.60/1M tokens for output
--- Command R 03-2024 pricing is $0.50/1M tokens for input and $1.50/1M tokens for output
--- Command R+ 04-2024 pricing is $3.00/1M tokens for input and $15.00/1M tokens for output
--Command R+ 08-2024 pricing is $2.50/1M tokens for input and $10.00/1M tokens for output
---
--What is the cost for accessing the research Aya models via the API?
--Aya Expanse models (8B and 32B) on the API are charged at $0.50/1M tokens for input and $1.50/1M tokens for output. Find more information about the Aya models here .
---
--How is a "search" defined for Rerank pricing?
--A single search unit is defined as one query with up to 100 documents to be ranked.
--If any document exceeds 500 tokens (including the length of the search query), it is automatically split into multiple chunks. Each chunk is treated as an individual document and counts toward the total number of documents ranked for that search.
--This ensures consistent performance and accurate pricing when working with longer documents.
- GPU Type
- Model Vault Encrypted
-@@ -298,4 +254,50 @@
- $12.50
- $10.00
-+Reserved capacity available. Please contact sales for details. Monthly and annual commit pricing available. Further promotional pricing available for monthly commits.
-+All prices in USD. Pricing does not indicate GPU availability.
-+## Frequently asked questions
-+-
-+How do I inquire about model customization and private deployment?
-+Cohere supports bespoke model customization for our enterprise customers along with private deployment of all our products. Custom pricing is based on your enterprise needs. Learn more about customization here and private deployment here .
-+-
-+How do I get a Trial API key?
-+When an account is created, we automatically create an Trial API key for you. This API key will be available on the dashboard for you to copy, as well as in the dashboard section called "API Keys."
-+-
-+How do I get a Production API key?
-+To get a Production key, you'll need to have Owner privileges (or ask your organization Owner to complete the following steps). Navigate to the Billing and Usage page in your Cohere dashboard. Click on the Get Your Production key button and fill out the Go to Production workflow.
-+-
-+What's the difference between a Trial API key and Production API key?
-+API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes. API calls made from a Production API key will be charged on a pay-as-you-go basis. Production API keys are designed for production use at scale.
-+-
-+Are there any account limitations upon signup?
-```
-
-### Neon Pricing change (2026-12-08) (2026-12-02 to 2026-12-08)
-- URL: https://neon.tech/pricing
-- Receipt: changes/neon-pricing-2026-12-08.html (Markdown: changes/neon-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Neon Pricing changed wording from "Last updated on December 1, 2026" to "5 GB of egress per project".
-
-```diff
---- a
-+++ b
-@@ -14,4 +14,6 @@
- -
- 1 GB of storage per project
-+-
-+5 GB of egress per project
- -
- Sizes up to 2 CU (8 GB RAM)
-@@ -43,4 +45,6 @@
- $0.35 per GB-month
- -
-+500 GB of egress per project
-+-
- Sizes up to 16 CU (64 GB RAM)
- -
-@@ -70,4 +74,6 @@
- -
- $0.35 per GB-month
-+-
-+500 GB of egress per project
- -
- Sizes up to 56 CU (224 GB RAM)
-@@ -335,5 +341,5 @@
- -
- Multiple options
--Last updated on December 1, 2026
-+Last updated on December 7, 2026
- ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
- -
-@@ -401,5 +407,5 @@
- ### What happens when I hit Free plan limits?
- The Free plan is permanent, not a trial, and doesn't require a credit card. Most limits are per project, and none of them delete your data:
--- If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period
-+- If a project uses up its 100 CU-hours or 5 GB of network transfer for the month, its compute is suspended until the next billing period. Your other projects keep running, each with its own 100 CU-hours and 5 GB.
- - If a project exceeds 1 GB of Postgres storage, or your projects exceed 20 GB in total, operations that increase storage fail until you free space
- - Branch creation fails once a project has 10 branches
-@@ -461,4 +467,5 @@
- - Free plan: 5 GB per project per month, across up to 100 projects
- - Launch and Scale: 500 GB per project per month, then $0.09 per GB
-+There's no account-wide egress total. For example, 10 Free projects can each use 5 GB in the same month, and a project that uses up its 5 GB doesn't affect your other projects.
- Each project's allowance is shared by everything in it: Postgres, Object Storage, and Functions. Eligible startups can apply for up to $100k in credits through the Startup Program . Learn how to reduce network transfer.
- -
-```
-
-### Notion Pricing change (2026-12-08) (2026-12-02 to 2026-12-08)
-- URL: https://www.notion.com/pricing
-- Receipt: changes/notion-pricing-2026-12-08.html (Markdown: changes/notion-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Notion Pricing changed wording from "* Plans may not be available for every workspace." to "Plus $10 per seat/month Get started".
-
-```diff
---- a
-+++ b
-@@ -11,5 +11,5 @@
- For individuals to organize personal projects and life.
- Sign up
--### Plus*
-+### Plus
- $10 per seat / month
- For small teams and professionals to work together.
-@@ -59,5 +59,5 @@
- For growing businesses to streamline teamwork.
- Get started
--### Enterprise*
-+### Enterprise
- Custom pricing
- For organizations to operate with scalability, control, and security.
-@@ -131,10 +131,9 @@
- Nick Erdenberger GTM, OpenAI
- Watch video
--* Plans may not be available for every workspace.
- ## Plans and features
- Free $0 per seat/month Sign up
--Plus* $10 per seat/month Get started
-+Plus $10 per seat/month Get started
- Business $20 per seat/month Get started
--Enterprise* Custom pricing Contact us
-+Enterprise Custom pricing Contact us
- Content
- Blocks are pieces of content you add to a page (e.g. to-do checkboxes, paragraphs, bullet points, etc.).
-@@ -323,5 +322,4 @@
- Customer success manager
- Custom
--* Plans may not be available for every workspace.
- ## Questions & answers
- How does Notion AI use my data?
-```
-
-### Render Pricing change (2026-12-07) (2026-12-06 to 2026-12-07)
-- URL: https://render.com/pricing
-- Receipt: changes/render-pricing-2026-12-07.html (Markdown: changes/render-pricing-2026-12-07.md)
-- Summary: On 2026-12-07, Render Pricing removed: "Start for free".
-
-```diff
---- a
-+++ b
-@@ -1,7 +1,4 @@
- Pricing | Render
- # Predictable pricing that scales with you.
--## Start for free
--Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
--Deploy for free Deploy for free
- Hobby
- Pro
 ```
 
 
