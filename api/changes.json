@@ -1,7 +1,33 @@
 {
-  "generated_utc": "2026-12-10T03:54:39+00:00",
-  "count": 58,
+  "generated_utc": "2026-12-10T14:54:41+00:00",
+  "count": 59,
   "changes": [
+    {
+      "slug": "railway-pricing",
+      "name": "Railway Pricing",
+      "category": "Dev Pricing",
+      "headline": "Railway Pricing change (2026-12-10)",
+      "summary": "On 2026-12-10, Railway Pricing changed wording from \"Commonly Asked Questions\" to \"Introducing Railway Websites: free static hosting on Railway CDN.\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://railway.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.md",
+      "timestamp_a": "2026-12-08T23:53:16+00:00",
+      "timestamp_b": "2026-12-10T14:54:41+00:00",
+      "wayback_a": {
+        "timestamp": "20261208061452",
+        "archive_url": "https://web.archive.org/web/20261208061452id_/https://railway.com/pricing",
+        "cdx_digest": "ZYETBAA2TBQVLN33TXFSLZBOT7EL2U64"
+      },
+      "wayback_b": {
+        "timestamp": "20261210145459",
+        "archive_url": "https://web.archive.org/web/20261210145459id_/https://railway.com/pricing",
+        "cdx_digest": "LJMNSFGWX7UQPLTVFFJIKXMNXVLTCD6D"
+      },
+      "word_count_b": 2182,
+      "change_ratio": 0.2077
+    },
     {
       "slug": "turso-pricing",
       "name": "Turso Pricing",

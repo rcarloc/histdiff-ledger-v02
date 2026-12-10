@@ -4,7 +4,14 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-10T03:54:39+00:00</updated>
+  <updated>2026-12-10T14:54:41+00:00</updated>
+  <entry>
+    <title>Railway Pricing change (2026-12-10)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.html</id>
+    <updated>2026-12-10T14:54:41+00:00</updated>
+    <summary>On 2026-12-10, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Introducing Railway Websites: free static hosting on Railway CDN.&quot;.</summary>
+  </entry>
   <entry>
     <title>Turso Pricing change (2026-12-10)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html"/>
@@ -137,12 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-08.html</id>
     <updated>2026-12-08T02:45:10+00:00</updated>
     <summary>On 2026-12-08, Cohere Pricing changed wording from &quot;Reserved capacity available. Please contact sales for details. Monthly and annual commit p&quot; to &quot;Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Neon Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T02:45:10+00:00</updated>
-    <summary>On 2026-12-08, Neon Pricing changed wording from &quot;Last updated on December 1, 2026&quot; to &quot;5 GB of egress per project&quot;.</summary>
   </entry>
 </feed>

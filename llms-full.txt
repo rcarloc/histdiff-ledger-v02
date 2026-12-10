@@ -4,6 +4,94 @@
 
 ## Fresh detected changes
 
+### Railway Pricing change (2026-12-10) (2026-12-08 to 2026-12-10)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-10.html (Markdown: changes/railway-pricing-2026-12-10.md)
+- Summary: On 2026-12-10, Railway Pricing changed wording from "Commonly Asked Questions" to "Introducing Railway Websites: free static hosting on Railway CDN.".
+
+```diff
+--- a
++++ b
+@@ -1,3 +1,5 @@
+ Pricing | Railway
++Introducing Railway Websites: free static hosting on Railway CDN.
++Learn more →
+ # Pay only for what your app uses, by the second
+ ## Say goodbye to overprovisioning and optimizing box sizes. Railway only charges you for what your app uses .
+@@ -8,4 +10,6 @@
+ -
+ $5 of monthly usage credits, services wake on request
++-
++Always-on static websites on Railway CDN
+ -
+ Postgres, Redis, MySQL, MongoDB, and more
+@@ -116,4 +120,34 @@
+ $0.05 per GB
+ for sandboxes
++## Commonly Asked Questions
++Which plan is right for me?
++Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
++What does the Free plan include?
++The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
++Do services on the Free plan sleep or spin down?
++Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
++How does the trial work?
++Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
++How does the Hobby plan included usage work?
++Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
++Does included usage on Hobby accumulate?
++Included usage is reset at the end of every billing cycle and does not accumulate over time.
++How are Railway Websites billed?
++Static Websites and global edge bandwidth across 28 Railway CDN locations are free on every plan, with zero running containers and no sleeping on Free. Dynamic Websites (SSR apps like Next.js, Astro, SvelteKit, or TanStack Start) run behind Railway CDN and bill at standard per-second container rates for CPU, RAM, and origin egress, drawing from the same included plan credits.
++How are sandboxes billed?
++Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
++How can I get a receipt?
++When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
++How to add company details on my invoice?
++Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
++What payment methods are accepted?
++Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
++Can I try Railway without a credit card?
++Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
++Can I upgrade or downgrade at any time?
++You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes. A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
++What happens when I cancel my subscription?
++When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
++For more information, check out the docs. .
+ ## Compare features
+ Free
+@@ -287,4 +321,34 @@
+ Unlimited
+ Unlimited
++Websites & CDN
++Static Websites
++Free
++Free
++Free
++Free
++Dynamic Websites (SSR)
++Usage-based
++Usage-based
++Usage-based
++Usage-based
++Global edge bandwidth (28 PoPs)
++Free
++Free
++Free
++Free
++Static file / release limit
++25 MiB / 1 GiB
++25 MiB / 1 GiB
++25 MiB / 1 GiB
++25 MiB / 1 GiB
++Routing config (vercel.json, _redirects, _headers)
++Up to 2,048 rules
++Up to 2,048 rules
++Up to 2,048 rules
++Up to 2,048 rules
++Edge rules per workspace
+```
+
 ### Turso Pricing change (2026-12-10) (2026-11-26 to 2026-12-10)
 - URL: https://turso.tech/pricing
 - Receipt: changes/turso-pricing-2026-12-10.html (Markdown: changes/turso-pricing-2026-12-10.md)
@@ -665,24 +753,6 @@
 +Last updated on December 8, 2026
  ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
  -
-```
-
-### Vercel Limits change (2026-12-08) (2026-12-08 to 2026-12-08)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-08-9ce357.html (Markdown: changes/vercel-limits-2026-12-08-9ce357.md)
-- Summary: On 2026-12-08, Vercel Limits added: "Organization team deletion per minute. | api-organizations-delete-team | 60 | 60 | owner".
-
-```diff
---- a
-+++ b
-@@ -372,5 +372,7 @@
- Requests to create merge plans per minute. | api-merge-plan | 20 | 60 | user
- Requests to create merge plans per minute. | api-merge-start | 20 | 60 | user
-+Organization team deletion per minute. | api-organizations-delete-team | 60 | 60 | owner
- Organizations retrieval per minute. | api-organizations-get | 120 | 60 | owner
-+Organization team creation or addition per minute. | api-organizations-post-team | 60 | 60 | owner
- User retrieval per minute. | api-www-user-get | 500 | 60 | owner
- User update per minute. | api-www-user-patch | 60 | 60 | owner
 ```
 
 
