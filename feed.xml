@@ -4,7 +4,49 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-11T06:21:53+00:00</updated>
+  <updated>2026-12-11T15:55:01+00:00</updated>
+  <entry>
+    <title>Stripe API Upgrades change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-11.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-11.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, Stripe API Upgrades removed: &quot;United States&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Deprecations change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11-7c11c4.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11-7c11c4.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, OpenAI Deprecations changed wording from &quot;Each model has one of three lifecycle states.&quot; to &quot;These lifecycle states describe a model&#x27;s availability through the OpenAI API. A retiremen&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Render Pricing change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-11.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-11.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, Render Pricing added: &quot;Start for free&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Slack Pricing change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-11.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-11.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, Slack Pricing removed: &quot;GovSlack meets public sector compliance needs&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Terms change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-11.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-11.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, Anthropic Terms changed wording from &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot; to &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Pricing change (2026-12-11)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-11-e14e86.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-11-e14e86.html</id>
+    <updated>2026-12-11T15:55:01+00:00</updated>
+    <summary>On 2026-12-11, Anthropic Pricing changed wording from &quot;For teams of 20+ with security or compliance needs&quot; to &quot;For large businesses operating at scale&quot;.</summary>
+  </entry>
   <entry>
     <title>Together AI Pricing change (2026-12-11)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-11.html"/>
@@ -102,47 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html</id>
     <updated>2026-12-08T23:53:16+00:00</updated>
     <summary>On 2026-12-08, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare D1 Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-d1-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-d1-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Cloudflare D1 Pricing changed wording from &quot;Do queries I run from the dashboard or Wrangler (the CLI) count as billable usage?&quot; to &quot;Do queries I run from the dashboard or the CLI count as billable usage?&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare R2 Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Cloudflare R2 Pricing changed wording from &quot;For the Infrequent Access storage class, data retrieval fees apply. There are no charges f&quot; to &quot;For the Infrequent Access storage class, data retrieval fees apply. There are no charges f&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Stripe API Upgrades change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Stripe API Upgrades changed wording from &quot;const express = require ( &#x27;express&#x27; ) ; const client = require ( &#x27;stripe&#x27; ) ( process . en&quot; to &quot;ThinWebhookHandler.java&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Anthropic Release Notes added: &quot;December 8, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>PostHog Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/posthog-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, PostHog Pricing changed wording from &quot;Add a product 13 more&quot; to &quot;Unlimited tickets and seats&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Neon Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08-c567a2.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-08-c567a2.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Neon Pricing changed wording from &quot;Last updated on December 7, 2026&quot; to &quot;Last updated on December 8, 2026&quot;.</summary>
   </entry>
 </feed>
