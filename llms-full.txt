@@ -4,6 +4,243 @@
 
 ## Fresh detected changes
 
+### Together AI Pricing change (2026-12-11) (2026-12-10 to 2026-12-11)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-11.html (Markdown: changes/together-pricing-2026-12-11.md)
+- Summary: On 2026-12-11, Together AI Pricing changed wording from "Qwen3.5 0.8B" to "DeepSeek V4 Flash".
+
+```diff
+--- a
++++ b
+@@ -590,8 +590,4 @@
+ Direct Preference Optimization
+ Minimum charge
+-Qwen3.5 0.8B
+-$0.34
+-$0.84
+-$4.00
+ Qwen3.5 122B A10B
+ $4.20
+@@ -601,8 +597,4 @@
+ $1.05
+ $2.62
+-$4.00
+-Qwen3.5 2B
+-$0.34
+-$0.84
+ $4.00
+ Qwen3.5 35B A3B
+@@ -638,4 +630,8 @@
+ $17.50
+ $20.00
++DeepSeek V4 Flash
++$6.00
++$15.00
++$12.00
+ DeepSeek V4 Flash 0731
+ $6.00
+@@ -706,4 +702,16 @@
+ $100.00
+ $60.00
++GLM-5.3
++$40.00
++$100.00
++$60.00
++Nemotron 3.5 Super VL 120B A12B
++$4.00
++$10.00
++$10.00
++Nemotron 3.5 Lightning 30B A3B
++$1.05
++$2.62
++$4.00
+ Price is based on the sum of tokens processed in the fine-tuning training dataset (training dataset size × number of epochs) plus any tokens in the optional evaluation dataset (validation dataset size × number of evaluations). Each job is subject to the minimum charge shown for its model.
+ Model
+@@ -711,16 +719,8 @@
+ Direct Preference Optimization
+ Minimum charge
+-Qwen3.5 0.8B
+-$0.38
+-$0.94
+-$4.00
+ Qwen3.5 27B
+ $1.16
+ $2.88
+ $4.00
+-Qwen3.5 2B
+-$0.38
+-$0.94
+-$4.00
+ Qwen3.5 4B
+ $0.38
+@@ -735,4 +735,8 @@
+ $2.88
+ $4.00
++Qwen3.8 27B
++$1.16
++$2.88
++$4.00
+ Gemma 4 31B
+ $1.16
+```
+
+### OpenAI Deprecations change (2026-12-11) (2026-12-02 to 2026-12-11)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-11.html (Markdown: changes/openai-deprecations-2026-12-11.md)
+- Summary: On 2026-12-11, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni" to "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine".
+
+```diff
+--- a
++++ b
+@@ -50,5 +50,5 @@
+ ## Feature and endpoint deprecations
+ Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
+-Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline . | May 7, 2026
++Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026
+ Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
+ Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026
+@@ -68,10 +68,17 @@
+ - Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.
+ ## Update to OpenAI's self-serve fine-tuning
+-We previously announced January 6, 2027, as the cutoff for creating new self-serve fine-tuning jobs. We're moving that cutoff up to December 15, 2026 .
+-You can continue to run inference on each existing fine-tuned model until OpenAI retires its underlying base model.
++On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
++Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
++The following endpoints under /v1/fine_tuning will shut down on December 15.
++Endpoint | What changes
++/jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.
++/checkpoints/{fine_tuned_model_checkpoint}/permissions and its subpaths | Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place.
++/alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.
++/model_limits | You can no longer retrieve training limits through the API.
++Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
+ Date | Update
+ May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.
+ July 2, 2026 | Organizations that haven't run inference on a fine-tuned model in the past 60 days can no longer create training jobs.
+-Dec 15, 2026 | Starting on this date, no organization can create new self-serve fine-tuning jobs.
++Dec 15, 2026 | The self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard are no longer available.
+ ## Past deprecations
+ Shutdown date | Affected model or feature | Listed replacement | Notice date
+```
+
+### Anthropic Release Notes change (2026-12-11) (2026-12-10 to 2026-12-11)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-11.html (Markdown: changes/anthropic-release-notes-2026-12-11.md)
+- Summary: On 2026-12-11, Anthropic Release Notes changed wording from "Security posture is out of beta for Claude Enterprise organizations. See Security posture " to "December 10, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,7 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 10, 2026
++- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .
++- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests' prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.
+ ### December 9, 2026
+ - We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .
+@@ -20,5 +23,5 @@
+ - We've launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {"type": "enabled"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.
+ - API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account's org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI .
+-- Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
++- Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
+ - You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent's running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
+ - We've added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
+```
+
+### GitHub Copilot Plans change (2026-12-11) (2026-12-02 to 2026-12-11)
+- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
+- Receipt: changes/github-copilot-plans-2026-12-11.html (Markdown: changes/github-copilot-plans-2026-12-11.md)
+- Summary: On 2026-12-11, GitHub Copilot Plans changed wording from "Users on paid plans have access to Copilot in the cloud, subject to applicable organizatio" to "Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another ta".
+
+```diff
+--- a
++++ b
+@@ -3,4 +3,5 @@
+ Discover the plans available for Copilot.
+ Copy markdown
++Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another tab Ask Copilot (opens in new tab) Open directly in Copilot Chat
+ ## In this article
+ ## GitHub Copilot plans
+@@ -51,5 +52,5 @@
+ - Copilot Free plans are only available to individual developers who don't have access to Copilot through an organization or enterprise.
+ - Verified teachers and maintainers of popular open source projects may be eligible for free access to Copilot Pro.
+-- Users on paid plans have access to Copilot in the cloud, subject to applicable organization and enterprise policies. Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud.
++- Copilot in the cloud is available on all plans, including Copilot Free, subject to applicable organization and enterprise policies.
+ ### GitHub AI Credits allowance by plan
+ The following table shows what's included with each paid plan.
+```
+
+### Anthropic Pricing change (2026-12-11) (2026-12-01 to 2026-12-11)
+- URL: https://www.anthropic.com/pricing
+- Receipt: changes/anthropic-pricing-2026-12-11.html (Markdown: changes/anthropic-pricing-2026-12-11.md)
+- Summary: On 2026-12-11, Anthropic Pricing changed wording from "Claude Code and Claude Cowork" to "Claude Duet§".
+
+```diff
+--- a
++++ b
+@@ -24,4 +24,5 @@
+ - Claude Data, plus Sheets and Whiteboards (beta)
+ - Claude Code
++- Claude Duet§
+ - Claude Science
+ - Projects
+@@ -50,4 +51,5 @@
+ * Usage limits apply.How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.
+ ‡No 5-hour limit for verified accounts .
++§Claude Duet availability depends on your billing country.
+ Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
+ Price and plans are subject to change at Anthropic's discretion.
+@@ -119,4 +121,9 @@
+ Yes
+ Yes
++New Claude Duet More information
++No
++Yes
++Yes
++Yes
+ Claude for Google Workspace (beta)
+ No
+@@ -353,5 +360,5 @@
+ $100
+ Per seat / month if billed annually. $125 if billed monthly.
+-- Claude Code and Claude Cowork
++- Claude Code and Claude Duet§
+ - Claude Design, Slides, and Docs
+ - Claude Data, plus Motion, Sheets, and Whiteboards (beta)
+@@ -367,5 +374,5 @@
+ - Up to $500 per month in pooled API credits†
+ ### Enterprise
+-For large businesses operating at scale
++For teams of 20+ with security or compliance needs
+ Get Enterprise plan Chat about your plan
+ Seat price + usage at API rates
+@@ -382,4 +389,6 @@
+ - HIPAA-ready offering available
+ - Claude Security (beta)
++- Claude Duet (private beta, on request)§
++§Claude Duet availability depends on your billing country.
+ Usage limits apply. Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
+ Usage limits apply. Price and plans are subject to change at Anthropic's discretion.
+@@ -446,4 +455,6 @@
+ Yes
+ Yes
++New Claude Duet More information
++Yes | Private beta | Private beta
+ Claude for Google Workspace (beta)
+ Yes
+@@ -889,7 +900,9 @@
+ Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.
+ What are the usage limits on each plan, and what happens when I hit them?
+-Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .
++Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .
+ Is Claude Code included in my plan?
+ Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .
++Is Claude Duet included in my plan?
++Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.
+ How much does the Claude Enterprise plan cost?
+ The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
+```
+
 ### Railway Pricing change (2026-12-10) (2026-12-08 to 2026-12-10)
 - URL: https://railway.com/pricing
 - Receipt: changes/railway-pricing-2026-12-10.html (Markdown: changes/railway-pricing-2026-12-10.md)
@@ -523,236 +760,6 @@
 +Yes, any queries you run against your remote database - whether from the dashboard, cf , or Wrangler - including inserting ( INSERT ) existing data into a new database, table scans ( SELECT * FROM table ), or creating indexes count as either reads or writes.
  ### Can I use an index to reduce the number of rows read by a query?
  Yes, you can use an index to reduce the number of rows read by a query. Creating indexes for your most queried tables and filtered columns reduces how much data is scanned and improves query performance at the same time. If you have a read-heavy workload (most common), this can be particularly advantageous. Writing to columns referenced in an index will add at least one (1) additional row written to account for updating the index, but this is typically offset by the reduction in rows read due to the benefits of an index.
-```
-
-### Cloudflare R2 Pricing change (2026-12-08) (2026-11-26 to 2026-12-08)
-- URL: https://developers.cloudflare.com/r2/pricing/
-- Receipt: changes/cloudflare-r2-pricing-2026-12-08.html (Markdown: changes/cloudflare-r2-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, Cloudflare R2 Pricing changed wording from "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f" to "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f".
-
-```diff
---- a
-+++ b
-@@ -3,15 +3,22 @@
- - Class A operations which are more expensive and tend to mutate state.
- - Class B operations which tend to read existing state.
--For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress bandwidth for any storage class.
-+For the Infrequent Access storage class, data retrieval fees apply. There are no charges for egress for any storage class.
- All included usage is on a monthly basis.
- Note
- To learn about potential cost savings from using R2, refer to the R2 pricing calculator ↗︎ .
- ## R2 pricing
-+Standard storage pricing change
-+R2 Standard storage pricing is changing from $0.015 / GB-month to $0.0185 / GB-month:
-+- New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 / GB-month from the start.
-+- Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 / GB-month rate until March 15, 2027, then pay $0.0185 / GB-month.
-+- Contract customers: Your current contract rates stay the same until your contract renews.
-+All other R2 rates stay the same, and egress remains free.
- Standard storage | Infrequent Access storage
--Storage | $0.015 / GB-month | $0.01 / GB-month
-+Storage | $0.0185 / GB-month | $0.01 / GB-month
- Class A Operations | $4.50 / million requests | $9.00 / million requests
- Class B Operations | $0.36 / million requests | $0.90 / million requests
- Data Retrieval (processing) | None | $0.01 / GB
- Egress (data transfer to Internet) | Free 1 | Free 1
-+Bandwidth | Default: up to 100 Gbps upload and 100 Gbps download per account 2 | Default: up to 100 Gbps upload and 100 Gbps download per account 2
- Buckets per account | First 100,000 included + $0.10 per additional bucket per month | First 100,000 included + $0.10 per additional bucket per month
- The bucket allowance is shared across all storage classes and applies regardless of your Workers plan. Refer to R2 limits for bucket creation limits and how to request a limit increase.
-@@ -44,4 +51,10 @@
- ### Free operations
- Free operations include DeleteObject , DeleteBucket and AbortMultipartUpload .
-+### Bandwidth
-+Each Cloudflare account has a default R2 bandwidth limit of up to 100 Gbps for uploads and 100 Gbps for downloads. For more details, refer to R2 bandwidth limits .
-+If your workload needs faster throughput for data ingestion or delivery, high-bandwidth options are available:
-+- Reserved bandwidth: Guaranteed bandwidth through dedicated network links, reserved for your usage. Dedicated network links are available in increments of 100 Gbps.
-+- Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's shared network.
-+To learn more, contact the Cloudflare Sales team ↗︎ or your account team.
- ### Data retrieval
- Data retrieval fees apply when you access or retrieve data from the Infrequent Access storage class. This includes any time objects are read or copied.
-@@ -63,12 +76,13 @@
- To learn about potential cost savings from using R2, refer to the R2 pricing calculator ↗︎ .
- ## R2 billing examples
-+R2 Standard storage pricing is increasing to $0.0185 / GB-month on January 1, 2027, and these examples use the new rate. Existing pay-as-you-go subscriptions move to the new rate on March 15, 2027.
- ### Standard storage example
- If a user writes 1,000 objects in R2 Standard storage for 1 month with an average size of 1 GB and reads each object 1,000 times during the month, the estimated cost for the month would be:
- Usage | Free Tier | Billable Quantity | Price
--Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | 10 GB-months | 990 GB-months | $14.85
-+Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | 10 GB-months | 990 GB-months | $18.32
- Class A Operations | (1,000 objects) * (1 write per object) = 1,000 writes | 1 million | 0 | $0.00
- Class B Operations | (1,000 objects) * (1,000 reads per object) = 1 million reads | 10 million | 0 | $0.00
- Data retrieval (processing) | (1,000 objects) * (1 GB per object) = 1,000 GB | NA | None | $0.00
--TOTAL | $14.85
-+TOTAL | $18.32
- ### Infrequent access example
- If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read 1,000 times, the estimated cost for the month would be:
-@@ -101,4 +115,6 @@
- -
- Egressing directly from R2, including via the Workers API , S3 API , and r2.dev domains does not incur data transfer (egress) charges and is free. If you connect other metered services to an R2 bucket, you may be charged by those services. ↩ ↩2 ↩3
-+-
-+The bandwidth limit is shared across all storage classes in an account. For faster throughput options, including reserved bandwidth and higher bandwidth limits, refer to Bandwidth . ↩ ↩2
- Was this helpful?
- Yes No
-```
-
-### Stripe API Upgrades change (2026-12-08) (2026-12-05 to 2026-12-08)
-- URL: https://docs.stripe.com/upgrades
-- Receipt: changes/stripe-upgrades-2026-12-08.html (Markdown: changes/stripe-upgrades-2026-12-08.md)
-- Summary: On 2026-12-08, Stripe API Upgrades changed wording from "const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . en" to "ThinWebhookHandler.java".
-
-```diff
---- a
-+++ b
-@@ -106,16 +106,26 @@
- ### Add a thin webhook route
- Create a new endpoint in your application specifically for thin events. Start with a minimal implementation that only verifies signatures and returns a 200 status code.
--const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . env . STRIPE_SECRET_KEY , {
--apiVersion : '2026-09-30.endive' , } ) ; const app = express ( ) ; // New thin event endpoint
--app . post ( '/webhook/thin' ,
--express . raw ( { type : 'application/json' } ) , async ( req , res ) => { const sig = req . headers [ 'stripe-signature' ] ; const thinWebhookSecret = process . env . THIN_WEBHOOK_SECRET ; try { // Verify the signature and parse the thin event notification const thinNotification = client . parseEventNotification (
--req . body ,
--sig ,
--thinWebhookSecret , ) ;
--console . log ( ` Verified thin event: ${ thinNotification . id } ` ) ; // For now, just acknowledge receipt
--res . sendStatus ( 200 ) ; } catch ( err ) {
--console . log ( ` Webhook Error: ${ err . message } ` ) ;
--res . status ( 400 ) . send ( ` Webhook Error: ${ err . message } ` ) ; } } , ) ;
--app . listen ( 3000 , ( ) => console . log ( 'Running on port 3000' ) ) ;
-+ThinWebhookHandler.java
-+Select a language
-+Java
-+Node.js
-+Python
-+.NET
-+Ruby
-+PHP
-+Go
-+No results
-+import com . stripe . StripeClient ; import com . stripe . events . V 1 CustomerCreatedEvent ; import com . stripe . events . V 1 CustomerCreatedEventNotification ; import com . stripe . model . Customer ; import com . stripe . model . v2 . core . EventNotification ; import com . sun . net . httpserver . HttpExchange ; import com . sun . net . httpserver . HttpHandler ; import com . sun . net . httpserver . HttpServer ; import java . io . IOException ; import java . net . InetSocketAddress ; import java . nio . charset . StandardCharsets ; public class ThinWebhookHandler { private static final int MAX_BODY_BYTES = 65536 ; private static final StripeClient client = new StripeClient ( System . getenv ( "STRIPE_SECRET_KEY" ) ) ; private static final String webhookSecret = System . getenv ( "THIN_WEBHOOK_SECRET" ) ; public static void main ( String [ ] args ) throws IOException { HttpServer server = HttpServer . create ( new InetSocketAddress ( 3000 ) , 0 ) ;
-+server . createContext ( "/webhook/thin" , new WebhookHandler ( ) ) ;
-+server . start ( ) ; } static class WebhookHandler implements HttpHandler { @Override public void handle ( HttpExchange exchange ) throws IOException { if ( ! "POST" . equals ( exchange . getRequestMethod ( ) ) ) {
-+exchange . sendResponseHeaders ( 405 , - 1 ) ;
-+exchange . close ( ) ; return ; } // Set this limit to match expected payload sizes; read one extra byte to detect oversized bodies. byte [ ] payloadBytes = exchange . getRequestBody ( ) . readNBytes ( MAX_BODY_BYTES + 1 ) ; if ( payloadBytes . length > MAX_BODY_BYTES ) {
-+exchange . sendResponseHeaders ( 413 , - 1 ) ;
-+exchange . close ( ) ; return ; } String payload = new String ( payloadBytes , StandardCharsets . UTF_ 8 ) ; String sigHeader = exchange . getRequestHeaders ( ) . getFirst ( "Stripe-Signature" ) ; EventNotification notification ; try {
-+notification = client . parseEventNotification ( payload , sigHeader , webhookSecret ) ; } catch ( Exception e ) { System . err . println ( "Webhook Error: " + e . getMessage ( ) ) ;
-+exchange . sendResponseHeaders ( 400 , - 1 ) ;
-+exchange . close ( ) ; return ; }
-+exchange . sendResponseHeaders ( 200 , - 1 ) ;
-+exchange . close ( ) ; } } }
- Deploy this change and verify that the endpoint is accessible.
- ### Create a thin event destination
-@@ -138,28 +148,65 @@
- -
- Enable a shadow mode flag (add it at the top of your file):
--// Enable shadow mode via environment variable const SHADOW_MODE = process . env . SHADOW_MODE !== 'false' ;
-+Select a language
-+Java
-+Node.js
-+Python
-+.NET
-+Ruby
-+PHP
-+Go
-+No results
-+private static final boolean SHADOW_MODE = ! "false" . equals ( System . getenv ( "SHADOW_MODE" ) ) ;
- -
- Fetch the complete event (add after signature verification):
--// Fetch the complete event from the notification const event = await thinNotification . fetchEvent ( ) ;
--console . log ( ` Processing ${ event . type } (thin ID: ${ event . id } ) ` ) ; // For the thin version of snapshot events, log the original snapshot event ID if ( event . snapshot_event ) {
--console . log ( ` Correlated snapshot event: ${ event . snapshot_event } ` ) ; }
-+Select a language
-+Java
-+Node.js
-+Python
-+.NET
-+Ruby
-+PHP
-+Go
-+No results
-+if ( notification instanceof V 1 CustomerCreatedEventNotification ) { V 1 CustomerCreatedEventNotification customerNotification = ( V 1 CustomerCreatedEventNotification ) notification ; V 1 CustomerCreatedEvent event = customerNotification . fetchEvent ( ) ; System . out . println ( "Processing " + event . getType ( ) + " (thin event ID: " + event . getId ( ) + ")" ) ; if ( event . getSnapshotEvent ( ) != null ) { System . out . println ( "Correlated snapshot event: " + event . getSnapshotEvent ( ) ) ; } }
- -
- Fetch related object and shadow log (add event handling logic):
--// Fetch the latest state of the related resource if ( event . type === 'v1.customer.created' ) { const customer = await thinNotification . fetchRelatedObject ( ) ; if ( SHADOW_MODE ) { // SHADOW MODE: Log what you would do, but don't do it yet
--console . log ( ` [SHADOW] Would create customer record: ${ customer . id } ` ) ; // recordMetric('customer.created.thin', 1); } else { // Production mode: Actually write to database await createCustomerInDatabase ( customer ) ; } }
-+Select a language
-+Java
-+Node.js
-+Python
-+.NET
-+Ruby
-```
-
-### Anthropic Release Notes change (2026-12-08) (2026-12-04 to 2026-12-08)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-08.html (Markdown: changes/anthropic-release-notes-2026-12-08.md)
-- Summary: On 2026-12-08, Anthropic Release Notes added: "December 8, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,8 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 8, 2026
-+- Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management .
-+- Compliance API keys restricted to one organization can read more of the Activity Feed . They return sign-ins, sign-outs, and changes to the parent organization's security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false . See Activities copied to each organization .
-+- We've launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access .
- ### December 4, 2026
- - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
-@@ -140,4 +144,5 @@
- - Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {"type": "between_tools"} instead of "disabled" , at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn't accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See What's new in Claude Sonnet 5.5 for each change and the Claude Sonnet 5.5 migration guide for before-and-after requests. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5 .
- - Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren't affected. See Thinking blocks stay with the account that produced them .
-+- The Compliance API Activity Feed now records a system_actor on memory activities from Anthropic's bulk migration off the legacy memory experience . The actor's service is memory-migration . These memory activities used to have a user_actor for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
- ### September 24, 2026
- - We're resuming billing for refusals that arrive before any output when stop_details.category is "bio" , "frontier_llm" , or "reasoning_extraction" , the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged. This change applies on all platforms. See How refusals are billed .
-```
-
-### PostHog Pricing change (2026-12-08) (2026-12-04 to 2026-12-08)
-- URL: https://posthog.com/pricing
-- Receipt: changes/posthog-pricing-2026-12-08.html (Markdown: changes/posthog-pricing-2026-12-08.md)
-- Summary: On 2026-12-08, PostHog Pricing changed wording from "Add a product 13 more" to "Unlimited tickets and seats".
-
-```diff
---- a
-+++ b
-@@ -39,4 +39,6 @@
- Inbox
- 1,000 credits, first month only
-+Support
-+Unlimited tickets and seats
- Workflows
- 10K messages per channel
-@@ -78,4 +80,6 @@
- Inbox
- 1,000 credits, first month only
-+Support
-+Unlimited tickets and seats
- Workflows
- 10K messages per channel
-@@ -148,5 +152,5 @@
- PostHog AI
- $0
--Add a product 13 more
-+Add a product 14 more
- Platform packages $0
- See all products and per-unit rates
-```
-
-### Neon Pricing change (2026-12-08) (2026-12-08 to 2026-12-08)
-- URL: https://neon.tech/pricing
-- Receipt: changes/neon-pricing-2026-12-08-c567a2.html (Markdown: changes/neon-pricing-2026-12-08-c567a2.md)
-- Summary: On 2026-12-08, Neon Pricing changed wording from "Last updated on December 7, 2026" to "Last updated on December 8, 2026".
-
-```diff
---- a
-+++ b
-@@ -341,5 +341,5 @@
- -
- Multiple options
--Last updated on December 7, 2026
-+Last updated on December 8, 2026
- ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
- -
 ```
 
 

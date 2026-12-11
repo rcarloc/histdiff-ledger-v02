@@ -1,5 +1,118 @@
 [
   {
+    "slug": "together-pricing",
+    "name": "Together AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.together.ai/pricing",
+    "file": "changes/together-pricing-2026-12-11.html",
+    "summary": "On 2026-12-11, Together AI Pricing changed wording from \"Qwen3.5 0.8B\" to \"DeepSeek V4 Flash\".",
+    "timestamp_a": "2026-12-10T03:54:39+00:00",
+    "timestamp_b": "2026-12-11T06:21:53+00:00",
+    "sha256_a": "c5e0a13df9bb12776c49bcd2589d2f7a4495baaf1629189a82e7fe859f25cbc1",
+    "sha256_b": "1e748f5688063a7bc06a79086dbff11b89ee3a581fded6452b29ceccf4ee1d58",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261211030028",
+      "archive_url": "https://web.archive.org/web/20261211030028id_/https://www.together.ai/pricing",
+      "cdx_digest": "BM5S5OTK6D777QN465CK47RSW4B4HGIU"
+    },
+    "word_count_b": 1547,
+    "change_ratio": 0.0472,
+    "unified_diff": "--- a\n+++ b\n@@ -590,8 +590,4 @@\n Direct Preference Optimization\n Minimum charge\n-Qwen3.5 0.8B\n-$0.34\n-$0.84\n-$4.00\n Qwen3.5 122B A10B\n $4.20\n@@ -601,8 +597,4 @@\n $1.05\n $2.62\n-$4.00\n-Qwen3.5 2B\n-$0.34\n-$0.84\n $4.00\n Qwen3.5 35B A3B\n@@ -638,4 +630,8 @@\n $17.50\n $20.00\n+DeepSeek V4 Flash\n+$6.00\n+$15.00\n+$12.00\n DeepSeek V4 Flash 0731\n $6.00\n@@ -706,4 +702,16 @@\n $100.00\n $60.00\n+GLM-5.3\n+$40.00\n+$100.00\n+$60.00\n+Nemotron 3.5 Super VL 120B A12B\n+$4.00\n+$10.00\n+$10.00\n+Nemotron 3.5 Lightning 30B A3B\n+$1.05\n+$2.62\n+$4.00\n Price is based on the sum of tokens processed in the fine-tuning training dataset (training dataset size × number of epochs) plus any tokens in the optional evaluation dataset (validation dataset size × number of evaluations). Each job is subject to the minimum charge shown for its model.\n Model\n@@ -711,16 +719,8 @@\n Direct Preference Optimization\n Minimum charge\n-Qwen3.5 0.8B\n-$0.38\n-$0.94\n-$4.00\n Qwen3.5 27B\n $1.16\n $2.88\n $4.00\n-Qwen3.5 2B\n-$0.38\n-$0.94\n-$4.00\n Qwen3.5 4B\n $0.38\n@@ -735,4 +735,8 @@\n $2.88\n $4.00\n+Qwen3.8 27B\n+$1.16\n+$2.88\n+$4.00\n Gemma 4 31B\n $1.16"
+  },
+  {
+    "slug": "openai-deprecations",
+    "name": "OpenAI Deprecations",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "file": "changes/openai-deprecations-2026-12-11.html",
+    "summary": "On 2026-12-11, OpenAI Deprecations changed wording from \"Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni\" to \"Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine\".",
+    "timestamp_a": "2026-12-02T11:32:42+00:00",
+    "timestamp_b": "2026-12-11T06:21:53+00:00",
+    "sha256_a": "7f1784c06aa5c02a0156023c71f4392e12605618b66a940538978472856edc8f",
+    "sha256_b": "92e15c273da41d1a4cdbfc5ba7dea9e88022d7979d94aab7f2e0177f1391f15b",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20260201152859",
+      "archive_url": "https://web.archive.org/web/20260201152859id_/https://platform.openai.com/docs/deprecations",
+      "cdx_digest": "GWSYEKNJC5IU3L24NL7VKZLGECWOKI3C"
+    },
+    "word_count_b": 3481,
+    "change_ratio": 0.0698,
+    "unified_diff": "--- a\n+++ b\n@@ -50,5 +50,5 @@\n ## Feature and endpoint deprecations\n Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date\n-Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline . | May 7, 2026\n+Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026\n Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026\n Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026\n@@ -68,10 +68,17 @@\n - Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.\n ## Update to OpenAI's self-serve fine-tuning\n-We previously announced January 6, 2027, as the cutoff for creating new self-serve fine-tuning jobs. We're moving that cutoff up to December 15, 2026 .\n-You can continue to run inference on each existing fine-tuned model until OpenAI retires its underlying base model.\n+On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.\n+Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.\n+The following endpoints under /v1/fine_tuning will shut down on December 15.\n+Endpoint | What changes\n+/jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.\n+/checkpoints/{fine_tuned_model_checkpoint}/permissions and its subpaths | Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place.\n+/alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.\n+/model_limits | You can no longer retrieve training limits through the API.\n+Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.\n Date | Update\n May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.\n July 2, 2026 | Organizations that haven't run inference on a fine-tuned model in the past 60 days can no longer create training jobs.\n-Dec 15, 2026 | Starting on this date, no organization can create new self-serve fine-tuning jobs.\n+Dec 15, 2026 | The self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard are no longer available.\n ## Past deprecations\n Shutdown date | Affected model or feature | Listed replacement | Notice date"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-11.html",
+    "summary": "On 2026-12-11, Anthropic Release Notes changed wording from \"Security posture is out of beta for Claude Enterprise organizations. See Security posture \" to \"December 10, 2026\".",
+    "timestamp_a": "2026-12-10T03:54:39+00:00",
+    "timestamp_b": "2026-12-11T06:21:53+00:00",
+    "sha256_a": "6bace0e0c9b9827bce41729475a715b43ba6cf8653c16802652ac59f08c0f96f",
+    "sha256_b": "359f36e6ec4b97d275822302b9555a82396363617f267a7a4abba336805dc023",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "word_count_b": 19235,
+    "change_ratio": 0.0081,
+    "unified_diff": "--- a\n+++ b\n@@ -12,4 +12,7 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 10, 2026\n+- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .\n+- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests' prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.\n ### December 9, 2026\n - We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .\n@@ -20,5 +23,5 @@\n - We've launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.\n - API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account's org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI .\n-- Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .\n+- Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .\n - You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent's running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.\n - We've added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects."
+  },
+  {
+    "slug": "github-copilot-plans",
+    "name": "GitHub Copilot Plans",
+    "category": "AI Pricing",
+    "url": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+    "file": "changes/github-copilot-plans-2026-12-11.html",
+    "summary": "On 2026-12-11, GitHub Copilot Plans changed wording from \"Users on paid plans have access to Copilot in the cloud, subject to applicable organizatio\" to \"Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another ta\".",
+    "timestamp_a": "2026-12-02T11:32:42+00:00",
+    "timestamp_b": "2026-12-11T06:21:53+00:00",
+    "sha256_a": "e9a5294071ca704a68bc44fdb7c0bec8a4b8d64a2cf45a701a3bb6e2852cf3cb",
+    "sha256_b": "0ea990cb040809751886cff47c7eae4e094bd6b7a3368446acbf94d5dff7387e",
+    "wayback_a": {
+      "timestamp": "20250724084651",
+      "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+    },
+    "wayback_b": {
+      "timestamp": "20250724084651",
+      "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+    },
+    "word_count_b": 2114,
+    "change_ratio": 0.0129,
+    "unified_diff": "--- a\n+++ b\n@@ -3,4 +3,5 @@\n Discover the plans available for Copilot.\n Copy markdown\n+Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another tab Ask Copilot (opens in new tab) Open directly in Copilot Chat\n ## In this article\n ## GitHub Copilot plans\n@@ -51,5 +52,5 @@\n - Copilot Free plans are only available to individual developers who don't have access to Copilot through an organization or enterprise.\n - Verified teachers and maintainers of popular open source projects may be eligible for free access to Copilot Pro.\n-- Users on paid plans have access to Copilot in the cloud, subject to applicable organization and enterprise policies. Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud.\n+- Copilot in the cloud is available on all plans, including Copilot Free, subject to applicable organization and enterprise policies.\n ### GitHub AI Credits allowance by plan\n The following table shows what's included with each paid plan."
+  },
+  {
+    "slug": "anthropic-pricing",
+    "name": "Anthropic Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.anthropic.com/pricing",
+    "file": "changes/anthropic-pricing-2026-12-11.html",
+    "summary": "On 2026-12-11, Anthropic Pricing changed wording from \"Claude Code and Claude Cowork\" to \"Claude Duet§\".",
+    "timestamp_a": "2026-12-01T03:31:08+00:00",
+    "timestamp_b": "2026-12-11T06:21:53+00:00",
+    "sha256_a": "21f9df6b6a52487a21b2cdd29f16886a21ddb88527f2ed9b588ac243fd21cdd8",
+    "sha256_b": "27fe2e78ad9fb51a82ff0a70569fd651cd96d4cb7caaea4c8f3fc5b9eb641e71",
+    "wayback_a": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "wayback_b": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "word_count_b": 3610,
+    "change_ratio": 0.0203,
+    "unified_diff": "--- a\n+++ b\n@@ -24,4 +24,5 @@\n - Claude Data, plus Sheets and Whiteboards (beta)\n - Claude Code\n+- Claude Duet§\n - Claude Science\n - Projects\n@@ -50,4 +51,5 @@\n * Usage limits apply.How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.\n ‡No 5-hour limit for verified accounts .\n+§Claude Duet availability depends on your billing country.\n Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.\n Price and plans are subject to change at Anthropic's discretion.\n@@ -119,4 +121,9 @@\n Yes\n Yes\n+New Claude Duet More information\n+No\n+Yes\n+Yes\n+Yes\n Claude for Google Workspace (beta)\n No\n@@ -353,5 +360,5 @@\n $100\n Per seat / month if billed annually. $125 if billed monthly.\n-- Claude Code and Claude Cowork\n+- Claude Code and Claude Duet§\n - Claude Design, Slides, and Docs\n - Claude Data, plus Motion, Sheets, and Whiteboards (beta)\n@@ -367,5 +374,5 @@\n - Up to $500 per month in pooled API credits†\n ### Enterprise\n-For large businesses operating at scale\n+For teams of 20+ with security or compliance needs\n Get Enterprise plan Chat about your plan\n Seat price + usage at API rates\n@@ -382,4 +389,6 @@\n - HIPAA-ready offering available\n - Claude Security (beta)\n+- Claude Duet (private beta, on request)§\n+§Claude Duet availability depends on your billing country.\n Usage limits apply. Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.\n Usage limits apply. Price and plans are subject to change at Anthropic's discretion.\n@@ -446,4 +455,6 @@\n Yes\n Yes\n+New Claude Duet More information\n+Yes | Private beta | Private beta\n Claude for Google Workspace (beta)\n Yes\n@@ -889,7 +900,9 @@\n Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.\n What are the usage limits on each plan, and what happens when I hit them?\n-Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .\n+Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .\n Is Claude Code included in my plan?\n Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .\n+Is Claude Duet included in my plan?\n+Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.\n How much does the Claude Enterprise plan cost?\n The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote."
+  },
+  {
     "slug": "railway-pricing",
     "name": "Railway Pricing",
     "category": "Dev Pricing",
