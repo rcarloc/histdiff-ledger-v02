@@ -4,6 +4,358 @@
 
 ## Fresh detected changes
 
+### Railway Pricing change (2026-12-12) (2026-12-10 to 2026-12-12)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-12.html (Markdown: changes/railway-pricing-2026-12-12.md)
+- Summary: On 2026-12-12, Railway Pricing changed wording from "Sandboxes & VMs" to "VMs: sandboxes, cloud agents and Express".
+
+```diff
+--- a
++++ b
+@@ -109,45 +109,16 @@
+ $0.015 per GB-month
+ free egress
+-Sandboxes & VMs
+-Isolated Linux VMs for agents, builds, and untrusted code. Billed only for the CPU your sandbox actually uses and the memory it holds while running, never for the time it spends waiting. Learn more
++VMs: sandboxes, cloud agents and Express
++Isolated Linux VMs for sandboxes, cloud agents and Express runs. You pay for the CPU a VM uses and the memory it holds while it's awake, even when it's idle. Sleeping or destroyed VMs cost nothing. Learn more
+ Memory
+-$0.00001929 per GB / sec
+-about $50 per GB-month, while running
++$20 per GB-month
++$0.000463 per GB-minute, while awake
+ CPU
+-$0.00001929 per vCPU / sec
+-about $50 per vCPU-month, active use only
++$40 per vCPU-month
++$0.000926 per vCPU-minute, active use only
+ Egress
+ $0.05 per GB
+-for sandboxes
+-## Commonly Asked Questions
+-Which plan is right for me?
+-Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
+-What does the Free plan include?
+-The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
+-Do services on the Free plan sleep or spin down?
+-Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
+-How does the trial work?
+-Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
+-How does the Hobby plan included usage work?
+-Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
+-Does included usage on Hobby accumulate?
+-Included usage is reset at the end of every billing cycle and does not accumulate over time.
+-How are Railway Websites billed?
+-Static Websites and global edge bandwidth across 28 Railway CDN locations are free on every plan, with zero running containers and no sleeping on Free. Dynamic Websites (SSR apps like Next.js, Astro, SvelteKit, or TanStack Start) run behind Railway CDN and bill at standard per-second container rates for CPU, RAM, and origin egress, drawing from the same included plan credits.
+-How are sandboxes billed?
+-Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
+-How can I get a receipt?
+-When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
+-How to add company details on my invoice?
+-Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
+-What payment methods are accepted?
+-Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
+-Can I try Railway without a credit card?
+-Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
+-Can I upgrade or downgrade at any time?
+-You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes. A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
+-What happens when I cancel my subscription?
+-When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
+-For more information, check out the docs. .
++for VMs
++Deployed services bill at the service rates above, whatever they run on.
+ ## Compare features
+ Free
+@@ -242,5 +213,5 @@
+ 2 vCPU / 2 GB
+ 8 vCPU / 8 GB
+-32 vCPU / 32 GB
++24 vCPU / 24 GB
+ Custom
+ Idle timeout
+@@ -442,2 +413,32 @@
+ Dillon Chen
+ Founder at Common
++## Commonly Asked Questions
++Which plan is right for me?
++Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
++What does the Free plan include?
++The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
++Do services on the Free plan sleep or spin down?
++Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
++How does the trial work?
++Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
++How does the Hobby plan included usage work?
++Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
++Does included usage on Hobby accumulate?
++Included usage is reset at the end of every billing cycle and does not accumulate over time.
++How are Railway Websites billed?
+```
+
+### Together AI Pricing change (2026-12-12) (2026-12-11 to 2026-12-12)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-12.html (Markdown: changes/together-pricing-2026-12-12.md)
+- Summary: On 2026-12-12, Together AI Pricing added: "$0.053 + ( varies )".
+
+```diff
+--- a
++++ b
+@@ -227,53 +227,53 @@
+ GPT Image 2
+ -
+-$0.053
++$0.053 + ( varies )
+ -
+ Gemini 3.1 Flash Image (Nano Banana 2)
+ -
+-$0.04657
++$0.04657 at 512×512 ( varies )
+ -
+ Nano Banana Pro (Gemini 3 Pro Image)
+ -
+-$0.134
++$0.134 at 1K or 2K ( varies )
+ -
+ FLUX.2 [pro]
+ -
+-$0.03
++$0.03 + ( varies )
+ -
+ Seedream 5.0 Lite
+ -
+-$0.035
++$0.035 + ( varies )
+ -
+ Qwen Image 2.0 Pro
+ -
+-$0.075
++$0.075 + ( varies )
+ -
+ Qwen Image 2.0
+ -
+-$0.035
++$0.035 + ( varies )
+ -
+ Ideogram 4.0
+ -
+-$0.06
++$0.06 + ( varies )
+ -
+ Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)
+ -
+-$0.069
++$0.069 + ( varies )
+ 0
+ P-Image-Ideogram
+ -
+-$0.00225
++$0.00225 + ( varies )
+ 0
+ Wan 2.6 Image
+ -
+-$0.03
++$0.03 + ( varies )
+ -
+ FLUX.2 [dev]
+ -
+-$0.0154
++$0.0154 + ( varies )
+ -
+ FLUX.2 [flex]
+ -
+-$0.03
++$0.03 + ( varies )
+ -
+ FLUX.2 [max]
+@@ -291,9 +291,9 @@
+ Juggernaut Pro Flux
+ -
+-$0.0049
++$0.0049 + ( varies )
+ -
+ GPT Image 1.5
+ -
+-$0.034
++$0.034 + ( varies )
+ -
+```
+
+### OpenAI Deprecations change (2026-12-12) (2026-12-11 to 2026-12-12)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-12.html (Markdown: changes/openai-deprecations-2026-12-12.md)
+- Summary: On 2026-12-12, OpenAI Deprecations added: "Save the job and file IDs together so you know which files each job used or produced.".
+
+```diff
+--- a
++++ b
+@@ -71,4 +71,9 @@
+ On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
+ Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
++Save the job and file IDs together so you know which files each job used or produced.
++- List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.
++- Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.
++- If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .
++- Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
+ The following endpoints under /v1/fine_tuning will shut down on December 15.
+ Endpoint | What changes
+```
+
+### OpenAI Models Docs change (2026-12-12) (2026-11-26 to 2026-12-12)
+- URL: https://platform.openai.com/docs/models
+- Receipt: changes/openai-models-2026-12-12.html (Markdown: changes/openai-models-2026-12-12.md)
+- Summary: On 2026-12-12, OpenAI Models Docs changed wording from "If you're not sure where to start, use GPT-6.2 Astra , our flagship model for complex reas" to "If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reas".
+
+```diff
+--- a
++++ b
+@@ -1,5 +1,5 @@
+ # Models
+ ## Choosing a model
+-If you're not sure where to start, use GPT-6.2 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance intelligence and cost, or GPT-6 Luna for cost-sensitive, high-volume workloads.
++If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance intelligence and cost, or GPT-6 Luna for cost-sensitive, high-volume workloads.
+ Learn more in our model selection guide
+ All latest OpenAI models support text and image input, text output, multilingual capabilities, and vision. Models are available via the Responses API and our Client SDKs .
+@@ -8,8 +8,8 @@
+ View all Compare models
+ Astra
+-GPT-6.2 Astra
+-Our most capable model for your hardest projects, from start to finish.
++GPT-6.3 Astra
++Our flagship model for your hardest projects
+ Model ID
+-gpt-6.2-astra
++gpt-6.3-astra
+ Reasoning
+ low medium high xhigh max
+```
+
+### Anthropic Release Notes change (2026-12-12) (2026-12-11 to 2026-12-12)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-12.html (Markdown: changes/anthropic-release-notes-2026-12-12.md)
+- Summary: On 2026-12-12, Anthropic Release Notes added: "December 11, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,6 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 11, 2026
++- The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience .
+ ### December 10, 2026
+ - You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .
+```
+
+### GitHub Copilot Plans change (2026-12-12) (2026-12-11 to 2026-12-12)
+- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
+- Receipt: changes/github-copilot-plans-2026-12-12.html (Markdown: changes/github-copilot-plans-2026-12-12.md)
+- Summary: On 2026-12-12, GitHub Copilot Plans added: "GPT-6.3 Astra".
+
+```diff
+--- a
++++ b
+@@ -101,4 +101,5 @@
+ GPT-6.2 Astra
+ GPT-6.2 Sol
++GPT-6.3 Astra
+ Grok 4.5
+ Grok 4.6
+@@ -192,4 +193,5 @@
+ GPT-6.2 Astra
+ GPT-6.2 Sol
++GPT-6.3 Astra
+ Grok 4.5
+ Grok 4.6
+```
+
+### Anthropic Terms change (2026-12-12) (2026-12-11 to 2026-12-12)
+- URL: https://www.anthropic.com/legal/consumer-terms
+- Receipt: changes/anthropic-terms-2026-12-12.html (Markdown: changes/anthropic-terms-2026-12-12.md)
+- Summary: On 2026-12-12, Anthropic Terms changed wording from "These Terms of Service (" Terms ") govern your use of Claude.ai, Claude Pro, and other pro" to "These Terms of Service (" Terms ") govern your use of Claude.ai, Claude Pro, and other pro".
+
+```diff
+--- a
++++ b
+@@ -14,5 +14,5 @@
+ See version history
+ Welcome to Anthropic! Before you access our services, please read these Terms of Service.
+-These Terms of Service (" Terms ") govern your use of Claude.ai, Claude Pro, and other products and services that we may offer for individuals, along with any associated apps, software, and websites (together, our " Services "). These Terms are a contract between you and Anthropic, PBC (and not our Providers), and they include our Acceptable Use Policy . By accessing our Services, you agree to these Terms.
++These Terms of Service (" Terms ") govern your use of Claude.ai, Claude Pro, and other products and services that we may offer for individuals, along with any associated apps, software, and websites (together, our " Services "). These Terms are a contract between you and Anthropic, PBC (" Anthropic ") (and not our Providers), and they include our Acceptable Use Policy . By accessing our Services, you agree to these Terms.
+ Please read our Privacy Policy , which describes how we collect and use personal information.
+ Please note: Our Commercial Terms of Service govern your use of any Anthropic API key, the Anthropic Console , or any other Anthropic offerings that reference the Commercial Terms of Service. For clarity, this does not include Claude.ai or Claude Pro use for individuals or entities.
+@@ -42,5 +42,5 @@
+ ### 4. Inputs, Outputs, Actions, and Materials.
+ Generally. You may be allowed to interact with our Services in a variety of formats (we call these " Inputs "). Our Services may generate responses (we call these " Outputs "), or enable the Services to take actions on your behalf, such as software manipulation, data processing, and system interactions (we call these "Actions" ), based on your Inputs. Inputs and Outputs collectively are " Materials ."
+-Rights and Responsibilities. You are responsible for all Inputs you submit to our Services and all Actions. By submitting Inputs to our Services, you represent and warrant that you have all rights, licenses, and permissions that are necessary for us to process the Inputs under our Terms and to provide the Services to you, including for example, to integrate with third-party services, to share Materials with others at your direction, and to take Actions. You also represent and warrant that your submitting Inputs to us, your sharing them with others, or directing Claude to take Actions will not violate our Terms, our Acceptable Use Policy , or any laws or regulations applicable to those Inputs or Actions. As between you and Anthropic, and to the extent permitted by applicable law, you retain any right, title, and interest that you have in the Inputs you submit. Subject to your compliance with our Terms, we assign to you all of our right, title, and interest-if any-in Outputs.
++Rights and Responsibilities. You are responsible for all Inputs you submit to our Services and all Actions. By submitting Inputs to our Services, you represent and warrant that you have all rights, licenses, and permissions that are necessary for us to process the Inputs under our Terms and to provide the Services to you, including for example, to integrate with third-party services, to share Materials with others at your direction, and to take Actions. You also represent and warrant that your submitting Inputs to us or directing Claude to take Actions will not violate our Terms, our Acceptable Use Policy , or any laws or regulations applicable to those Inputs or Actions. As between you and Anthropic, and to the extent permitted by applicable law, you retain any right, title, and interest that you have in the Inputs you submit. Subject to your compliance with our Terms, we assign to you all of our right, title, and interest-if any-in Outputs.
+ Reliance on Outputs and Actions. Artificial intelligence and large language models are frontier technologies that are still improving in accuracy, reliability and safety. When you use our Services, you acknowledge and agree:
+ - Outputs may not always be accurate and may contain material inaccuracies even if they appear accurate because of their level of detail or specificity.
+@@ -51,8 +51,9 @@
+ Our use of Materials. We may use Materials to provide, maintain, and improve the Services and to develop other products and services, including training our models, unless you opt out of training through your account settings. Even if you opt out, we will use Materials for model training when: (1) you provide Feedback to us regarding any Materials, or (2) your Materials are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance our safety research.
+ ### 5. Feedback
+-We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to a Input (" Feedback "). If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the related conversation as part of your Feedback. You have no obligation to give us Feedback, but if you do, you agree that we may use the Feedback however we choose without any obligation or other payment to you.
++We appreciate feedback, including ideas and suggestions for improvement or rating an Output in response to an Input (" Feedback "). If you rate an Output in response to an Input-for example, by using the thumbs up/thumbs down icon-we will store the related conversation as part of your Feedback. You have no obligation to give us Feedback, but if you do, you agree that we may use the Feedback however we choose without any obligation or other payment to you.
+ ### 6. Subscriptions, fees and payment.
+ Fees and billing. You may be required to pay us fees to access or use our Services or certain features of our Services. You are responsible for paying any applicable fees listed for the Services on the Model Pricing Page unless otherwise communicated to you by Anthropic in writing.
+ If you purchase access to our Services or features of our Services, you must provide complete and accurate billing information (" Payment Method "). You agree that we may charge the Payment Method for any applicable fees listed on our Services and any applicable tax. If the fees for these Services or features are specified to be recurring or based on usage, you agree that we may charge these fees and applicable taxes to the Payment Method on a periodic basis.
++If you purchase access to our Services through a distributor (e.g. an app store) ( "App Distributor" ), then you will make payment to the App Distributor, and the App Distributor's terms in relation to payment methods, billing, and refunds will apply instead of these Terms.
+ Except as expressly provided in these Terms or where required by law, all payments are non-refundable. Please check your order carefully before confirming it, and see below for additional information about recurring charges for our subscriptions.
+ Additional fees. We may increase fees for our Services. If we charge additional fees in connection with our Services, we will give you an opportunity to review and accept the additional fees before you are charged. Also, additional fees may apply for additional Services or features of the Services that we may make available. If you do not accept any such additional fees, we may discontinue your access to the Services or features.
+@@ -60,26 +61,30 @@
+ Subscriptions. To access Claude Pro and other subscription services we may make available to individuals, you must sign up for a subscription with us (a " Subscription "), first by creating an Account, and then following the subscription procedure on our Services. When you sign up for a Subscription, you agree to these Terms.
+ - Subscription content, features, and services. The content, features, and other services provided as part of your Subscription, and the duration of your Subscription, will be described in the order process. We may change the content, features, and other services from time to time, and we do not guarantee that any particular piece of content, feature, or other service will always be available through the Services.
+-- Subscription term and automatic renewal. If you sign up for a paid Subscription, we will automatically charge your Payment Method on each agreed-upon periodic renewal date until you cancel. If your Subscription has a minimum term (the "Initial Term"), we will let you know during the order process. Your Subscription will last for the Initial Term and will automatically renew, and your Payment Method will be charged, at the end of the Initial Term for an additional term equal in duration to the Initial Term and will continue to renew and incur charges for additional terms equal in duration to the Initial Term (each such additional term, a " Renewal Term ") until you cancel.
+-- Subscription cancellation. You may cancel your Subscription for any reason by using a method we may provide to you through our products-for example, for Claude Pro, in your customer portal-or by notifying us at support@anthropic.com . To avoid renewal and charges for the next Renewal Term, cancel your subscription at least 24 hours before the last day of the Initial Term or any Renewal Term. For example, if you subscribe on January 25th for a Subscription with a one-month Initial Term, you must cancel the Subscription per the instructions by February 23rd (24 hours before February 24th) to avoid renewal and charges for the next Renewal Term. In the event of a cancellation, your fees will not be refunded, but your access to the Services will continue through the end of the Initial Term or any Renewal Term for which you previously paid fees.
++- Subscription term and automatic renewal. If you sign up for a paid Subscription, we or the App Distributor will automatically charge your Payment Method on each agreed-upon periodic renewal date until you cancel. If your Subscription has a minimum term (the " Initial Term "), we will let you know during the order process. Your Subscription will last for the Initial Term and will automatically renew, and your Payment Method will be charged, at the end of the Initial Term for an additional term equal in duration to the Initial Term and will continue to renew and incur charges for additional terms equal in duration to the Initial Term (each such additional term, a " Renewal Term ") until you cancel.
++- Subscription cancellation. If you subscribed via our website, you may cancel your Subscription for any reason by using a method we may provide to you through our products-for example, for Claude Pro, in your customer portal-or by notifying us at support@anthropic.com . If you subscribed via an app, you'll need to cancel via the App Distributor according to the App Distributor's terms. Learn more here . To avoid renewal and charges for the next Renewal Term, cancel your subscription at least 24 hours before the last day of the Initial Term or any Renewal Term. For example, if you subscribe on January 25th for a Subscription with a one-month Initial Term, you must cancel the Subscription per the instructions by February 23rd (24 hours before February 24th) to avoid renewal and charges for the next Renewal Term. In the event of a cancellation, your fees will not be refunded, but your access to the Services will continue through the end of the Initial Term or any Renewal Term for which you previously paid fees.
++- Additional cancellation rights. If you are a resident of Brazil, Mexico, South Korea, or Taiwan, you have a legal right to change your mind and cancel the Subscription within 7 days of entering into the Subscription without giving a reason.
++- To exercise the right to cancel in the 7-day cancellation period, you must inform us of your decision to cancel the Subscription by making a clear statement to us of such decision before the cancellation period has expired. The easiest way to do this is by cancelling your subscription in the customer portal, or you may contact us at support@anthropic.com. You may also use the model cancellation form in Appendix 1 of these Terms, but it is not obligatory. For further details on how to cancel, please see support.anthropic.com. We will acknowledge your cancellation, e.g., through our online customer portal or console.
++- If you cancel the Subscription under Section 6(4)(a), we will reimburse you all payments received from you for the cancelled Subscription. We will make the reimbursement without undue delay, and not later than 14 days after the day on which we are informed about your decision to cancel the Subscription. We will make the reimbursement using the same means of payment as you used for the initial transaction; you will not incur any fees as a result of the reimbursement.
++- If you would like to use the Services during the 7-day cancellation period, you may do so. If you have used the Services during the 7-day cancellation period, and wish to cancel the Subscription, you can still do so by following the process in Section (4)(a) above, but we may retain an amount which is in proportion to what has been provided until you have communicated us your withdrawal from these Terms, in comparison with the full coverage of the Subscription.
++- The 7-day cancellation period will not reset if you change subscription tiers or cancel and then resubscribe, as you have already had an opportunity to test the Services.
+ - Subscription fees. You will pay the fees, either to us or to the App Distributor, for the Initial Term and each subsequent Renewal Term up front, at the start of that Initial Term or Renewal Term, as applicable. We have the right to make changes to the fees applicable to your Subscription from time to time, although we will not make any change to the fees applicable to your Subscription during the current Initial Term or Renewal Term, as applicable. If these changes result in an increase in the fees payable by you, we will inform you at least 30 days in advance of the change. You agree to the increase in fees payable by you unless you cancel the Subscription, as described in the paragraph (Subscription cancellation) immediately above, before the Renewal Term to which the increase in fees will apply.
+ ### 7. Third-party services and links
+-Our Services may use or be used in connection with third-party content ( "Third-Party Content" ), services, or integrations. We do not control or accept responsibility for any loss or damage that may arise from your use of any Third-Party Content, services, and integrations, for which we make no representations or warranties. Your use of any Third-Party Content, services, and integrations is at your own risk and subject to any terms, conditions, or policies (including privacy policies) applicable to such third-party content, services, and integrations.
++Our Services may use or be used in connection with third-party content (" Third-Party Content "), services, or integrations. We do not control or accept responsibility for any loss or damage that may arise from your use of any Third-Party Content, services, and integrations, for which we make no representations or warranties. Your use of any Third-Party Content, services, and integrations is at your own risk and subject to any terms, conditions, or policies (including privacy policies) applicable to such third-party content, services, and integrations.
+ ### 8. Content Moderation
+ Third-Party Content is the responsibility of the person or entity that provides it to our Services. Anthropic is under no obligation to host or serve Third-Party Content. Third-Party Content may appear in Inputs or Outputs and become part of Materials. If you see any Third-Party Content you believe does not comply with these Terms, including by violating the Acceptable Use Policy or the law, you can report it to us.
+ If we become aware that any Third-Party Content (1) infringes another's copyright or any other intellectual property or related or neighboring right, (2) is in breach of these Terms or our Acceptable Use Policy, or (3) may cause harm to Anthropic, our users, or third parties, we reserve the right to remove or take down some or all of such Third-Party Content using, where appropriate, algorithmic and human review.
+ You can learn more about our monitoring and enforcement, including how to appeal an account suspension or termination, in our T&S Support Center .
+-If you posted the Third-Party Content or own it, we will use reasonable efforts to notify you with the reason for our action unless we reasonably believe that to do so: (a) would breach the law or the direction of a legal enforcement authority or would otherwise risk legal liability for Anthropic; (b) would compromise an investigation or the integrity or operation of the Services; or (c) would cause harm to any user, other third party, or Anthropic. You can appeal a takedown of Third-Party Content by responding to the notice you receive from us.
+ ### 9. Software
+-We may offer manual or automatic updates to our software including our apps ("Anthropic Software"), without advance notice to you. Anthropic Software may include open source software. In the event of any conflict between these Terms and any other Anthropic or third-party terms applicable to any portion of Anthropic Software, such as open-source license terms, such other terms will control as to that portion of the Anthropic Software and to the extent of the conflict.
++We may offer manual or automatic updates to our software including our apps (" Anthropic Software "), without advance notice to you. Anthropic Software may include open source software. In the event of any conflict between these Terms and any other Anthropic or third-party terms applicable to any portion of Anthropic Software, such as open-source license terms, such other terms will control as to that portion of the Anthropic Software and to the extent of the conflict.
+ ### 10. Ownership of the Services
+ The Services are owned, operated, and provided by us and our affiliates, licensors, distributors, and service providers (collectively " Providers "). We and our Providers retain all of our respective rights, title, and interest, including intellectual property rights, in and to the Services. Other than the rights of access and use expressly granted in our Terms, our Terms do not grant you any right, title, or interest in or to our Services.
+ ### 11. Disclaimer of warranties, limitations of liability, and indemnity
+ Our team works hard to provide great services, and we're continuously working on improvements. However, there are certain aspects we can't guarantee. We are using ALL CAPS to explain this, to make sure that you see it.
+-YOUR USE OF THE SERVICES, MATERIALS, AND ACTIONS IS SOLELY AT YOUR OWN RISK. THE SERVICES, OUTPUTS, AND ACTIONS ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS AND, TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, ARE PROVIDED WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY. WE AND OUR PROVIDERS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, TITLE, MERCHANTABILITY, MERCHANTABLE QUALITY, ACCURACY, AVAILABILITY, RELIABILITY, SECURITY, PRIVACY, COMPATIBILITY, NON-INFRINGEMENT, AND ANY WARRANTY IMPLIED BY COURSE OF DEALING, COURSE OF PERFORMANCE, OR TRADE USAGE.
+-TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, IN NO EVENT WILL WE, OUR PROVIDERS, OR OUR OR THEIR RESPECTIVE AFFILIATES, INVESTORS, DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, SUCCESSORS OR ASSIGNS (COLLECTIVELY, THE "ANTHROPIC PARTIES"), BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR OTHER DAMAGES ARISING OUT OF OR IN ANY WAY RELATED TO THE SERVICES, THE MATERIALS, OR THESE TERMS, WHETHER BASED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR OTHER THEORY, EVEN IF ANY ANTHROPIC PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF DAMAGES, AND EVEN IF THE DAMAGES ARE FORESEEABLE.
+-TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, THE ANTHROPIC PARTIES' TOTAL AGGREGATE LIABILITY TO YOU FOR ALL DAMAGES, LOSSES AND CAUSES OF ACTION ARISING OUT OF OR IN ANY WAY RELATED TO THE SERVICES, THE MATERIALS, OR THESE TERMS, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO US FOR ACCESS TO OR USE OF THE SERVICES (IF ANY) IN THE SIX MONTHS PRECEDING THE DATE SUCH DAMAGES, LOSSES, AND CAUSES OF ACTION FIRST AROSE, AND $100. THE FOREGOING LIMITATIONS ARE ESSENTIAL TO THESE TERMS, AND WE WOULD NOT OFFER THE SERVICES TO YOU UNDER THESE TERMS WITHOUT THESE LIMITATIONS.
++YOUR USE OF THE SERVICES, MATERIALS, AND ACTIONS IS SOLELY AT YOUR OWN RISK. THE SERVICES, OUTPUTS, AND ACTIONS ARE PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS AND, TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, ARE PROVIDED WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY. WE AND OUR PROVIDERS EXPRESSLY DISCLAIM ANY AND ALL WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, TITLE, MERCHANTABILITY, ACCURACY, AVAILABILITY, RELIABILITY, SECURITY, PRIVACY, COMPATIBILITY, NON-INFRINGEMENT, AND ANY WARRANTY IMPLIED BY COURSE OF DEALING, COURSE OF PERFORMANCE, OR TRADE USAGE.
++TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, IN NO EVENT WILL WE, OUR PROVIDERS, OR OUR OR THEIR RESPECTIVE AFFILIATES, INVESTORS, DIRECTORS, OFFICERS, EMPLOYEES, AGENTS, SUCCESSORS OR ASSIGNS (COLLECTIVELY, THE "ANTHROPIC PARTIES"), BE LIABLE FOR ANY DIRECT, INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR OTHER DAMAGES ARISING OUT OF OR IN ANY WAY RELATED TO THE SERVICES, THE MATERIALS, THE ACTIONS, OR THESE TERMS, WHETHER BASED IN CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR OTHER THEORY, EVEN IF ANY ANTHROPIC PARTIES HAVE BEEN ADVISED OF THE POSSIBILITY OF DAMAGES, AND EVEN IF THE DAMAGES ARE FORESEEABLE.
++TO THE FULLEST EXTENT PERMISSIBLE UNDER APPLICABLE LAW, THE ANTHROPIC PARTIES' TOTAL AGGREGATE LIABILITY TO YOU FOR ALL DAMAGES, LOSSES AND CAUSES OF ACTION ARISING OUT OF OR IN ANY WAY RELATED TO THE SERVICES, THE MATERIALS, THE ACTIONS, OR THESE TERMS, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, WILL NOT EXCEED THE GREATER OF THE AMOUNT YOU PAID TO US FOR ACCESS TO OR USE OF THE SERVICES (IF ANY) IN THE SIX MONTHS PRECEDING THE DATE SUCH DAMAGES, LOSSES, AND CAUSES OF ACTION FIRST AROSE, AND $100. THE FOREGOING LIMITATIONS ARE ESSENTIAL TO THESE TERMS, AND WE WOULD NOT OFFER THE SERVICES TO YOU UNDER THESE TERMS WITHOUT THESE LIMITATIONS.
+ YOU AGREE TO INDEMNIFY AND HOLD HARMLESS THE ANTHROPIC PARTIES FROM AND AGAINST ANY AND ALL LIABILITIES, CLAIMS, DAMAGES, EXPENSES (INCLUDING REASONABLE ATTORNEYS' FEES AND COSTS), AND OTHER LOSSES ARISING OUT OF OR RELATED TO YOUR BREACH OR ALLEGED BREACH OF THESE TERMS; YOUR ACCESS TO, USE OF, OR ALLEGED USE OF THE SERVICES, THE MATERIALS, OR THE ACTIONS; YOUR FEEDBACK; ANY PRODUCTS OR SERVICES THAT YOU DEVELOP, OFFER, OR OTHERWISE MAKE AVAILABLE USING OR OTHERWISE IN CONNECTION WITH THE SERVICES; YOUR VIOLATION OF APPLICABLE LAW OR ANY THIRD-PARTY RIGHT; AND ANY ACTUAL OR ALLEGED FRAUD, INTENTIONAL MISCONDUCT, GROSS NEGLIGENCE, OR CRIMINAL ACTS COMMITTED BY YOU OR YOUR EMPLOYEES OR AGENTS. WE RESERVE THE RIGHT TO ENGAGE SEPARATE COUNSEL AND PARTICIPATE IN OR ASSUME THE EXCLUSIVE DEFENSE AND CONTROL OF ANY MATTER OTHERWISE SUBJECT TO INDEMNIFICATION BY YOU HEREUNDER, IN WHICH CASE YOU AGREE TO COOPERATE WITH US AND SUCH SEPARATE COUNSEL AS WE REASONABLY REQUEST.
+-THE LAWS OF SOME JURISDICTIONS DO NOT ALLOW THE DISCLAIMER OF CERTAIN IMPLIED WARRANTIES OR CONDITIONS OR CERTAIN TYPES OF DAMAGES, SO SOME OR ALL OF THE DISCLAIMERS AND LIMITATIONS OF LIABILITY IN THESE TERMS MAY NOT APPLY TO YOU.
+-OUR PROVIDERS ARE INTENDED THIRD PARTY BENEFICIARIES OF THE WARRANTY AND CONDITION DISCLAIMERS AND LIMITATIONS OF LIABILITY CONTAINED IN THIS SECTION 10.
++THE LAWS OF SOME JURISDICTIONS DO NOT ALLOW THE DISCLAIMER OF IMPLIED WARRANTIES OR CERTAIN TYPES OF DAMAGES, SO SOME OR ALL OF THE DISCLAIMERS AND LIMITATIONS OF LIABILITY IN THESE TERMS MAY NOT APPLY TO YOU.
++OUR PROVIDERS ARE INTENDED THIRD PARTY BENEFICIARIES OF THE WARRANTY DISCLAIMERS AND LIMITATIONS OF LIABILITY CONTAINED IN THIS SECTION 11.
+ ### 12. General terms
+ Changes to the Services. Our Services are novel and will change. We may sometimes add or remove features, increase or decrease capacity limits, offer new Services, or stop offering certain Services.
+@@ -88,5 +93,5 @@
+ Supplemental terms. We may offer Services or features that we believe require service-specific terms or guidelines. When using our Services, you agree to comply with any applicable guidelines, rules, or supplemental terms that may be posted on the Services from time to time ("Supplemental Terms"). If these Terms conflict with Supplemental Terms, the Supplemental Terms will govern for the applicable Service.
+ Entire agreement. These Terms and any other terms expressly incorporated by reference form the entire agreement between you and us regarding the subject matter of our Terms.
+-Termination. You may stop accessing the Services at any time. We may suspend or terminate your access to the Services (including any Subscriptions) at any time without notice to you if we believe that you have breached these Terms, or if we must do so in order to comply with law. If we terminate your access to the Services due to a violation of these Terms and you have a Subscription, you will not be entitled to any refund. In addition, if you have a Subscription, we may terminate the Subscription at any time for any other reason. If we exercise this right, we will refund you, on a pro rata basis, the fees you paid for the remaining portion of your Subscription after termination.
++Termination. You may stop accessing the Services at any time. We may suspend or terminate your access to the Services (including any Subscriptions) at any time without notice to you if we believe that you have breached these Terms, or if we must do so in order to comply with law. If we terminate your access to the Services due to a violation of these Terms and you have a Subscription, you will not be entitled to any refund. In addition, if you have a Subscription, we may terminate the Subscription at any time for any other reason. If we exercise this right and you purchased the subscription via our website, we will refund you, on a pro rata basis, the fees you paid for the remaining portion of your Subscription after termination. Any refunds for Subscriptions purchased via an App Distributor are subject to the App Distributor's terms and not these terms.
+ We may also terminate your Account if you have been inactive for over a year and you do not have a paid Account. If we terminate your Account due to inactivity, we will provide you with notice before doing so.
+ Upon termination of these Terms, a Subscription, or your access to the Services, we may at our option delete any Materials or other data associated with your Account. Sections 6 (with respect to fees outstanding as of such expiration or termination) and 9 - 12 will survive any expiration or termination of our Terms or a Subscription.
+@@ -96,7 +101,7 @@
+ Use of our brand. You may not, without our prior written permission, use our name, logos, or other trademarks in connection with products or services other than the Services, or in any other way that implies our affiliation, endorsement, or sponsorship. To seek permission, please email us at marketing@anthropic.com.
+ Export Controls. You may not export or provide access to the Services into any U.S. embargoed countries or to anyone on (i) the U.S. Treasury Department's list of Specially Designated Nationals, (ii) any other restricted party lists identified by the Office of Foreign Asset Control, (iii) the U.S. Department of Commerce Denied Persons List or Entity List, or (iv) any other restricted party lists. You represent and warrant that you and anyone accessing or using the Services on your behalf, or using your Account credentials, are not such persons or entities and are not located in any such country.
+-Legal Compliance. We may comply with governmental, court, and law enforcement requests or requirements relating to provision or use of the Services, or to information provided to or collected under our Terms. We reserve the right, at our sole discretion, to report information from or about you, including but not limited to Inputs or Outputs, to law enforcement.
++Legal Compliance. We may comply with governmental, court, and law enforcement requests or requirements relating to provision or use of the Services, or to information provided to or collected under our Terms. We reserve the right, at our sole discretion, to report information from or about you, including but not limited to Inputs, Outputs, or Actions to law enforcement.
+```
+
 ### Stripe API Upgrades change (2026-12-11) (2026-12-08 to 2026-12-11)
 - URL: https://docs.stripe.com/upgrades
 - Receipt: changes/stripe-upgrades-2026-12-11.html (Markdown: changes/stripe-upgrades-2026-12-11.md)
@@ -299,328 +651,6 @@
 +Dec 15, 2026 | The self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard are no longer available.
  ## Past deprecations
  Shutdown date | Affected model or feature | Listed replacement | Notice date
-```
-
-### Anthropic Release Notes change (2026-12-11) (2026-12-10 to 2026-12-11)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-11.html (Markdown: changes/anthropic-release-notes-2026-12-11.md)
-- Summary: On 2026-12-11, Anthropic Release Notes changed wording from "Security posture is out of beta for Claude Enterprise organizations. See Security posture " to "December 10, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,7 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 10, 2026
-+- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .
-+- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests' prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.
- ### December 9, 2026
- - We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .
-@@ -20,5 +23,5 @@
- - We've launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {"type": "enabled"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.
- - API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account's org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI .
--- Security posture is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
-+- Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API .
- - You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent's running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.
- - We've added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.
-```
-
-### GitHub Copilot Plans change (2026-12-11) (2026-12-02 to 2026-12-11)
-- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
-- Receipt: changes/github-copilot-plans-2026-12-11.html (Markdown: changes/github-copilot-plans-2026-12-11.md)
-- Summary: On 2026-12-11, GitHub Copilot Plans changed wording from "Users on paid plans have access to Copilot in the cloud, subject to applicable organizatio" to "Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another ta".
-
-```diff
---- a
-+++ b
-@@ -3,4 +3,5 @@
- Discover the plans available for Copilot.
- Copy markdown
-+Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another tab Ask Copilot (opens in new tab) Open directly in Copilot Chat
- ## In this article
- ## GitHub Copilot plans
-@@ -51,5 +52,5 @@
- - Copilot Free plans are only available to individual developers who don't have access to Copilot through an organization or enterprise.
- - Verified teachers and maintainers of popular open source projects may be eligible for free access to Copilot Pro.
--- Users on paid plans have access to Copilot in the cloud, subject to applicable organization and enterprise policies. Copilot Free users can continue to use Copilot Chat on GitHub.com and GitHub Mobile, and can upgrade to a paid plan to access Copilot in the cloud.
-+- Copilot in the cloud is available on all plans, including Copilot Free, subject to applicable organization and enterprise policies.
- ### GitHub AI Credits allowance by plan
- The following table shows what's included with each paid plan.
-```
-
-### Anthropic Pricing change (2026-12-11) (2026-12-01 to 2026-12-11)
-- URL: https://www.anthropic.com/pricing
-- Receipt: changes/anthropic-pricing-2026-12-11.html (Markdown: changes/anthropic-pricing-2026-12-11.md)
-- Summary: On 2026-12-11, Anthropic Pricing changed wording from "Claude Code and Claude Cowork" to "Claude Duet§".
-
-```diff
---- a
-+++ b
-@@ -24,4 +24,5 @@
- - Claude Data, plus Sheets and Whiteboards (beta)
- - Claude Code
-+- Claude Duet§
- - Claude Science
- - Projects
-@@ -50,4 +51,5 @@
- * Usage limits apply.How fast you reach a limit depends on the model you use, how long your chats are, and how large your files are.
- ‡No 5-hour limit for verified accounts .
-+§Claude Duet availability depends on your billing country.
- Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
- Price and plans are subject to change at Anthropic's discretion.
-@@ -119,4 +121,9 @@
- Yes
- Yes
-+New Claude Duet More information
-+No
-+Yes
-+Yes
-+Yes
- Claude for Google Workspace (beta)
- No
-@@ -353,5 +360,5 @@
- $100
- Per seat / month if billed annually. $125 if billed monthly.
--- Claude Code and Claude Cowork
-+- Claude Code and Claude Duet§
- - Claude Design, Slides, and Docs
- - Claude Data, plus Motion, Sheets, and Whiteboards (beta)
-@@ -367,5 +374,5 @@
- - Up to $500 per month in pooled API credits†
- ### Enterprise
--For large businesses operating at scale
-+For teams of 20+ with security or compliance needs
- Get Enterprise plan Chat about your plan
- Seat price + usage at API rates
-@@ -382,4 +389,6 @@
- - HIPAA-ready offering available
- - Claude Security (beta)
-+- Claude Duet (private beta, on request)§
-+§Claude Duet availability depends on your billing country.
- Usage limits apply. Prices shown don't include applicable tax. Price and plans are subject to change at Anthropic's discretion.
- Usage limits apply. Price and plans are subject to change at Anthropic's discretion.
-@@ -446,4 +455,6 @@
- Yes
- Yes
-+New Claude Duet More information
-+Yes | Private beta | Private beta
- Claude for Google Workspace (beta)
- Yes
-@@ -889,7 +900,9 @@
- Max and Ultra are built for people who work with Claude throughout the day and want longer, uninterrupted sessions. You get everything in Pro, plus more usage. Max gives you 5x the usage of Pro, every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . Both plans include Fable, our top model, for up to half your weekly limit, and a monthly API credit to build on the Claude Platform: $100 on Max, $200 on Ultra. Both plans are billed monthly. See the cards above for current pricing.
- What are the usage limits on each plan, and what happens when I hit them?
--Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, and Claude Code all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .
-+Every plan has usage limits . Most accounts have a limit that resets on a rolling five-hour session window, and paid plans add weekly limits on top. Your activity across Claude on web, desktop, mobile, Claude Code, and Claude Duet all draws from the same pool. How much you can do depends on the length and complexity of your conversations, the model you choose, and the features you use, so there's no fixed message count. Free covers everyday questions. Pro gives you at least 5x more usage per 5-hour session than Free. Max gives you 5x the usage of Pro every 5 hours and every week. Ultra gives you 10x the weekly usage of Pro, with no 5-hour limit for verified accounts . On Team plans, Standard seats give more than Pro and Premium seats give 5x more than Standard. To manage capacity and make sure all users have fair access, we may limit your usage in other ways, such as weekly and monthly caps or model and feature usage, at our discretion. When you reach a limit, you can wait for it to reset, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can see where you stand anytime in Settings > Usage .
- Is Claude Code included in my plan?
- Claude Code is included in all paid plans. It shares the same usage limits as the rest of your plan, so your work in the terminal and your chats draw from one pool. For heavy coding sessions, you can also switch to pay-as-you-go API credits through a Console account .
-+Is Claude Duet included in my plan?
-+Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.
- How much does the Claude Enterprise plan cost?
- The Claude Enterprise plan is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or contact sales for a tailored quote.
-```
-
-### Railway Pricing change (2026-12-10) (2026-12-08 to 2026-12-10)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-12-10.html (Markdown: changes/railway-pricing-2026-12-10.md)
-- Summary: On 2026-12-10, Railway Pricing changed wording from "Commonly Asked Questions" to "Introducing Railway Websites: free static hosting on Railway CDN.".
-
-```diff
---- a
-+++ b
-@@ -1,3 +1,5 @@
- Pricing | Railway
-+Introducing Railway Websites: free static hosting on Railway CDN.
-+Learn more →
- # Pay only for what your app uses, by the second
- ## Say goodbye to overprovisioning and optimizing box sizes. Railway only charges you for what your app uses .
-@@ -8,4 +10,6 @@
- -
- $5 of monthly usage credits, services wake on request
-+-
-+Always-on static websites on Railway CDN
- -
- Postgres, Redis, MySQL, MongoDB, and more
-@@ -116,4 +120,34 @@
- $0.05 per GB
- for sandboxes
-+## Commonly Asked Questions
-+Which plan is right for me?
-+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
-+What does the Free plan include?
-+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+Do services on the Free plan sleep or spin down?
-+Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
-+How does the trial work?
-+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
-+How does the Hobby plan included usage work?
-+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
-+Does included usage on Hobby accumulate?
-+Included usage is reset at the end of every billing cycle and does not accumulate over time.
-+How are Railway Websites billed?
-+Static Websites and global edge bandwidth across 28 Railway CDN locations are free on every plan, with zero running containers and no sleeping on Free. Dynamic Websites (SSR apps like Next.js, Astro, SvelteKit, or TanStack Start) run behind Railway CDN and bill at standard per-second container rates for CPU, RAM, and origin egress, drawing from the same included plan credits.
-+How are sandboxes billed?
-+Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
-+How can I get a receipt?
-+When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
-+How to add company details on my invoice?
-+Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
-+What payment methods are accepted?
-+Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
-+Can I try Railway without a credit card?
-+Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
-+Can I upgrade or downgrade at any time?
-+You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes. A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
-+What happens when I cancel my subscription?
-+When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
-+For more information, check out the docs. .
- ## Compare features
- Free
-@@ -287,4 +321,34 @@
- Unlimited
- Unlimited
-+Websites & CDN
-+Static Websites
-+Free
-+Free
-+Free
-+Free
-+Dynamic Websites (SSR)
-+Usage-based
-+Usage-based
-+Usage-based
-+Usage-based
-+Global edge bandwidth (28 PoPs)
-+Free
-+Free
-+Free
-+Free
-+Static file / release limit
-+25 MiB / 1 GiB
-+25 MiB / 1 GiB
-+25 MiB / 1 GiB
-+25 MiB / 1 GiB
-+Routing config (vercel.json, _redirects, _headers)
-+Up to 2,048 rules
-+Up to 2,048 rules
-+Up to 2,048 rules
-+Up to 2,048 rules
-+Edge rules per workspace
-```
-
-### Turso Pricing change (2026-12-10) (2026-11-26 to 2026-12-10)
-- URL: https://turso.tech/pricing
-- Receipt: changes/turso-pricing-2026-12-10.html (Markdown: changes/turso-pricing-2026-12-10.md)
-- Summary: On 2026-12-10, Turso Pricing changed wording from "Turso is joining Supabase to give every agent its own database Read the news →" to "Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv".
-
-```diff
---- a
-+++ b
-@@ -1,4 +1,4 @@
- Turso Database Pricing
--Turso is joining Supabase to give every agent its own database Read the news →
-+Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Service. Read the terms →
- # Generous pricing for every stage .
- Start free, no credit card required. The same architecture carries you from your first prototype to your ten-millionth customer. When a database is as lightweight as a file, creating one costs almost nothing.
-```
-
-### Together AI Pricing change (2026-12-10) (2026-12-03 to 2026-12-10)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-10.html (Markdown: changes/together-pricing-2026-12-10.md)
-- Summary: On 2026-12-10, Together AI Pricing removed: "Tev1 4B Experimental".
-
-```diff
---- a
-+++ b
-@@ -36,8 +36,8 @@
- output
- GLM-5.3
--$1.40
--$0.26
--(cached)
--$4.40
-+$1.26
-+$0.234
-+(cached)
-+$3.96
- DeepSeek V4.1 Flash 1017
- $0.30
-@@ -108,12 +108,4 @@
- (cached)
- $0.60
--Tev1 4B Experimental
--$0.042
--$0.00
--DeepSeek V4 Pro 0813
--$1.32
--$0.13
--(cached)
--$3.96
- Qwen3.7-Max
- $2.50
-@@ -147,7 +139,4 @@
- (cached)
- $1.20
--gpt-oss-120B
--$0.15
--$0.60
- Qwen3.5 9B
- $0.17
-```
-
-### Mistral AI Pricing change (2026-12-10) (2026-12-05 to 2026-12-10)
-- URL: https://mistral.ai/pricing
-- Receipt: changes/mistral-pricing-2026-12-10.html (Markdown: changes/mistral-pricing-2026-12-10.md)
-- Summary: On 2026-12-10, Mistral AI Pricing changed wording from "Education plan" to "Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and speci".
-
-```diff
---- a
-+++ b
-@@ -24,5 +24,4 @@
- Popular
- Pro
--Education plan
- Full access to Vibe for all-day coding and long-running tasks.
- $14.99
-@@ -31,6 +30,4 @@
- Including taxes
- Subject to fair usage limits and Mistral's Terms of Service .
--Valid for a maximum of 12 months for verified students at accredited higher institutions and if you haven't used Vibe (or Le Chat) before. Price not inclusive of taxes.
--I'm a student
- -
- More access and usage.
-@@ -45,16 +42,4 @@
- -
- Better image generation and editing.
---
--Chat and email support.
---
--More access and usage.
---
--More messages and web searches.
---
--Get more complex tasks done.
---
--All-day coding in the CLI, IDE, or on web.
---
--More image generations.
- -
- Chat and email support.
-@@ -96,4 +81,7 @@
- White label.
- Contact Sales
-+## API Pricing
-+Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
-+View API pricing
- Free
- Start Free
-@@ -211,6 +199,4 @@
- Can I self-host Mistral's models?
- Yes, you can self-host our models anywhere. Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and production use.
--Are there discounts for students?
--Verified students can get Mistral Pro for $5.99 / month (normally $14.99).
- Do you offer enterprise solutions and support?
- Yes, the Mistral Enterprise plan includes custom SLAs, dedicated support, and private deployments. Contact us for more details.
 ```
 
 

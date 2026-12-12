@@ -4,7 +4,56 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-11T15:55:01+00:00</updated>
+  <updated>2026-12-12T06:19:38+00:00</updated>
+  <entry>
+    <title>Railway Pricing change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, Railway Pricing changed wording from &quot;Sandboxes &amp; VMs&quot; to &quot;VMs: sandboxes, cloud agents and Express&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Together AI Pricing change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, Together AI Pricing added: &quot;$0.053 + ( varies )&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Deprecations change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, OpenAI Deprecations added: &quot;Save the job and file IDs together so you know which files each job used or produced.&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Models Docs change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, OpenAI Models Docs changed wording from &quot;If you&#x27;re not sure where to start, use GPT-6.2 Astra , our flagship model for complex reas&quot; to &quot;If you&#x27;re not sure where to start, use GPT-6.3 Astra , our flagship model for complex reas&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, Anthropic Release Notes added: &quot;December 11, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot Plans change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, GitHub Copilot Plans added: &quot;GPT-6.3 Astra&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Terms change (2026-12-12)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-12.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-12.html</id>
+    <updated>2026-12-12T06:19:38+00:00</updated>
+    <summary>On 2026-12-12, Anthropic Terms changed wording from &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot; to &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot;.</summary>
+  </entry>
   <entry>
     <title>Stripe API Upgrades change (2026-12-11)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-11.html"/>
@@ -95,54 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html</id>
     <updated>2026-12-10T03:54:39+00:00</updated>
     <summary>On 2026-12-10, Turso Pricing changed wording from &quot;Turso is joining Supabase to give every agent its own database Read the news →&quot; to &quot;Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Together AI Pricing removed: &quot;Tev1 4B Experimental&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Mistral AI Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Mistral AI Pricing changed wording from &quot;Education plan&quot; to &quot;Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and speci&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Anthropic Release Notes added: &quot;December 9, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Render Pricing changed wording from &quot;Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 200 connections | 256mb&quot; to &quot;Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 250 connections | 256mb&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Linear Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Linear Pricing changed wording from &quot;Not included&quot; to &quot;Not included&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Vercel Limits changed wording from &quot;Vercel Workflows limits the size and throughput of each workflow run, including events and&quot; to &quot;Vercel Workflows limits the size and throughput of each workflow run, including events per&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing change (2026-12-08)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-08.html</id>
-    <updated>2026-12-08T23:53:16+00:00</updated>
-    <summary>On 2026-12-08, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Commonly Asked Questions&quot;.</summary>
   </entry>
 </feed>
