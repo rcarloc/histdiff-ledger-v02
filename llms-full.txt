@@ -4,6 +4,73 @@
 
 ## Fresh detected changes
 
+### OpenAI Deprecations change (2026-12-13) (2026-12-12 to 2026-12-13)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-13.html (Markdown: changes/openai-deprecations-2026-12-13.md)
+- Summary: On 2026-12-13, OpenAI Deprecations changed wording from "In Upcoming deprecations , look for your model ID in the Affected model column. For a fine" to "In Upcoming deprecations and Past deprecations , look for the exact model ID from your req".
+
+```diff
+--- a
++++ b
+@@ -9,5 +9,5 @@
+ - Deprecated. OpenAI has announced the model's retirement. You can still use it until its shutdown date.
+ - Shutdown. The model no longer accepts requests through the standard API.
+-In Upcoming deprecations , look for your model ID in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row.
++In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI .
+ For deprecation notice periods and help migrating to a replacement model, see the deprecation policy and migration guidance below.
+ See feature and endpoint deprecations for other upcoming API shutdowns.
+@@ -23,8 +23,8 @@
+ Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
+ Jan 6, 2027 | gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 , gpt-4o-mini-tts-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
+-Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026
+-Jan 14, 2027 | GPT-4o mini ( gpt-4o-mini-2024-07-18 ) | Deprecated | gpt-6-luna | Oct 14, 2026
+-Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026
+-Jan 14, 2027 | GPT-4.1 mini ( gpt-4.1-mini-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026
++Jan 14, 2027 | gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20 | Deprecated | gpt-6-luna | Oct 14, 2026
++Jan 14, 2027 | gpt-4o-mini , gpt-4o-mini-2024-07-18 | Deprecated | gpt-6-luna | Oct 14, 2026
++Jan 14, 2027 | gpt-4.1 , gpt-4.1-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026
++Jan 14, 2027 | gpt-4.1-mini , gpt-4.1-mini-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026
+ Jan 20, 2027 | gpt-realtime , gpt-realtime-2025-08-28 | Deprecated | gpt-realtime-2.1 | Jul 20, 2026
+ Jan 20, 2027 | gpt-audio , gpt-audio-2025-08-28 | Deprecated | gpt-audio-1.5 | Jul 20, 2026
+@@ -63,9 +63,11 @@
+ ## Best practices
+ - Check the documentation regularly for model deprecation updates.
+-- To monitor model shutdowns programmatically , call the List models endpoint ( GET /v1/models ) and check each model's optional shutdown_date field. The field is also available from the Retrieve a model endpoint .
++- In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn't announced a shutdown date.
+ ## Migration guidance
++Check which parameters and tools the recommended replacement supports.
++- For gpt-6.2-sol , check the API and model parameters .
++- For gpt-6.1-terra or gpt-6-luna , follow the migration quickstart .
+ - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.
+-- See the GPT-6 migration guide .
+-- Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.
++Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.
+ ## Update to OpenAI's self-serve fine-tuning
+ On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
+```
+
+### Vercel Pricing change (2026-12-13) (2026-12-04 to 2026-12-13)
+- URL: https://vercel.com/pricing
+- Receipt: changes/vercel-pricing-2026-12-13.html (Markdown: changes/vercel-pricing-2026-12-13.md)
+- Summary: On 2026-12-13, Vercel Pricing changed wording from "100K / month included" to "50K / month included".
+
+```diff
+--- a
++++ b
+@@ -174,9 +174,9 @@
+ Global Config
+ Global Config Reads
+-100K / month included
++50K / month included
+ $3 per 1M reads
+ Custom
+ Global Config Writes
+-100 writes / month included
++250 writes / month included
+ $1 per 100 writes
+ Custom
+```
+
 ### Railway Pricing change (2026-12-12) (2026-12-10 to 2026-12-12)
 - URL: https://railway.com/pricing
 - Receipt: changes/railway-pricing-2026-12-12.html (Markdown: changes/railway-pricing-2026-12-12.md)
@@ -533,124 +600,6 @@
 +For large businesses operating at scale
  Get Enterprise plan Chat about your plan
  Seat price + usage at API rates
-```
-
-### Together AI Pricing change (2026-12-11) (2026-12-10 to 2026-12-11)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-11.html (Markdown: changes/together-pricing-2026-12-11.md)
-- Summary: On 2026-12-11, Together AI Pricing changed wording from "Qwen3.5 0.8B" to "DeepSeek V4 Flash".
-
-```diff
---- a
-+++ b
-@@ -590,8 +590,4 @@
- Direct Preference Optimization
- Minimum charge
--Qwen3.5 0.8B
--$0.34
--$0.84
--$4.00
- Qwen3.5 122B A10B
- $4.20
-@@ -601,8 +597,4 @@
- $1.05
- $2.62
--$4.00
--Qwen3.5 2B
--$0.34
--$0.84
- $4.00
- Qwen3.5 35B A3B
-@@ -638,4 +630,8 @@
- $17.50
- $20.00
-+DeepSeek V4 Flash
-+$6.00
-+$15.00
-+$12.00
- DeepSeek V4 Flash 0731
- $6.00
-@@ -706,4 +702,16 @@
- $100.00
- $60.00
-+GLM-5.3
-+$40.00
-+$100.00
-+$60.00
-+Nemotron 3.5 Super VL 120B A12B
-+$4.00
-+$10.00
-+$10.00
-+Nemotron 3.5 Lightning 30B A3B
-+$1.05
-+$2.62
-+$4.00
- Price is based on the sum of tokens processed in the fine-tuning training dataset (training dataset size × number of epochs) plus any tokens in the optional evaluation dataset (validation dataset size × number of evaluations). Each job is subject to the minimum charge shown for its model.
- Model
-@@ -711,16 +719,8 @@
- Direct Preference Optimization
- Minimum charge
--Qwen3.5 0.8B
--$0.38
--$0.94
--$4.00
- Qwen3.5 27B
- $1.16
- $2.88
- $4.00
--Qwen3.5 2B
--$0.38
--$0.94
--$4.00
- Qwen3.5 4B
- $0.38
-@@ -735,4 +735,8 @@
- $2.88
- $4.00
-+Qwen3.8 27B
-+$1.16
-+$2.88
-+$4.00
- Gemma 4 31B
- $1.16
-```
-
-### OpenAI Deprecations change (2026-12-11) (2026-12-02 to 2026-12-11)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-11.html (Markdown: changes/openai-deprecations-2026-12-11.md)
-- Summary: On 2026-12-11, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni" to "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine".
-
-```diff
---- a
-+++ b
-@@ -50,5 +50,5 @@
- ## Feature and endpoint deprecations
- Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
--Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuning timeline . | May 7, 2026
-+Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026
- Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
- Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026
-@@ -68,10 +68,17 @@
- - Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.
- ## Update to OpenAI's self-serve fine-tuning
--We previously announced January 6, 2027, as the cutoff for creating new self-serve fine-tuning jobs. We're moving that cutoff up to December 15, 2026 .
--You can continue to run inference on each existing fine-tuned model until OpenAI retires its underlying base model.
-+On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
-+Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
-+The following endpoints under /v1/fine_tuning will shut down on December 15.
-+Endpoint | What changes
-+/jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.
-+/checkpoints/{fine_tuned_model_checkpoint}/permissions and its subpaths | Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place.
-+/alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.
-+/model_limits | You can no longer retrieve training limits through the API.
-+Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
- Date | Update
- May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.
- July 2, 2026 | Organizations that haven't run inference on a fine-tuned model in the past 60 days can no longer create training jobs.
--Dec 15, 2026 | Starting on this date, no organization can create new self-serve fine-tuning jobs.
-+Dec 15, 2026 | The self-serve fine-tuning API and the Fine-tuning tab in the Platform dashboard are no longer available.
- ## Past deprecations
- Shutdown date | Affected model or feature | Listed replacement | Notice date
 ```
 
 

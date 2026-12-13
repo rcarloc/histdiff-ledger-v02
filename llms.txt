@@ -12,6 +12,8 @@
 
 ## Fresh detected changes
 
+- [OpenAI Deprecations change (2026-12-13)](changes/openai-deprecations-2026-12-13.html) ([md](changes/openai-deprecations-2026-12-13.md)) — 2026-12-12 to 2026-12-13. On 2026-12-13, OpenAI Deprecations changed wording from "In Upcoming deprecations , look for your model ID in the Affected model column. For a fine" to "In Upcoming deprecations and Past deprecations , look for the exact model ID from your req".
+- [Vercel Pricing change (2026-12-13)](changes/vercel-pricing-2026-12-13.html) ([md](changes/vercel-pricing-2026-12-13.md)) — 2026-12-04 to 2026-12-13. On 2026-12-13, Vercel Pricing changed wording from "100K / month included" to "50K / month included".
 - [Railway Pricing change (2026-12-12)](changes/railway-pricing-2026-12-12.html) ([md](changes/railway-pricing-2026-12-12.md)) — 2026-12-10 to 2026-12-12. On 2026-12-12, Railway Pricing changed wording from "Sandboxes & VMs" to "VMs: sandboxes, cloud agents and Express".
 - [Together AI Pricing change (2026-12-12)](changes/together-pricing-2026-12-12.html) ([md](changes/together-pricing-2026-12-12.md)) — 2026-12-11 to 2026-12-12. On 2026-12-12, Together AI Pricing added: "$0.053 + ( varies )".
 - [OpenAI Deprecations change (2026-12-12)](changes/openai-deprecations-2026-12-12.html) ([md](changes/openai-deprecations-2026-12-12.md)) — 2026-12-11 to 2026-12-12. On 2026-12-12, OpenAI Deprecations added: "Save the job and file IDs together so you know which files each job used or produced.".
@@ -40,8 +42,6 @@
 - [Vercel Limits change (2026-12-10)](changes/vercel-limits-2026-12-10.html) ([md](changes/vercel-limits-2026-12-10.md)) — 2026-12-08 to 2026-12-10. On 2026-12-10, Vercel Limits changed wording from "Vercel Workflows limits the size and throughput of each workflow run, including events and" to "Vercel Workflows limits the size and throughput of each workflow run, including events per".
 - [Railway Pricing change (2026-12-08)](changes/railway-pricing-2026-12-08.html) ([md](changes/railway-pricing-2026-12-08.md)) — 2026-12-04 to 2026-12-08. On 2026-12-08, Railway Pricing changed wording from "Commonly Asked Questions" to "Commonly Asked Questions".
 - [Cloudflare D1 Pricing change (2026-12-08)](changes/cloudflare-d1-pricing-2026-12-08.html) ([md](changes/cloudflare-d1-pricing-2026-12-08.md)) — 2026-11-26 to 2026-12-08. On 2026-12-08, Cloudflare D1 Pricing changed wording from "Do queries I run from the dashboard or Wrangler (the CLI) count as billable usage?" to "Do queries I run from the dashboard or the CLI count as billable usage?".
-- [Cloudflare R2 Pricing change (2026-12-08)](changes/cloudflare-r2-pricing-2026-12-08.html) ([md](changes/cloudflare-r2-pricing-2026-12-08.md)) — 2026-11-26 to 2026-12-08. On 2026-12-08, Cloudflare R2 Pricing changed wording from "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f" to "For the Infrequent Access storage class, data retrieval fees apply. There are no charges f".
-- [Stripe API Upgrades change (2026-12-08)](changes/stripe-upgrades-2026-12-08.html) ([md](changes/stripe-upgrades-2026-12-08.md)) — 2026-12-05 to 2026-12-08. On 2026-12-08, Stripe API Upgrades changed wording from "const express = require ( 'express' ) ; const client = require ( 'stripe' ) ( process . en" to "ThinWebhookHandler.java".
 
 ## Archived proof examples
 

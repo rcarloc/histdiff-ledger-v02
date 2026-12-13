@@ -4,7 +4,21 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-12T15:09:53+00:00</updated>
+  <updated>2026-12-13T05:00:12+00:00</updated>
+  <entry>
+    <title>OpenAI Deprecations change (2026-12-13)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-13.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-13.html</id>
+    <updated>2026-12-13T05:00:12+00:00</updated>
+    <summary>On 2026-12-13, OpenAI Deprecations changed wording from &quot;In Upcoming deprecations , look for your model ID in the Affected model column. For a fine&quot; to &quot;In Upcoming deprecations and Past deprecations , look for the exact model ID from your req&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Pricing change (2026-12-13)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-13.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-13.html</id>
+    <updated>2026-12-13T05:00:12+00:00</updated>
+    <summary>On 2026-12-13, Vercel Pricing changed wording from &quot;100K / month included&quot; to &quot;50K / month included&quot;.</summary>
+  </entry>
   <entry>
     <title>Railway Pricing change (2026-12-12)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-12.html"/>
@@ -130,19 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-11.html</id>
     <updated>2026-12-11T06:21:53+00:00</updated>
     <summary>On 2026-12-11, Anthropic Pricing changed wording from &quot;Claude Code and Claude Cowork&quot; to &quot;Claude Duet§&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T14:54:41+00:00</updated>
-    <summary>On 2026-12-10, Railway Pricing changed wording from &quot;Commonly Asked Questions&quot; to &quot;Introducing Railway Websites: free static hosting on Railway CDN.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Turso Pricing change (2026-12-10)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-10.html</id>
-    <updated>2026-12-10T03:54:39+00:00</updated>
-    <summary>On 2026-12-10, Turso Pricing changed wording from &quot;Turso is joining Supabase to give every agent its own database Read the news →&quot; to &quot;Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv&quot;.</summary>
   </entry>
 </feed>

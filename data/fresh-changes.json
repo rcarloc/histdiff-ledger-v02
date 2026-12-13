@@ -1,5 +1,47 @@
 [
   {
+    "slug": "openai-deprecations",
+    "name": "OpenAI Deprecations",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "file": "changes/openai-deprecations-2026-12-13.html",
+    "summary": "On 2026-12-13, OpenAI Deprecations changed wording from \"In Upcoming deprecations , look for your model ID in the Affected model column. For a fine\" to \"In Upcoming deprecations and Past deprecations , look for the exact model ID from your req\".",
+    "timestamp_a": "2026-12-12T06:19:38+00:00",
+    "timestamp_b": "2026-12-13T05:00:12+00:00",
+    "sha256_a": "cace7abf9eca09cf9303d2c7bf89be8520c9916f7cb7fb73495563b0a5a1492c",
+    "sha256_b": "8a1c2c7725c39cbd876ccae13a01aab7e98bccf955a8b915fbe55e7bcf8e4b94",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 3758,
+    "change_ratio": 0.0807,
+    "unified_diff": "--- a\n+++ b\n@@ -9,5 +9,5 @@\n - Deprecated. OpenAI has announced the model's retirement. You can still use it until its shutdown date.\n - Shutdown. The model no longer accepts requests through the standard API.\n-In Upcoming deprecations , look for your model ID in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row.\n+In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI .\n For deprecation notice periods and help migrating to a replacement model, see the deprecation policy and migration guidance below.\n See feature and endpoint deprecations for other upcoming API shutdowns.\n@@ -23,8 +23,8 @@\n Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026\n Jan 6, 2027 | gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 , gpt-4o-mini-tts-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026\n-Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026\n-Jan 14, 2027 | GPT-4o mini ( gpt-4o-mini-2024-07-18 ) | Deprecated | gpt-6-luna | Oct 14, 2026\n-Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026\n-Jan 14, 2027 | GPT-4.1 mini ( gpt-4.1-mini-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026\n+Jan 14, 2027 | gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20 | Deprecated | gpt-6-luna | Oct 14, 2026\n+Jan 14, 2027 | gpt-4o-mini , gpt-4o-mini-2024-07-18 | Deprecated | gpt-6-luna | Oct 14, 2026\n+Jan 14, 2027 | gpt-4.1 , gpt-4.1-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026\n+Jan 14, 2027 | gpt-4.1-mini , gpt-4.1-mini-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026\n Jan 20, 2027 | gpt-realtime , gpt-realtime-2025-08-28 | Deprecated | gpt-realtime-2.1 | Jul 20, 2026\n Jan 20, 2027 | gpt-audio , gpt-audio-2025-08-28 | Deprecated | gpt-audio-1.5 | Jul 20, 2026\n@@ -63,9 +63,11 @@\n ## Best practices\n - Check the documentation regularly for model deprecation updates.\n-- To monitor model shutdowns programmatically , call the List models endpoint ( GET /v1/models ) and check each model's optional shutdown_date field. The field is also available from the Retrieve a model endpoint .\n+- In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn't announced a shutdown date.\n ## Migration guidance\n+Check which parameters and tools the recommended replacement supports.\n+- For gpt-6.2-sol , check the API and model parameters .\n+- For gpt-6.1-terra or gpt-6-luna , follow the migration quickstart .\n - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.\n-- See the GPT-6 migration guide .\n-- Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.\n+Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.\n ## Update to OpenAI's self-serve fine-tuning\n On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027."
+  },
+  {
+    "slug": "vercel-pricing",
+    "name": "Vercel Pricing",
+    "category": "Dev Pricing",
+    "url": "https://vercel.com/pricing",
+    "file": "changes/vercel-pricing-2026-12-13.html",
+    "summary": "On 2026-12-13, Vercel Pricing changed wording from \"100K / month included\" to \"50K / month included\".",
+    "timestamp_a": "2026-12-04T01:33:27+00:00",
+    "timestamp_b": "2026-12-13T05:00:12+00:00",
+    "sha256_a": "8b2246976e404e48c47f8eb2068c2b575fd1fa319622b06eed07ffe31d3740f4",
+    "sha256_b": "44d5b7acc8312055dbd5499ac85bd9c182bad88f3a03693d83b030eeaca4f1ec",
+    "wayback_a": {
+      "timestamp": "20261204013342",
+      "archive_url": "https://web.archive.org/web/20261204013342id_/https://vercel.com/pricing",
+      "cdx_digest": "HIR5E77UP7XDTL3OU3CHROEYFNL4YV7H"
+    },
+    "wayback_b": {
+      "timestamp": "20261213050020",
+      "archive_url": "https://web.archive.org/web/20261213050020id_/https://vercel.com/pricing",
+      "cdx_digest": "W7RBBR2XL2YPVFHDO5UDULT6UZW6E6DC"
+    },
+    "word_count_b": 2258,
+    "change_ratio": 0.0067,
+    "unified_diff": "--- a\n+++ b\n@@ -174,9 +174,9 @@\n Global Config\n Global Config Reads\n-100K / month included\n+50K / month included\n $3 per 1M reads\n Custom\n Global Config Writes\n-100 writes / month included\n+250 writes / month included\n $1 per 100 writes\n Custom"
+  },
+  {
     "slug": "railway-pricing",
     "name": "Railway Pricing",
     "category": "Dev Pricing",
