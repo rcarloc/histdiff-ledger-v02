@@ -4,7 +4,14 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-14T04:06:30+00:00</updated>
+  <updated>2026-12-14T14:58:58+00:00</updated>
+  <entry>
+    <title>DeepSeek API Pricing change (2026-12-14)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html</id>
+    <updated>2026-12-14T14:58:58+00:00</updated>
+    <summary>On 2026-12-14, DeepSeek API Pricing changed wording from &quot;MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813&quot; to &quot;MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813&quot;.</summary>
+  </entry>
   <entry>
     <title>Mistral AI Pricing change (2026-12-14)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-14.html"/>
@@ -137,12 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11.html</id>
     <updated>2026-12-11T06:21:53+00:00</updated>
     <summary>On 2026-12-11, OpenAI Deprecations changed wording from &quot;Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni&quot; to &quot;Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-11.html</id>
-    <updated>2026-12-11T06:21:53+00:00</updated>
-    <summary>On 2026-12-11, Anthropic Release Notes changed wording from &quot;Security posture is out of beta for Claude Enterprise organizations. See Security posture &quot; to &quot;December 10, 2026&quot;.</summary>
   </entry>
 </feed>

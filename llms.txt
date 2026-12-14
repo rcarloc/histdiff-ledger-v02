@@ -12,6 +12,7 @@
 
 ## Fresh detected changes
 
+- [DeepSeek API Pricing change (2026-12-14)](changes/deepseek-api-pricing-2026-12-14.html) ([md](changes/deepseek-api-pricing-2026-12-14.md)) — 2026-11-26 to 2026-12-14. On 2026-12-14, DeepSeek API Pricing changed wording from "MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813" to "MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813".
 - [Mistral AI Pricing change (2026-12-14)](changes/mistral-pricing-2026-12-14.html) ([md](changes/mistral-pricing-2026-12-14.md)) — 2026-12-10 to 2026-12-14. On 2026-12-14, Mistral AI Pricing updated 2 lines of page text.
 - [OpenAI Deprecations change (2026-12-14)](changes/openai-deprecations-2026-12-14.html) ([md](changes/openai-deprecations-2026-12-14.md)) — 2026-12-13 to 2026-12-14. On 2026-12-14, OpenAI Deprecations changed wording from "Before switching production traffic, use the same tasks to compare quality, latency, and c" to "Before switching production traffic, use the same tasks to compare quality, latency, and c".
 - [OpenAI Deprecations change (2026-12-13)](changes/openai-deprecations-2026-12-13.html) ([md](changes/openai-deprecations-2026-12-13.md)) — 2026-12-12 to 2026-12-13. On 2026-12-13, OpenAI Deprecations changed wording from "In Upcoming deprecations , look for your model ID in the Affected model column. For a fine" to "In Upcoming deprecations and Past deprecations , look for the exact model ID from your req".
@@ -41,7 +42,6 @@
 - [Anthropic Release Notes change (2026-12-10)](changes/anthropic-release-notes-2026-12-10.html) ([md](changes/anthropic-release-notes-2026-12-10.md)) — 2026-12-08 to 2026-12-10. On 2026-12-10, Anthropic Release Notes added: "December 9, 2026".
 - [Render Pricing change (2026-12-10)](changes/render-pricing-2026-12-10.html) ([md](changes/render-pricing-2026-12-10.md)) — 2026-12-07 to 2026-12-10. On 2026-12-10, Render Pricing changed wording from "Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 200 connections | 256mb" to "Standard CPU | $10/month | 256 MB RAM | 256 MB storage | 250 connections | 256mb".
 - [Linear Pricing change (2026-12-10)](changes/linear-pricing-2026-12-10.html) ([md](changes/linear-pricing-2026-12-10.md)) — 2026-12-04 to 2026-12-10. On 2026-12-10, Linear Pricing changed wording from "Not included" to "Not included".
-- [Vercel Limits change (2026-12-10)](changes/vercel-limits-2026-12-10.html) ([md](changes/vercel-limits-2026-12-10.md)) — 2026-12-08 to 2026-12-10. On 2026-12-10, Vercel Limits changed wording from "Vercel Workflows limits the size and throughput of each workflow run, including events and" to "Vercel Workflows limits the size and throughput of each workflow run, including events per".
 
 ## Archived proof examples
 

@@ -1,5 +1,26 @@
 [
   {
+    "slug": "deepseek-api-pricing",
+    "name": "DeepSeek API Pricing",
+    "category": "AI Pricing",
+    "url": "https://api-docs.deepseek.com/quick_start/pricing",
+    "file": "changes/deepseek-api-pricing-2026-12-14.html",
+    "summary": "On 2026-12-14, DeepSeek API Pricing changed wording from \"MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813\" to \"MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813\".",
+    "timestamp_a": "2026-11-26T05:04:26+00:00",
+    "timestamp_b": "2026-12-14T14:58:58+00:00",
+    "sha256_a": "464e1a8162dd5473c3be22a599a690fa1516fbea6e05786610fe0bdb8d728f71",
+    "sha256_b": "5d939dac2e8584899f9c24e33e423d0f1f52b33a3b97026155e2502c319109c9",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261214121544",
+      "archive_url": "https://web.archive.org/web/20261214121544id_/https://api-docs.deepseek.com/quick_start/pricing/",
+      "cdx_digest": "A25OD646SYB2OUPCW3CBYSQWSMYWXN5V"
+    },
+    "word_count_b": 610,
+    "change_ratio": 0.0714,
+    "unified_diff": "--- a\n+++ b\n@@ -8,5 +8,5 @@\n BASE URL (OpenAI Format) | https://api.deepseek.com\n BASE URL (Anthropic Format) | https://api.deepseek.com/anthropic\n-MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813\n+MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813\n THINKING MODE | Supports both non-thinking and thinking (default) modes\n See Thinking Mode for how to switch\n@@ -29,5 +29,5 @@\n PEAK | $1.2 | $3.96\n Concurrency Limit(3) | 2500 | 500\n-(1) Use deepseek-flash as the model name. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1017 model and billed at the Flash price.\n+(1) Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1214 model and billed at the Flash price.\n (2) Off-peak rates are half of the peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays. All other hours are off-peak, including weekends and Chinese public holidays in full.\n (3) For more details on concurrency limits, please refer to Rate Limit & Isolation ."
+  },
+  {
     "slug": "mistral-pricing",
     "name": "Mistral AI Pricing",
     "category": "AI Pricing",

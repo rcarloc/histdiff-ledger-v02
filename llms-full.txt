@@ -4,6 +4,30 @@
 
 ## Fresh detected changes
 
+### DeepSeek API Pricing change (2026-12-14) (2026-11-26 to 2026-12-14)
+- URL: https://api-docs.deepseek.com/quick_start/pricing
+- Receipt: changes/deepseek-api-pricing-2026-12-14.html (Markdown: changes/deepseek-api-pricing-2026-12-14.md)
+- Summary: On 2026-12-14, DeepSeek API Pricing changed wording from "MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813" to "MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813".
+
+```diff
+--- a
++++ b
+@@ -8,5 +8,5 @@
+ BASE URL (OpenAI Format) | https://api.deepseek.com
+ BASE URL (Anthropic Format) | https://api.deepseek.com/anthropic
+-MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813
++MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813
+ THINKING MODE | Supports both non-thinking and thinking (default) modes
+ See Thinking Mode for how to switch
+@@ -29,5 +29,5 @@
+ PEAK | $1.2 | $3.96
+ Concurrency Limit(3) | 2500 | 500
+-(1) Use deepseek-flash as the model name. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1017 model and billed at the Flash price.
++(1) Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1214 model and billed at the Flash price.
+ (2) Off-peak rates are half of the peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays. All other hours are off-peak, including weekends and Chinese public holidays in full.
+ (3) For more details on concurrency limits, please refer to Rate Limit & Isolation .
+```
+
 ### Mistral AI Pricing change (2026-12-14) (2026-12-10 to 2026-12-14)
 - URL: https://mistral.ai/pricing
 - Receipt: changes/mistral-pricing-2026-12-14.html (Markdown: changes/mistral-pricing-2026-12-14.md)
@@ -513,24 +537,6 @@
 +Deploy for free Deploy for free
  Hobby
  Pro
-```
-
-### Slack Pricing change (2026-12-11) (2026-12-04 to 2026-12-11)
-- URL: https://slack.com/pricing
-- Receipt: changes/slack-pricing-2026-12-11.html (Markdown: changes/slack-pricing-2026-12-11.md)
-- Summary: On 2026-12-11, Slack Pricing removed: "GovSlack meets public sector compliance needs".
-
-```diff
---- a
-+++ b
-@@ -506,7 +506,4 @@
- Audit logs, data loss prevention, single sign-on and much more
- Learn more about security
--## GovSlack meets public sector compliance needs
--GovSlack has all the features of the Slack Enterprise+ with additional security, so government agencies and their external partners can work together seamlessly.
--Learn more about GovSlack
- ## Frequently Asked Questions
- How does Slack protect the security of my data when using AI features?
 ```
 
 

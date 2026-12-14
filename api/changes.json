@@ -1,7 +1,29 @@
 {
-  "generated_utc": "2026-12-14T04:06:30+00:00",
-  "count": 81,
+  "generated_utc": "2026-12-14T14:58:58+00:00",
+  "count": 82,
   "changes": [
+    {
+      "slug": "deepseek-api-pricing",
+      "name": "DeepSeek API Pricing",
+      "category": "AI Pricing",
+      "headline": "DeepSeek API Pricing change (2026-12-14)",
+      "summary": "On 2026-12-14, DeepSeek API Pricing changed wording from \"MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813\" to \"MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.md",
+      "timestamp_a": "2026-11-26T05:04:26+00:00",
+      "timestamp_b": "2026-12-14T14:58:58+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261214121544",
+        "archive_url": "https://web.archive.org/web/20261214121544id_/https://api-docs.deepseek.com/quick_start/pricing/",
+        "cdx_digest": "A25OD646SYB2OUPCW3CBYSQWSMYWXN5V"
+      },
+      "word_count_b": 610,
+      "change_ratio": 0.0714
+    },
     {
       "slug": "mistral-pricing",
       "name": "Mistral AI Pricing",
