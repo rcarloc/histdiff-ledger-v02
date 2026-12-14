@@ -1,5 +1,47 @@
 [
   {
+    "slug": "mistral-pricing",
+    "name": "Mistral AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://mistral.ai/pricing",
+    "file": "changes/mistral-pricing-2026-12-14.html",
+    "summary": "On 2026-12-14, Mistral AI Pricing updated 2 lines of page text.",
+    "timestamp_a": "2026-12-10T03:54:39+00:00",
+    "timestamp_b": "2026-12-14T04:06:30+00:00",
+    "sha256_a": "4ad582c33a4c658315cad9905cf837d0d8375bf06ebd7267d5261403620b4aa7",
+    "sha256_b": "660b7f09dbe53fb1a84b017f48dc186c567d4732478e44e6ae081ba8b3a0d31a",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261214040653",
+      "archive_url": "https://web.archive.org/web/20261214040653id_/https://mistral.ai/pricing/",
+      "cdx_digest": "4CH2R5G6XN6AQTTFB4SQPOA4JEXJ3HYM"
+    },
+    "word_count_b": 1127,
+    "change_ratio": 0.0099,
+    "unified_diff": "--- a\n+++ b\n@@ -1,6 +1,4 @@\n # Pricing\n-Pricing\n # Pricing\n-Pricing\n USD ($)\n EUR (€)"
+  },
+  {
+    "slug": "openai-deprecations",
+    "name": "OpenAI Deprecations",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "file": "changes/openai-deprecations-2026-12-14.html",
+    "summary": "On 2026-12-14, OpenAI Deprecations changed wording from \"Before switching production traffic, use the same tasks to compare quality, latency, and c\" to \"Before switching production traffic, use the same tasks to compare quality, latency, and c\".",
+    "timestamp_a": "2026-12-13T05:00:12+00:00",
+    "timestamp_b": "2026-12-14T04:06:30+00:00",
+    "sha256_a": "8a1c2c7725c39cbd876ccae13a01aab7e98bccf955a8b915fbe55e7bcf8e4b94",
+    "sha256_b": "cbd81fe35f4cf44b5495aec748e786601153624f470e5b09bde39baf4918eaef",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20260201152859",
+      "archive_url": "https://web.archive.org/web/20260201152859id_/https://platform.openai.com/docs/deprecations",
+      "cdx_digest": "GWSYEKNJC5IU3L24NL7VKZLGECWOKI3C"
+    },
+    "word_count_b": 3805,
+    "change_ratio": 0.0178,
+    "unified_diff": "--- a\n+++ b\n@@ -69,5 +69,7 @@\n - For gpt-6.1-terra or gpt-6-luna , follow the migration quickstart .\n - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.\n-Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.\n+Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.\n+Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels . Use the same grader and rubric to score saved and new outputs.\n+If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.\n ## Update to OpenAI's self-serve fine-tuning\n On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027."
+  },
+  {
     "slug": "openai-deprecations",
     "name": "OpenAI Deprecations",
     "category": "AI Docs",
