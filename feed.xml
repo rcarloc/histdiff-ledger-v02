@@ -4,7 +4,42 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-14T14:58:58+00:00</updated>
+  <updated>2026-12-15T10:31:28+00:00</updated>
+  <entry>
+    <title>Together AI Pricing change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-15.html</id>
+    <updated>2026-12-15T10:31:28+00:00</updated>
+    <summary>On 2026-12-15, Together AI Pricing changed wording from &quot;DeepSeek V4.1 Flash 1017&quot; to &quot;DeepSeek V4.1 Flash 1017&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Deprecations change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-15.html</id>
+    <updated>2026-12-15T10:31:28+00:00</updated>
+    <summary>On 2026-12-15, OpenAI Deprecations changed wording from &quot;Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026&quot; to &quot;If you need training history, list each job&#x27;s events and save them with the job&#x27;s id . Whi&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15.html</id>
+    <updated>2026-12-15T10:31:28+00:00</updated>
+    <summary>On 2026-12-15, Anthropic Release Notes added: &quot;December 14, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-15.html</id>
+    <updated>2026-12-15T10:31:28+00:00</updated>
+    <summary>On 2026-12-15, Neon Pricing changed wording from &quot;Typical spend: $15 /mo&quot; to &quot;Estimated cost: $16 /mo&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Fly.io Pricing change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-15.html</id>
+    <updated>2026-12-15T10:31:28+00:00</updated>
+    <summary>On 2026-12-15, Fly.io Pricing changed wording from &quot;Your personal organization can use the Free plan , with $5 of usage every month. Other org&quot; to &quot;Your personal organization can use the Free plan , with $5 of usage every month. Other org&quot;.</summary>
+  </entry>
   <entry>
     <title>DeepSeek API Pricing change (2026-12-14)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html"/>
@@ -109,40 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-11.html</id>
     <updated>2026-12-11T15:55:01+00:00</updated>
     <summary>On 2026-12-11, Render Pricing added: &quot;Start for free&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Slack Pricing change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/slack-pricing-2026-12-11.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, Slack Pricing removed: &quot;GovSlack meets public sector compliance needs&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Terms change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-11.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, Anthropic Terms changed wording from &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot; to &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Pricing change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-11-e14e86.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-11-e14e86.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, Anthropic Pricing changed wording from &quot;For teams of 20+ with security or compliance needs&quot; to &quot;For large businesses operating at scale&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-11.html</id>
-    <updated>2026-12-11T06:21:53+00:00</updated>
-    <summary>On 2026-12-11, Together AI Pricing changed wording from &quot;Qwen3.5 0.8B&quot; to &quot;DeepSeek V4 Flash&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11.html</id>
-    <updated>2026-12-11T06:21:53+00:00</updated>
-    <summary>On 2026-12-11, OpenAI Deprecations changed wording from &quot;Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni&quot; to &quot;Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine&quot;.</summary>
   </entry>
 </feed>
