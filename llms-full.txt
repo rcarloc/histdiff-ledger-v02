@@ -4,6 +4,129 @@
 
 ## Fresh detected changes
 
+### Auth0 Pricing change (2026-12-15) (2026-11-26 to 2026-12-15)
+- URL: https://auth0.com/pricing
+- Receipt: changes/auth0-pricing-2026-12-15.html (Markdown: changes/auth0-pricing-2026-12-15.md)
+- Summary: On 2026-12-15, Auth0 Pricing removed: "Pricing - Auth0".
+
+```diff
+--- a
++++ b
+@@ -1,6 +1,2 @@
+-Pricing - Auth0
+-Skip to content
+-Login
+-DeutschEnglishFrançaisEspañolPortuguês日本語
+ # The first and last auth platform you'll ever need
+ Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+
+```
+
+### Anthropic Release Notes change (2026-12-15) (2026-12-15 to 2026-12-15)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-15-19003d.html (Markdown: changes/anthropic-release-notes-2026-12-15-19003d.md)
+- Summary: On 2026-12-15, Anthropic Release Notes added: "December 15, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,4 +12,7 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 15, 2026
++- The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
++- The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider's changelog for the full list and the steps.
+ ### December 14, 2026
+ - The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.
+```
+
+### Apify Pricing change (2026-12-15) (2026-12-01 to 2026-12-15)
+- URL: https://apify.com/pricing
+- Receipt: changes/apify-pricing-2026-12-15.html (Markdown: changes/apify-pricing-2026-12-15.md)
+- Summary: On 2026-12-15, Apify Pricing changed wording from "Flexible plan + pay as you go" to "Start small, pay as you grow".
+
+```diff
+--- a
++++ b
+@@ -3,5 +3,5 @@
+ New
+ Agents can now pay for Actor runs with x402, MPP, or a card
+-# Flexible plan + pay as you go
++# Start small, pay as you grow
+ Bill monthly
+ -10%
+@@ -9,39 +9,64 @@
+ ## Free
+ $0
+-$5 to spend in Apify Store or on your own Actors
+-$0.2 per compute unit
++$5 free usage, renews monthly
++-
++Full Apify Store access
++-
++No pay as you go
++-
++Standard Store prices
++-
+ Community support
+-No Apify Store discount
+ Start for free
+-No credit card required.
++No credit card required
+ ## Starter
+ $19
+-/ month + pay as you go
+-$19 to spend in Apify Store or on your own Actors
+-$0.2 per compute unit
++/ month
++Everything in Free, plus:
++-
++$19 worth of usage
++-
++Pay as you go
++-
++Store discounts
++-
+ Chat support
+-Bronze Apify Store discount
+ Choose plan
+ ## Scale
++Recommended
+ $199
+-/ month + pay as you go
+-$199 to spend in Apify Store or on your own Actors
+-$0.16 per compute unit
++/ month
++Everything in Starter, plus:
++-
++$199 worth of usage
++-
++Pay as you go
++-
++Larger Store discounts
++-
+ Priority chat support
+-Silver Apify Store discount
+ Choose plan
+ ## Business
+ $999
+-/ month + pay as you go
+-$999 to spend in Apify Store or on your own Actors
+-$0.13 per compute unit
++/ month
++Everything in Scale, plus:
++-
++$999 worth of usage
++-
++Pay as you go
++-
++Largest Store discounts
++-
+ Account manager
+-Gold Apify Store discount
+ Choose plan
+ ## Need a custom plan?
+```
+
 ### Together AI Pricing change (2026-12-15) (2026-12-12 to 2026-12-15)
 - URL: https://www.together.ai/pricing
 - Receipt: changes/together-pricing-2026-12-15.html (Markdown: changes/together-pricing-2026-12-15.md)
@@ -576,72 +699,6 @@
 -$0.034
 +$0.034 + ( varies )
  -
-```
-
-### OpenAI Deprecations change (2026-12-12) (2026-12-11 to 2026-12-12)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-12.html (Markdown: changes/openai-deprecations-2026-12-12.md)
-- Summary: On 2026-12-12, OpenAI Deprecations added: "Save the job and file IDs together so you know which files each job used or produced.".
-
-```diff
---- a
-+++ b
-@@ -71,4 +71,9 @@
- On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
- Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
-+Save the job and file IDs together so you know which files each job used or produced.
-+- List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.
-+- Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.
-+- If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .
-+- Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
- The following endpoints under /v1/fine_tuning will shut down on December 15.
- Endpoint | What changes
-```
-
-### OpenAI Models Docs change (2026-12-12) (2026-11-26 to 2026-12-12)
-- URL: https://platform.openai.com/docs/models
-- Receipt: changes/openai-models-2026-12-12.html (Markdown: changes/openai-models-2026-12-12.md)
-- Summary: On 2026-12-12, OpenAI Models Docs changed wording from "If you're not sure where to start, use GPT-6.2 Astra , our flagship model for complex reas" to "If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reas".
-
-```diff
---- a
-+++ b
-@@ -1,5 +1,5 @@
- # Models
- ## Choosing a model
--If you're not sure where to start, use GPT-6.2 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance intelligence and cost, or GPT-6 Luna for cost-sensitive, high-volume workloads.
-+If you're not sure where to start, use GPT-6.3 Astra , our flagship model for complex reasoning and coding. Choose GPT-6.2 Sol to balance intelligence and cost, or GPT-6 Luna for cost-sensitive, high-volume workloads.
- Learn more in our model selection guide
- All latest OpenAI models support text and image input, text output, multilingual capabilities, and vision. Models are available via the Responses API and our Client SDKs .
-@@ -8,8 +8,8 @@
- View all Compare models
- Astra
--GPT-6.2 Astra
--Our most capable model for your hardest projects, from start to finish.
-+GPT-6.3 Astra
-+Our flagship model for your hardest projects
- Model ID
--gpt-6.2-astra
-+gpt-6.3-astra
- Reasoning
- low medium high xhigh max
-```
-
-### Anthropic Release Notes change (2026-12-12) (2026-12-11 to 2026-12-12)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-12.html (Markdown: changes/anthropic-release-notes-2026-12-12.md)
-- Summary: On 2026-12-12, Anthropic Release Notes added: "December 11, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,6 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 11, 2026
-+- The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience .
- ### December 10, 2026
- - You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .
 ```
 
 

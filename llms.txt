@@ -12,6 +12,9 @@
 
 ## Fresh detected changes
 
+- [Auth0 Pricing change (2026-12-15)](changes/auth0-pricing-2026-12-15.html) ([md](changes/auth0-pricing-2026-12-15.md)) — 2026-11-26 to 2026-12-15. On 2026-12-15, Auth0 Pricing removed: "Pricing - Auth0".
+- [Anthropic Release Notes change (2026-12-15)](changes/anthropic-release-notes-2026-12-15-19003d.html) ([md](changes/anthropic-release-notes-2026-12-15-19003d.md)) — 2026-12-15 to 2026-12-15. On 2026-12-15, Anthropic Release Notes added: "December 15, 2026".
+- [Apify Pricing change (2026-12-15)](changes/apify-pricing-2026-12-15.html) ([md](changes/apify-pricing-2026-12-15.md)) — 2026-12-01 to 2026-12-15. On 2026-12-15, Apify Pricing changed wording from "Flexible plan + pay as you go" to "Start small, pay as you grow".
 - [Together AI Pricing change (2026-12-15)](changes/together-pricing-2026-12-15.html) ([md](changes/together-pricing-2026-12-15.md)) — 2026-12-12 to 2026-12-15. On 2026-12-15, Together AI Pricing changed wording from "DeepSeek V4.1 Flash 1017" to "DeepSeek V4.1 Flash 1017".
 - [OpenAI Deprecations change (2026-12-15)](changes/openai-deprecations-2026-12-15.html) ([md](changes/openai-deprecations-2026-12-15.md)) — 2026-12-14 to 2026-12-15. On 2026-12-15, OpenAI Deprecations changed wording from "Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026" to "If you need training history, list each job's events and save them with the job's id . Whi".
 - [Anthropic Release Notes change (2026-12-15)](changes/anthropic-release-notes-2026-12-15.html) ([md](changes/anthropic-release-notes-2026-12-15.md)) — 2026-12-12 to 2026-12-15. On 2026-12-15, Anthropic Release Notes added: "December 14, 2026".
@@ -39,9 +42,6 @@
 - [OpenAI Deprecations change (2026-12-11)](changes/openai-deprecations-2026-12-11.html) ([md](changes/openai-deprecations-2026-12-11.md)) — 2026-12-02 to 2026-12-11. On 2026-12-11, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning job creation | Restricted access | See the fine-tuni" to "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine".
 - [Anthropic Release Notes change (2026-12-11)](changes/anthropic-release-notes-2026-12-11.html) ([md](changes/anthropic-release-notes-2026-12-11.md)) — 2026-12-10 to 2026-12-11. On 2026-12-11, Anthropic Release Notes changed wording from "Security posture is out of beta for Claude Enterprise organizations. See Security posture " to "December 10, 2026".
 - [GitHub Copilot Plans change (2026-12-11)](changes/github-copilot-plans-2026-12-11.html) ([md](changes/github-copilot-plans-2026-12-11.md)) — 2026-12-02 to 2026-12-11. On 2026-12-11, GitHub Copilot Plans changed wording from "Users on paid plans have access to Copilot in the cloud, subject to applicable organizatio" to "Copy markdown Use with any LLM View as Markdown (opens in new tab) Open page in another ta".
-- [Anthropic Pricing change (2026-12-11)](changes/anthropic-pricing-2026-12-11.html) ([md](changes/anthropic-pricing-2026-12-11.md)) — 2026-12-01 to 2026-12-11. On 2026-12-11, Anthropic Pricing changed wording from "Claude Code and Claude Cowork" to "Claude Duet§".
-- [Railway Pricing change (2026-12-10)](changes/railway-pricing-2026-12-10.html) ([md](changes/railway-pricing-2026-12-10.md)) — 2026-12-08 to 2026-12-10. On 2026-12-10, Railway Pricing changed wording from "Commonly Asked Questions" to "Introducing Railway Websites: free static hosting on Railway CDN.".
-- [Turso Pricing change (2026-12-10)](changes/turso-pricing-2026-12-10.html) ([md](changes/turso-pricing-2026-12-10.md)) — 2026-11-26 to 2026-12-10. On 2026-12-10, Turso Pricing changed wording from "Turso is joining Supabase to give every agent its own database Read the news →" to "Turso is now part of Supabase. Your use of Turso is governed by the Supabase Terms of Serv".
 
 ## Archived proof examples
 

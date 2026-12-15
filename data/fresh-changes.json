@@ -1,5 +1,68 @@
 [
   {
+    "slug": "auth0-pricing",
+    "name": "Auth0 Pricing",
+    "category": "Dev Pricing",
+    "url": "https://auth0.com/pricing",
+    "file": "changes/auth0-pricing-2026-12-15.html",
+    "summary": "On 2026-12-15, Auth0 Pricing removed: \"Pricing - Auth0\".",
+    "timestamp_a": "2026-11-26T05:04:26+00:00",
+    "timestamp_b": "2026-12-15T19:53:24+00:00",
+    "sha256_a": "e8d49be5249b514ef9bcc3b910711f01b9b7a8db6bccb1a0e6d946ce1d205d3f",
+    "sha256_b": "d2fa7af99a6107e1d6a1413536e642bb823e58a36957631a5b1811ae569bd234",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 2253,
+    "change_ratio": 0.0154,
+    "unified_diff": "--- a\n+++ b\n@@ -1,6 +1,2 @@\n-Pricing - Auth0\n-Skip to content\n-Login\n-DeutschEnglishFrançaisEspañolPortuguês日本語\n # The first and last auth platform you'll ever need\n Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-15-19003d.html",
+    "summary": "On 2026-12-15, Anthropic Release Notes added: \"December 15, 2026\".",
+    "timestamp_a": "2026-12-15T10:31:28+00:00",
+    "timestamp_b": "2026-12-15T19:53:24+00:00",
+    "sha256_a": "d6d11079d2cf142349ab5b765e3802a68822a98c41c64fae1e2db1e6a64c2d19",
+    "sha256_b": "19003d2ae6926bd5e7ed9023b15999e04b9642f098e86dd22e518df5d7a5939e",
+    "wayback_a": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "wayback_b": null,
+    "word_count_b": 19538,
+    "change_ratio": 0.0048,
+    "unified_diff": "--- a\n+++ b\n@@ -12,4 +12,7 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 15, 2026\n+- The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .\n+- The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider's changelog for the full list and the steps.\n ### December 14, 2026\n - The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin."
+  },
+  {
+    "slug": "apify-pricing",
+    "name": "Apify Pricing",
+    "category": "Dev Pricing",
+    "url": "https://apify.com/pricing",
+    "file": "changes/apify-pricing-2026-12-15.html",
+    "summary": "On 2026-12-15, Apify Pricing changed wording from \"Flexible plan + pay as you go\" to \"Start small, pay as you grow\".",
+    "timestamp_a": "2026-12-01T03:31:08+00:00",
+    "timestamp_b": "2026-12-15T19:53:24+00:00",
+    "sha256_a": "34fb54d0323fec0874999b6d9008ed45f7c32bfa3e4f41e470c99897f5f3bd5c",
+    "sha256_b": "0064b0b27b93bb75d777f63f7751436c9050d0911b0f5b80ae1b43adc51afd19",
+    "wayback_a": {
+      "timestamp": "20261201033130",
+      "archive_url": "https://web.archive.org/web/20261201033130id_/https://apify.com/pricing",
+      "cdx_digest": "ZY3ROQOPY5WG3PG3K3RJQHPAMYHCDJBD"
+    },
+    "wayback_b": {
+      "timestamp": "20261215195335",
+      "archive_url": "https://web.archive.org/web/20261215195335id_/https://apify.com/pricing",
+      "cdx_digest": "2OFYWELE7FXHLTOHISMWUVAF3GQER4GE"
+    },
+    "word_count_b": 2128,
+    "change_ratio": 0.2396,
+    "unified_diff": "--- a\n+++ b\n@@ -3,5 +3,5 @@\n New\n Agents can now pay for Actor runs with x402, MPP, or a card\n-# Flexible plan + pay as you go\n+# Start small, pay as you grow\n Bill monthly\n -10%\n@@ -9,39 +9,64 @@\n ## Free\n $0\n-$5 to spend in Apify Store or on your own Actors\n-$0.2 per compute unit\n+$5 free usage, renews monthly\n+-\n+Full Apify Store access\n+-\n+No pay as you go\n+-\n+Standard Store prices\n+-\n Community support\n-No Apify Store discount\n Start for free\n-No credit card required.\n+No credit card required\n ## Starter\n $19\n-/ month + pay as you go\n-$19 to spend in Apify Store or on your own Actors\n-$0.2 per compute unit\n+/ month\n+Everything in Free, plus:\n+-\n+$19 worth of usage\n+-\n+Pay as you go\n+-\n+Store discounts\n+-\n Chat support\n-Bronze Apify Store discount\n Choose plan\n ## Scale\n+Recommended\n $199\n-/ month + pay as you go\n-$199 to spend in Apify Store or on your own Actors\n-$0.16 per compute unit\n+/ month\n+Everything in Starter, plus:\n+-\n+$199 worth of usage\n+-\n+Pay as you go\n+-\n+Larger Store discounts\n+-\n Priority chat support\n-Silver Apify Store discount\n Choose plan\n ## Business\n $999\n-/ month + pay as you go\n-$999 to spend in Apify Store or on your own Actors\n-$0.13 per compute unit\n+/ month\n+Everything in Scale, plus:\n+-\n+$999 worth of usage\n+-\n+Pay as you go\n+-\n+Largest Store discounts\n+-\n Account manager\n-Gold Apify Store discount\n Choose plan\n ## Need a custom plan?\n-Custom scraping solutions\n-Scalable pricing\n-SLAs with guaranteed data\n-Dedicated team of experts\n+-\n+Expert help to build and maintain your Actors\n+-\n+Volume pricing on compute, proxies, and Actors\n+-\n+Service-level agreement (SLA)\n+-\n+Custom contracts, data terms, and invoicing\n Talk to us\n See all features and compare plans\n@@ -148,8 +173,8 @@\n Apify Store pricing\n Discount\n--\n-Bronze\n-Silver\n-Gold\n+Standard Store prices\n+Store discounts\n+Larger Store discounts\n+Largest Store discounts\n Custom\n Proxy\n@@ -290,5 +315,5 @@\n ### What is the prepaid platform usage, and how much do I need?\n The Apify platform has a number of services that are charged based on usages, such as Actors, proxies, data transfer, and storage. See pricing for the full list of platform services.\n-Each subscription plan comes with a certain amount of prepaid platform usage that is used to pay for services. If your platform usage in a given billing cycle exceeds this prepaid amount, the excess usage will be added to your next invoice, and you'll get a notification. If you're on the free plan, your access to Apify's services will be blocked until the beginning of the next monthly cycle.\n+Each subscription plan comes with a certain amount of prepaid platform usage that is used to pay for services. When you've used it all, Apify services pause. On a paid plan, you can raise your usage limit and pay for extra usage as you go. On the free plan, you can upgrade or wait for the next monthly cycle.\n Note that unused usage credits are not rolled over to the next billing cycle, and they expire at the end of the billing cycle.\n ### Can I try Apify for free?\n@@ -296,5 +321,5 @@\n If you'd like a free demo of Apify's custom solutions, please contact us .\n ### Which plan should I choose?\n-If you're unsure which plan is right for you, just pick the lowest-priced plan that has all the features you need. If you exceed the prepaid platform usage, you'll get a notification, and the excess usage will be added to the next invoice (see below for details).\n+If you're unsure which plan is right for you, just pick the lowest-priced plan that has all the features you need. If you run out of prepaid usage, you can raise your usage limit and pay for extra usage as you go (see below for details).\n You can upgrade to a higher plan at any time in your Billing settings, and you'll only pay for the price difference.\n ### What is the pricing for Actors in Apify Store?\n@@ -316,5 +341,6 @@\n Most Actors in Apify Store use pay-per-event pricing. You pay the prices listed on the Actor's page for events such as returning a result. Pay-per-usage Actors and your own Actors bill platform usage instead, including compute units, storage, proxies, and data transfer. Some pay-per-event Actors charge both. You can check your daily usage chart on the Apify platform.\n ### What happens after I run out of prepaid usage?\n-If you're a paying user, you can continue using the platform and will be charged for overage until you reach the usage limit configured in the billing. If you're on the free plan, you'll be blocked until the next billing cycle.\n+Apify services pause, so you don't get unexpected charges. That's because your usage limit matches your prepaid usage by default. We notify you as you get close to it.\n+On a paid plan, raise your usage limit in Billing to keep going. On the free plan, you can upgrade or wait for the next monthly cycle.\n ### What happens to my prepaid usage if I don't use all of it?\n If you don't consume all your prepaid usage, it disappears at the end of the billing cycle. Go to our pricing page to learn more about the prepaid usage of all Apify's subscription plans.\n@@ -322,5 +348,7 @@\n On a pay-per-event Actor, a run costs more when it returns more results or triggers more events. When you pay for platform usage, the cost depends on proxies, data transfers, memory, and run duration. It also depends on the number of retries when a request fails.\n ### How does Apify pay as you go work?\n-If you're on one of Apify's paid plans, you can continue using the platform after reaching the limit by paying the rest as overage. That means you don't have to change your pricing plan to exceed the usage limit of your current plan.\n+Pay as you go lets you keep using Apify after your prepaid usage runs out, without changing your plan. It's available on every paid plan, and it starts when you raise your usage limit in Billing .\n+The highest limit you can set is $100 on Starter, $1,000 on Scale, and $5,000 on Business. You pay only for what you use past your prepaid usage. When you reach your limit, Apify services pause again.\n+We add the extra usage to your next invoice, or invoice it right away if it reaches $20 on Starter or $200 on Scale and Business.\n ### Does Apify offer any discounts for universities or nonprofit organizations?\n Apify offers discounts on its paid plans to both academic institutions and nonprofit organizations. Students are eligible for 50% off Starter, Scale, and Business plans, while nonprofits can get a personalized discount. Learn more at Apify for universities and Apify for nonprofits ."
+  },
+  {
     "slug": "together-pricing",
     "name": "Together AI Pricing",
     "category": "AI Pricing",

@@ -4,7 +4,28 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-15T10:31:28+00:00</updated>
+  <updated>2026-12-15T19:53:24+00:00</updated>
+  <entry>
+    <title>Auth0 Pricing change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/auth0-pricing-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/auth0-pricing-2026-12-15.html</id>
+    <updated>2026-12-15T19:53:24+00:00</updated>
+    <summary>On 2026-12-15, Auth0 Pricing removed: &quot;Pricing - Auth0&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15-19003d.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15-19003d.html</id>
+    <updated>2026-12-15T19:53:24+00:00</updated>
+    <summary>On 2026-12-15, Anthropic Release Notes added: &quot;December 15, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Apify Pricing change (2026-12-15)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-15.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-15.html</id>
+    <updated>2026-12-15T19:53:24+00:00</updated>
+    <summary>On 2026-12-15, Apify Pricing changed wording from &quot;Flexible plan + pay as you go&quot; to &quot;Start small, pay as you grow&quot;.</summary>
+  </entry>
   <entry>
     <title>Together AI Pricing change (2026-12-15)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-15.html"/>
@@ -123,26 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-12.html</id>
     <updated>2026-12-12T06:19:38+00:00</updated>
     <summary>On 2026-12-12, Anthropic Terms changed wording from &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot; to &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Stripe API Upgrades change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-11.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, Stripe API Upgrades removed: &quot;United States&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11-7c11c4.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-11-7c11c4.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, OpenAI Deprecations changed wording from &quot;Each model has one of three lifecycle states.&quot; to &quot;These lifecycle states describe a model&#x27;s availability through the OpenAI API. A retiremen&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-11)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-11.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-11.html</id>
-    <updated>2026-12-11T15:55:01+00:00</updated>
-    <summary>On 2026-12-11, Render Pricing added: &quot;Start for free&quot;.</summary>
   </entry>
 </feed>

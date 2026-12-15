@@ -1,7 +1,73 @@
 {
-  "generated_utc": "2026-12-15T10:31:28+00:00",
-  "count": 87,
+  "generated_utc": "2026-12-15T19:53:24+00:00",
+  "count": 90,
   "changes": [
+    {
+      "slug": "auth0-pricing",
+      "name": "Auth0 Pricing",
+      "category": "Dev Pricing",
+      "headline": "Auth0 Pricing change (2026-12-15)",
+      "summary": "On 2026-12-15, Auth0 Pricing removed: \"Pricing - Auth0\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://auth0.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/auth0-pricing-2026-12-15.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/auth0-pricing-2026-12-15.md",
+      "timestamp_a": "2026-11-26T05:04:26+00:00",
+      "timestamp_b": "2026-12-15T19:53:24+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 2253,
+      "change_ratio": 0.0154
+    },
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-15)",
+      "summary": "On 2026-12-15, Anthropic Release Notes added: \"December 15, 2026\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15-19003d.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15-19003d.md",
+      "timestamp_a": "2026-12-15T10:31:28+00:00",
+      "timestamp_b": "2026-12-15T19:53:24+00:00",
+      "wayback_a": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "wayback_b": null,
+      "word_count_b": 19538,
+      "change_ratio": 0.0048
+    },
+    {
+      "slug": "apify-pricing",
+      "name": "Apify Pricing",
+      "category": "Dev Pricing",
+      "headline": "Apify Pricing change (2026-12-15)",
+      "summary": "On 2026-12-15, Apify Pricing changed wording from \"Flexible plan + pay as you go\" to \"Start small, pay as you grow\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://apify.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-15.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-15.md",
+      "timestamp_a": "2026-12-01T03:31:08+00:00",
+      "timestamp_b": "2026-12-15T19:53:24+00:00",
+      "wayback_a": {
+        "timestamp": "20261201033130",
+        "archive_url": "https://web.archive.org/web/20261201033130id_/https://apify.com/pricing",
+        "cdx_digest": "ZY3ROQOPY5WG3PG3K3RJQHPAMYHCDJBD"
+      },
+      "wayback_b": {
+        "timestamp": "20261215195335",
+        "archive_url": "https://web.archive.org/web/20261215195335id_/https://apify.com/pricing",
+        "cdx_digest": "2OFYWELE7FXHLTOHISMWUVAF3GQER4GE"
+      },
+      "word_count_b": 2128,
+      "change_ratio": 0.2396
+    },
     {
       "slug": "together-pricing",
       "name": "Together AI Pricing",
