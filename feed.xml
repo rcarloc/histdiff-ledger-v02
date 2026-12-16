@@ -4,7 +4,63 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-15T19:53:24+00:00</updated>
+  <updated>2026-12-16T06:18:55+00:00</updated>
+  <entry>
+    <title>Cloudflare R2 Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Cloudflare R2 Pricing changed wording from &quot;Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare&#x27;s share&quot; to &quot;Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Together AI Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Together AI Pricing added: &quot;DeepSeek V4.1 Flash 1214&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Anthropic Release Notes added: &quot;December 16, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Figma Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Figma Pricing changed wording from &quot;Figma Sites beta is available on Full seats.&quot; to &quot;The Full seat includes full access to all Figma products, including Figma Design, Figma Ma&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Vercel Limits removed: &quot;Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Pages Limits change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-pages-limits-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-pages-limits-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Cloudflare Pages Limits changed wording from &quot;Need a higher limit?&quot; to &quot;Request a limit increase&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Workers Limits change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, Cloudflare Workers Limits changed wording from &quot;Need a higher limit?&quot; to &quot;For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers&quot;.</summary>
+  </entry>
+  <entry>
+    <title>GitHub Copilot Plans change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-16.html</id>
+    <updated>2026-12-16T06:18:55+00:00</updated>
+    <summary>On 2026-12-16, GitHub Copilot Plans changed wording from &quot;Claude Haiku 4.5&quot; to &quot;Claude Haiku 4.5 2&quot;.</summary>
+  </entry>
   <entry>
     <title>Auth0 Pricing change (2026-12-15)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/auth0-pricing-2026-12-15.html"/>
@@ -88,61 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-13.html</id>
     <updated>2026-12-13T05:00:12+00:00</updated>
     <summary>On 2026-12-13, OpenAI Deprecations changed wording from &quot;In Upcoming deprecations , look for your model ID in the Affected model column. For a fine&quot; to &quot;In Upcoming deprecations and Past deprecations , look for the exact model ID from your req&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Pricing change (2026-12-13)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-13.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-13.html</id>
-    <updated>2026-12-13T05:00:12+00:00</updated>
-    <summary>On 2026-12-13, Vercel Pricing changed wording from &quot;100K / month included&quot; to &quot;50K / month included&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Railway Pricing change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, Railway Pricing changed wording from &quot;Sandboxes &amp; VMs&quot; to &quot;VMs: sandboxes, cloud agents and Express&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, Together AI Pricing added: &quot;$0.053 + ( varies )&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, OpenAI Deprecations added: &quot;Save the job and file IDs together so you know which files each job used or produced.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Models Docs change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, OpenAI Models Docs changed wording from &quot;If you&#x27;re not sure where to start, use GPT-6.2 Astra , our flagship model for complex reas&quot; to &quot;If you&#x27;re not sure where to start, use GPT-6.3 Astra , our flagship model for complex reas&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, Anthropic Release Notes added: &quot;December 11, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>GitHub Copilot Plans change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, GitHub Copilot Plans added: &quot;GPT-6.3 Astra&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Terms change (2026-12-12)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-12.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-terms-2026-12-12.html</id>
-    <updated>2026-12-12T06:19:38+00:00</updated>
-    <summary>On 2026-12-12, Anthropic Terms changed wording from &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot; to &quot;These Terms of Service (&quot; Terms &quot;) govern your use of Claude.ai, Claude Pro, and other pro&quot;.</summary>
   </entry>
 </feed>

@@ -4,6 +4,306 @@
 
 ## Fresh detected changes
 
+### Cloudflare R2 Pricing change (2026-12-16) (2026-12-08 to 2026-12-16)
+- URL: https://developers.cloudflare.com/r2/pricing/
+- Receipt: changes/cloudflare-r2-pricing-2026-12-16.html (Markdown: changes/cloudflare-r2-pricing-2026-12-16.md)
+- Summary: On 2026-12-16, Cloudflare R2 Pricing changed wording from "Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's share" to "Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare".
+
+```diff
+--- a
++++ b
+@@ -55,6 +55,6 @@
+ If your workload needs faster throughput for data ingestion or delivery, high-bandwidth options are available:
+ - Reserved bandwidth: Guaranteed bandwidth through dedicated network links, reserved for your usage. Dedicated network links are available in increments of 100 Gbps.
+-- Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's shared network.
+-To learn more, contact the Cloudflare Sales team ↗︎ or your account team.
++- Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare's shared network.
++For reserved bandwidth, contact the Cloudflare Sales team ↗︎ or your account team.
+ ### Data retrieval
+ Data retrieval fees apply when you access or retrieve data from the Infrequent Access storage class. This includes any time objects are read or copied.
+```
+
+### Together AI Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-16.html (Markdown: changes/together-pricing-2026-12-16.md)
+- Summary: On 2026-12-16, Together AI Pricing added: "DeepSeek V4.1 Flash 1214".
+
+```diff
+--- a
++++ b
+@@ -50,4 +50,9 @@
+ (cached)
+ $1.00
++DeepSeek V4.1 Flash 1214
++$0.24
++$0.0048
++(cached)
++$0.96
+ Qwen3.8 Flash
+ $0.15
+@@ -157,4 +162,8 @@
+ $0.03 (cached)
+ $1.00
++DeepSeek V4.1 Flash 1214
++$0.24
++$0.0048 (cached)
++$0.96
+ Qwen3.8 Flash
+ $0.15
+```
+
+### Anthropic Release Notes change (2026-12-16) (2026-12-15 to 2026-12-16)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-16.html (Markdown: changes/anthropic-release-notes-2026-12-16.md)
+- Summary: On 2026-12-16, Anthropic Release Notes added: "December 16, 2026".
+
+```diff
+--- a
++++ b
+@@ -12,6 +12,12 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 16, 2026
++- API tracing now covers the advisor tool 's calls to its model. Each call has an anthropic.model_request span with the advisor's model and token usage.
++- API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
+ ### December 15, 2026
+ - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
++- API tracing is now available on Claude Models on Google Cloud (Anthropic managed) . With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See OpenTelemetry tracing for the Claude API .
++- API tracing now covers requests to the OpenAI-compatible endpoint , POST /v1/chat/completions , with an anthropic.chat.completions.create span. A destination set to Full content also receives these requests' prompts and responses.
++- API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize , tools/list , and tools/call . Each one has an MCP client span on the Messages API and in Managed Agents sessions. The traceparent that your server receives references that span.
+ - The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider's changelog for the full list and the steps.
+ ### December 14, 2026
+```
+
+### Figma Pricing change (2026-12-16) (2026-12-02 to 2026-12-16)
+- URL: https://www.figma.com/pricing/
+- Receipt: changes/figma-pricing-2026-12-16.html (Markdown: changes/figma-pricing-2026-12-16.md)
+- Summary: On 2026-12-16, Figma Pricing changed wording from "Figma Sites beta is available on Full seats." to "The Full seat includes full access to all Figma products, including Figma Design, Figma Ma".
+
+```diff
+--- a
++++ b
+@@ -10,5 +10,4 @@
+ - Figma Motion
+ - Figma Specs
+-- Figma Sites
+ - Figma Buzz
+ Prices in USD
+@@ -30,5 +29,4 @@
+ Full seat
+ $16 /mo
+--
+ -
+ -
+@@ -72,5 +70,4 @@
+ Full seat
+ $55 /mo
+--
+ -
+ -
+@@ -125,5 +122,4 @@
+ -
+ -
+--
+ + 4,250 AI credits/mo
+ Dev seat
+@@ -155,5 +151,4 @@
+ If you're on a paid plan, you can let others view and comment on your files without purchasing extra seats.
+ Figma Motion beta is available on Full seats.
+-Figma Sites beta is available on Full seats.
+ Figma Specs beta is available on all seats.
+ Figma Buzz beta is available on all seats.
+@@ -319,21 +314,4 @@
+ Transforms
+ Design complex shapes or simple patterns more efficiently.
+-Figma Sites (Beta)
+-Blocks and embeds
+-Drag-and-drop prebuilt web elements instead of starting from scratch.
+-Breakpoints
+-Customize your design for different screen sizes.
+-Interactions
+-Enhance your site by adding animations, transitions, and visual transformations.
+-Code layers
+-Add custom interactivity to your site by writing code or using AI.
+-CMS
+-Manage and update content in a dedicated UI within Figma Sites.
+-Video
+-Add videos to your site for a more engaging experience.
+-Password protection
+-Set a password to your site to share works publicly with more control.
+-Publishing
+-Publish your site to the web, with options to personalize your subdomain or set up a custom domain.
+ Dev Mode
+ View annotations and measurements
+@@ -590,5 +568,5 @@
+ ### What is a seat?
+ Seats give users access to Figma's products. The different seats are designed to support different user workflows.
+-The Full seat includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Figma Sites, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.
++The Full seat includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.
+ The Dev seat includes full access to Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs. It also gives users view and comment access in Figma Design files.
+ The Collab seat includes full access to FigJam, Figma Slides, Figma Buzz, and Figma Specs. It also gives users view and comment access in Figma Design files. It only includes basic inspection on Dev Mode.
+```
+
+### Vercel Limits change (2026-12-16) (2026-12-10 to 2026-12-16)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-16.html (Markdown: changes/vercel-limits-2026-12-16.md)
+- Summary: On 2026-12-16, Vercel Limits removed: "Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner".
+
+```diff
+--- a
++++ b
+@@ -539,11 +539,4 @@
+ Vade audit creation requests per minute. | api-vade-audit-create | 30 | 60 | owner
+ Vade apply trial credits requests per minute. | api-vade-apply-trial-credits | 10 | 60 | owner
+-Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner
+-Vade automations list requests per minute. | api-vade-automations-list | 250 | 60 | owner
+-Vade automations retrieval requests per minute. | api-vade-automations-get | 250 | 60 | owner
+-Vade automations update requests per minute. | api-vade-automations-update | 60 | 60 | owner
+-Vade automations deletion requests per minute. | api-vade-automations-delete | 30 | 60 | owner
+-Vade automation manual trigger requests per minute. | api-vade-automations-trigger | 30 | 60 | owner
+-Vade automation runs retrieval requests per minute. | api-vade-automations-runs | 250 | 60 | owner
+ Manual AI code review requests per minute. | api-vade-request-review | 30 | 60 | owner
+ ## Dynamic quotas
+```
+
+### Cloudflare Pages Limits change (2026-12-16) (2026-11-28 to 2026-12-16)
+- URL: https://developers.cloudflare.com/pages/platform/limits/
+- Receipt: changes/cloudflare-pages-limits-2026-12-16.html (Markdown: changes/cloudflare-pages-limits-2026-12-16.md)
+- Summary: On 2026-12-16, Cloudflare Pages Limits changed wording from "Need a higher limit?" to "Request a limit increase".
+
+```diff
+--- a
++++ b
+@@ -1,6 +1,8 @@
+ # Limits
+ The following limits apply to Cloudflare Pages by plan type. For more details on plans, refer to the Cloudflare plans ↗︎ page.
+-Need a higher limit?
+-To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
++Request a limit increase
++Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
++Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
++If Cloudflare can increase the limit, we will contact you with next steps.
+ ## Builds
+ Each time you push new code to your Git repository, Pages builds and deploys your site. Build limits depend on your plan:
+```
+
+### Cloudflare Workers Limits change (2026-12-16) (2026-11-26 to 2026-12-16)
+- URL: https://developers.cloudflare.com/workers/platform/limits/
+- Receipt: changes/cloudflare-workers-limits-2026-12-16.html (Markdown: changes/cloudflare-workers-limits-2026-12-16.md)
+- Summary: On 2026-12-16, Cloudflare Workers Limits changed wording from "Need a higher limit?" to "For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers".
+
+```diff
+--- a
++++ b
+@@ -21,6 +21,9 @@
+ Number of Static Asset files per Worker version | 20,000 | 100,000
+ Individual Static Asset file size | 25 MiB | 25 MiB
+-Need a higher limit?
+-To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
++For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers Paid.
++Request a limit increase
++Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
++Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
++If Cloudflare can increase the limit, we will contact you with next steps.
+ ## Request and response limits
+ Limit | Value
+@@ -153,6 +156,8 @@
+ To measure startup time, run npx wrangler@latest deploy or npx wrangler@latest versions upload . Wrangler reports startup_time_ms in the output.
+ To reduce startup time, avoid expensive work in global scope. Move initialization logic into your handler or to build time. For example, generating or consuming a large schema at the top level is a common cause of exceeding this limit.
+-Need a higher limit?
+-To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
++Request a limit increase
++Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
++Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
++If Cloudflare can increase the limit, we will contact you with next steps.
+ ## Number of Workers
+ Limit | Workers Free | Workers Paid
+```
+
+### GitHub Copilot Plans change (2026-12-16) (2026-12-12 to 2026-12-16)
+- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
+- Receipt: changes/github-copilot-plans-2026-12-16.html (Markdown: changes/github-copilot-plans-2026-12-16.md)
+- Summary: On 2026-12-16, GitHub Copilot Plans changed wording from "Claude Haiku 4.5" to "Claude Haiku 4.5 2".
+
+```diff
+--- a
++++ b
+@@ -75,21 +75,18 @@
+ On Copilot Free and Copilot Student plans, access to models is available through auto model selection only.
+ Available models | Copilot Pro | Copilot Pro+ | Copilot Max
+-Claude Haiku 4.5
++Claude Haiku 4.5 2
+ Claude Haiku 5.5
+ Claude Opus 4.8
+ Claude Opus 5.5
+-Claude Fable 5 2
+-Claude Fable 5.1 2
+-Claude Fable 5.2 2
++Claude Fable 5.1 3
++Claude Fable 5.2 3
+ Claude Sonnet 4.6
+ Claude Sonnet 5
+ Claude Sonnet 5.5
+-Gemini 3.8 Flash
+-Gemini 4 Argon
+ Gemini 4 Carbon
+ Gemini 4 Hydrogen
+ Gemini 4 Neon
+ GPT-5.3-Codex
+-GPT-5.4 nano 3
++GPT-5.4 nano 4
+ GPT-5.6 Luna
+ GPT-5.6 Sol
+@@ -103,7 +100,7 @@
+ GPT-6.3 Astra
+ Grok 4.5
+-Grok 4.6
+ Grok 4.7
+ Kimi K3
++Kimi K3.1 Pro
+ MAI-Code-1.1-Flash
+ MAI Code 2
+@@ -171,17 +168,14 @@
+ Claude Opus 4.8
+ Claude Opus 5.5
+-Claude Fable 5 2
+-Claude Fable 5.1 2
+-Claude Fable 5.2 2
++Claude Fable 5.1 3
++Claude Fable 5.2 3
+ Claude Sonnet 4.6
+ Claude Sonnet 5
+ Claude Sonnet 5.5
+-Gemini 3.8 Flash
+-Gemini 4 Argon
+ Gemini 4 Carbon
+ Gemini 4 Hydrogen
+ Gemini 4 Neon
+ GPT-5.3-Codex
+-GPT-5.4 nano 3
++GPT-5.4 nano 4
+ GPT-5.6 Luna
+ GPT-5.6 Sol
+@@ -195,7 +189,7 @@
+ GPT-6.3 Astra
+ Grok 4.5
+-Grok 4.6
+ Grok 4.7
+ Kimi K3
++Kimi K3.1 Pro
+ MAI-Code-1.1-Flash
+ MAI Code 2
+@@ -231,5 +225,7 @@
+ Copilot Chat skills in IDEs is available in Visual Studio Code and Visual Studio. ↩ ↩2
+ -
+-When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4 ↩5 ↩6
++Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans. ↩
++-
++When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1 and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4
+ -
+ GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2
+```
+
 ### Auth0 Pricing change (2026-12-15) (2026-11-26 to 2026-12-15)
 - URL: https://auth0.com/pricing
 - Receipt: changes/auth0-pricing-2026-12-15.html (Markdown: changes/auth0-pricing-2026-12-15.md)
@@ -362,343 +662,6 @@
 +Files
 +50 GB stored in Object Storage.
 +Functions
-```
-
-### Fly.io Pricing change (2026-12-15) (2026-12-02 to 2026-12-15)
-- URL: https://fly.io/docs/about/pricing/
-- Receipt: changes/fly-pricing-2026-12-15.html (Markdown: changes/fly-pricing-2026-12-15.md)
-- Summary: On 2026-12-15, Fly.io Pricing changed wording from "Your personal organization can use the Free plan , with $5 of usage every month. Other org" to "Your personal organization can use the Free plan , with $5 of usage every month. Other org".
-
-```diff
---- a
-+++ b
-@@ -29,5 +29,15 @@
- Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice
- App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders
--Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use Pay As You Go pricing. There's no monthly platform fee; you pay for the resources and services you use.
-+Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use Pay As You Go pricing, or move to a Team plan.
-+## Plans
-+Every organization is on a plan. Free and Pay As You Go have no monthly fee. On Free, your first $5 of usage each month is covered; on Pay As You Go, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.
-+Plan | Monthly fee | Included usage | Key limits | Support
-+Free | $0 | $5 of usage (with a card) | Personal org only: up to 3 Machines (no performance Machines), 3 Sprites, 5GB volumes, 1 member, Managed Postgres Developer plan only | Community
-+Pay As You Go | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons
-+Team | $250 | $150 of usage | 2,500 Machines, 2,500 active Sprites | Standard, included
-+- Free is for your personal organization. If you use more than the month's $5, it moves to Pay As You Go automatically. See Free Plan for the full details.
-+- Pay As You Go has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Pay As You Go unless they move to Team.
-+- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the Pay As You Go rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.
-+You choose or change your plan on the Billing page in the dashboard .
- ## What does a typical app cost?
- Here are three example apps and what they'd cost per month. We use Ashburn ( iad ) for the examples unless otherwise noted, and assume the Machines run continuously. Traffic and storage marked "assumed" are example workloads, not included allowances. You can use the pricing calculator to estimate costs for your own app. If your Machines auto-stop when they're idle, your compute costs can be lower. You pay for the time a Machine is running and for its rootfs while it's stopped. If the Machine runs all month, you'll pay the full always-on cost shown here. See Cost Management for more ways to estimate and control your bill.
-@@ -40,5 +50,5 @@
- 10GB outbound data to the internet from North America (assumed) | $0.20
- Total | $9.39
--The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only after 15 minutes with no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
-+The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
- ### A Discord bot or background worker running 24/7
- Item | Monthly cost
-```
-
-### DeepSeek API Pricing change (2026-12-14) (2026-11-26 to 2026-12-14)
-- URL: https://api-docs.deepseek.com/quick_start/pricing
-- Receipt: changes/deepseek-api-pricing-2026-12-14.html (Markdown: changes/deepseek-api-pricing-2026-12-14.md)
-- Summary: On 2026-12-14, DeepSeek API Pricing changed wording from "MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813" to "MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813".
-
-```diff
---- a
-+++ b
-@@ -8,5 +8,5 @@
- BASE URL (OpenAI Format) | https://api.deepseek.com
- BASE URL (Anthropic Format) | https://api.deepseek.com/anthropic
--MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813
-+MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813
- THINKING MODE | Supports both non-thinking and thinking (default) modes
- See Thinking Mode for how to switch
-@@ -29,5 +29,5 @@
- PEAK | $1.2 | $3.96
- Concurrency Limit(3) | 2500 | 500
--(1) Use deepseek-flash as the model name. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1017 model and billed at the Flash price.
-+(1) Use deepseek-flash as the model name. It is now served by DeepSeek-V4.1-Flash-1214, and the calling method remains unchanged. The legacy names deepseek-v4-flash and deepseek-v4-flash-vision-exp are still accepted, but the corresponding models have been retired, their requests are served by the DeepSeek-V4.1-Flash-1214 model and billed at the Flash price.
- (2) Off-peak rates are half of the peak rates. Peak hours are 01:00 - 04:00 and 06:00 - 10:00 UTC, Monday through Friday, excluding Chinese public holidays. All other hours are off-peak, including weekends and Chinese public holidays in full.
- (3) For more details on concurrency limits, please refer to Rate Limit & Isolation .
-```
-
-### Mistral AI Pricing change (2026-12-14) (2026-12-10 to 2026-12-14)
-- URL: https://mistral.ai/pricing
-- Receipt: changes/mistral-pricing-2026-12-14.html (Markdown: changes/mistral-pricing-2026-12-14.md)
-- Summary: On 2026-12-14, Mistral AI Pricing updated 2 lines of page text.
-
-```diff
---- a
-+++ b
-@@ -1,6 +1,4 @@
- # Pricing
--Pricing
- # Pricing
--Pricing
- USD ($)
- EUR (€)
-```
-
-### OpenAI Deprecations change (2026-12-14) (2026-12-13 to 2026-12-14)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-14.html (Markdown: changes/openai-deprecations-2026-12-14.md)
-- Summary: On 2026-12-14, OpenAI Deprecations changed wording from "Before switching production traffic, use the same tasks to compare quality, latency, and c" to "Before switching production traffic, use the same tasks to compare quality, latency, and c".
-
-```diff
---- a
-+++ b
-@@ -69,5 +69,7 @@
- - For gpt-6.1-terra or gpt-6-luna , follow the migration quickstart .
- - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.
--Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.
-+Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.
-+Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels . Use the same grader and rubric to score saved and new outputs.
-+If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.
- ## Update to OpenAI's self-serve fine-tuning
- On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
-```
-
-### OpenAI Deprecations change (2026-12-13) (2026-12-12 to 2026-12-13)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-13.html (Markdown: changes/openai-deprecations-2026-12-13.md)
-- Summary: On 2026-12-13, OpenAI Deprecations changed wording from "In Upcoming deprecations , look for your model ID in the Affected model column. For a fine" to "In Upcoming deprecations and Past deprecations , look for the exact model ID from your req".
-
-```diff
---- a
-+++ b
-@@ -9,5 +9,5 @@
- - Deprecated. OpenAI has announced the model's retirement. You can still use it until its shutdown date.
- - Shutdown. The model no longer accepts requests through the standard API.
--In Upcoming deprecations , look for your model ID in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row.
-+In Upcoming deprecations and Past deprecations , look for the exact model ID from your request in the Affected model column. For a fine-tuned model, use its base model ID. If you find a match, check the Shutdown date in that row. You can also check shutdown dates in CI .
- For deprecation notice periods and help migrating to a replacement model, see the deprecation policy and migration guidance below.
- See feature and endpoint deprecations for other upcoming API shutdowns.
-@@ -23,8 +23,8 @@
- Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
- Jan 6, 2027 | gpt-4o-mini-tts , gpt-4o-mini-tts-2025-03-20 , gpt-4o-mini-tts-2025-12-15 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
--Jan 14, 2027 | GPT-4o ( gpt-4o-2024-08-06 , gpt-4o-2024-11-20 ) | Deprecated | gpt-6-luna | Oct 14, 2026
--Jan 14, 2027 | GPT-4o mini ( gpt-4o-mini-2024-07-18 ) | Deprecated | gpt-6-luna | Oct 14, 2026
--Jan 14, 2027 | GPT-4.1 ( gpt-4.1-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026
--Jan 14, 2027 | GPT-4.1 mini ( gpt-4.1-mini-2025-04-14 ) | Deprecated | gpt-6-luna | Oct 14, 2026
-+Jan 14, 2027 | gpt-4o , gpt-4o-2024-08-06 , gpt-4o-2024-11-20 | Deprecated | gpt-6-luna | Oct 14, 2026
-+Jan 14, 2027 | gpt-4o-mini , gpt-4o-mini-2024-07-18 | Deprecated | gpt-6-luna | Oct 14, 2026
-+Jan 14, 2027 | gpt-4.1 , gpt-4.1-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026
-+Jan 14, 2027 | gpt-4.1-mini , gpt-4.1-mini-2025-04-14 | Deprecated | gpt-6-luna | Oct 14, 2026
- Jan 20, 2027 | gpt-realtime , gpt-realtime-2025-08-28 | Deprecated | gpt-realtime-2.1 | Jul 20, 2026
- Jan 20, 2027 | gpt-audio , gpt-audio-2025-08-28 | Deprecated | gpt-audio-1.5 | Jul 20, 2026
-@@ -63,9 +63,11 @@
- ## Best practices
- - Check the documentation regularly for model deprecation updates.
--- To monitor model shutdowns programmatically , call the List models endpoint ( GET /v1/models ) and check each model's optional shutdown_date field. The field is also available from the Retrieve a model endpoint .
-+- In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn't announced a shutdown date.
- ## Migration guidance
-+Check which parameters and tools the recommended replacement supports.
-+- For gpt-6.2-sol , check the API and model parameters .
-+- For gpt-6.1-terra or gpt-6-luna , follow the migration quickstart .
- - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.
--- See the GPT-6 migration guide .
--- Run representative requests against both models. Compare outputs, latency, and cost before switching production traffic to the replacement.
-+Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline. If you have no saved results, compare the replacement against your application's targets.
- ## Update to OpenAI's self-serve fine-tuning
- On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
-```
-
-### Vercel Pricing change (2026-12-13) (2026-12-04 to 2026-12-13)
-- URL: https://vercel.com/pricing
-- Receipt: changes/vercel-pricing-2026-12-13.html (Markdown: changes/vercel-pricing-2026-12-13.md)
-- Summary: On 2026-12-13, Vercel Pricing changed wording from "100K / month included" to "50K / month included".
-
-```diff
---- a
-+++ b
-@@ -174,9 +174,9 @@
- Global Config
- Global Config Reads
--100K / month included
-+50K / month included
- $3 per 1M reads
- Custom
- Global Config Writes
--100 writes / month included
-+250 writes / month included
- $1 per 100 writes
- Custom
-```
-
-### Railway Pricing change (2026-12-12) (2026-12-10 to 2026-12-12)
-- URL: https://railway.com/pricing
-- Receipt: changes/railway-pricing-2026-12-12.html (Markdown: changes/railway-pricing-2026-12-12.md)
-- Summary: On 2026-12-12, Railway Pricing changed wording from "Sandboxes & VMs" to "VMs: sandboxes, cloud agents and Express".
-
-```diff
---- a
-+++ b
-@@ -109,45 +109,16 @@
- $0.015 per GB-month
- free egress
--Sandboxes & VMs
--Isolated Linux VMs for agents, builds, and untrusted code. Billed only for the CPU your sandbox actually uses and the memory it holds while running, never for the time it spends waiting. Learn more
-+VMs: sandboxes, cloud agents and Express
-+Isolated Linux VMs for sandboxes, cloud agents and Express runs. You pay for the CPU a VM uses and the memory it holds while it's awake, even when it's idle. Sleeping or destroyed VMs cost nothing. Learn more
- Memory
--$0.00001929 per GB / sec
--about $50 per GB-month, while running
-+$20 per GB-month
-+$0.000463 per GB-minute, while awake
- CPU
--$0.00001929 per vCPU / sec
--about $50 per vCPU-month, active use only
-+$40 per vCPU-month
-+$0.000926 per vCPU-minute, active use only
- Egress
- $0.05 per GB
--for sandboxes
--## Commonly Asked Questions
--Which plan is right for me?
--Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
--What does the Free plan include?
--The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
--Do services on the Free plan sleep or spin down?
--Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
--How does the trial work?
--Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
--How does the Hobby plan included usage work?
--Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
--Does included usage on Hobby accumulate?
--Included usage is reset at the end of every billing cycle and does not accumulate over time.
--How are Railway Websites billed?
--Static Websites and global edge bandwidth across 28 Railway CDN locations are free on every plan, with zero running containers and no sleeping on Free. Dynamic Websites (SSR apps like Next.js, Astro, SvelteKit, or TanStack Start) run behind Railway CDN and bill at standard per-second container rates for CPU, RAM, and origin egress, drawing from the same included plan credits.
--How are sandboxes billed?
--Sandboxes run on Railway's VM primitive and bill on VM rates: $50 per GB of memory per month and $50 per vCPU per month, metered per second, plus $0.05 per GB of egress. You pay for the CPU a sandbox actually uses and the memory it holds while running, not for wall-clock uptime, so a sandbox waiting on a model or a user costs almost nothing. Destroyed sandboxes cost nothing, and an idle timeout destroys forgotten ones automatically. Sandbox usage draws from the same included credit as the rest of your plan.
--How can I get a receipt?
--When you make a payment, you will receive an email with your invoice and receipt attached. You can also find your billing history in Account > Billing.
--How to add company details on my invoice?
--Head to Account > Billing and click 'Manage Subscription'. From there, you can update your billing information, including billing address and Tax ID.
--What payment methods are accepted?
--Railway accepts credit cards for plan subscriptions and usage. We support invoice payments for customers on the Enterprise plan.
--Can I try Railway without a credit card?
--Yes. Neither the trial nor the Free plan requires a credit card. You only need to add a card to upgrade to Hobby or Pro.
--Can I upgrade or downgrade at any time?
--You can upgrade at any time. You get access to the new plan's features and resource limits as soon as the upgrade completes. A downgrade from Pro to Hobby takes effect immediately. Railway prorates the subscription fees for the rest of the cycle.
--What happens when I cancel my subscription?
--When you cancel your subscription, if you're on Hobby or Pro, your plan will remain active through the end of your current billing period, and any usage will be charged at the end of the period. If you are on the Hobby plan and using prepaid credits as your payment method, your subscription will be canceled immediately and any credit balance you may have will be forfeited.
--For more information, check out the docs. .
-+for VMs
-+Deployed services bill at the service rates above, whatever they run on.
- ## Compare features
- Free
-@@ -242,5 +213,5 @@
- 2 vCPU / 2 GB
- 8 vCPU / 8 GB
--32 vCPU / 32 GB
-+24 vCPU / 24 GB
- Custom
- Idle timeout
-@@ -442,2 +413,32 @@
- Dillon Chen
- Founder at Common
-+## Commonly Asked Questions
-+Which plan is right for me?
-+Free is for trying Railway and running a small app at no cost. Hobby is for indie hackers and developers to build and deploy personal projects. Pro is for professional developers and their teams shipping to production. Enterprise is for dev teams building and deploying production applications with large replica size, SLA, and/or compliance needs.
-+What does the Free plan include?
-+The Free plan costs $0 per month and includes $5 of usage credits every month, with no credit card required. Services sleep after a few minutes without outbound traffic and wake on the next request. You get 1 project with up to 3 services, up to 1 vCPU and 0.5 GB of RAM per service, 0.5 GB of volume storage, and one-click Postgres, Redis, MySQL and MongoDB. The Free plan does not expire.
-+Do services on the Free plan sleep or spin down?
-+Container services on the Free plan are serverless: after 5 to 10 minutes without outbound traffic they sleep, and the next request wakes them. Sleep is based on outbound traffic, so a bot holding a WebSocket or a worker polling a queue keeps itself awake. Static Websites run zero containers and never sleep. Hobby and above run always-on.
-+How does the trial work?
-+Every new account starts with a 30-day trial that includes a one-time grant of $5 in credits, with no credit card required. The credits apply to any usage on the platform. When the trial ends or the credits run out, running deployments are stopped. You can then downgrade to the Free plan from the Plans page and redeploy within its limits, or upgrade to Hobby or Pro. If you upgrade while you still have trial credits, the remaining balance carries over to your new plan.
-+How does the Hobby plan included usage work?
-+Your Hobby plan subscription includes $5 of usage per month. If your total usage at the end of your billing period is $5 or less, you will not be charged extra for usage. If your total usage exceeds $5 in any given billing period, you will be charged total usage.
-+Does included usage on Hobby accumulate?
-+Included usage is reset at the end of every billing cycle and does not accumulate over time.
-+How are Railway Websites billed?
-```
-
-### Together AI Pricing change (2026-12-12) (2026-12-11 to 2026-12-12)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-12.html (Markdown: changes/together-pricing-2026-12-12.md)
-- Summary: On 2026-12-12, Together AI Pricing added: "$0.053 + ( varies )".
-
-```diff
---- a
-+++ b
-@@ -227,53 +227,53 @@
- GPT Image 2
- -
--$0.053
-+$0.053 + ( varies )
- -
- Gemini 3.1 Flash Image (Nano Banana 2)
- -
--$0.04657
-+$0.04657 at 512×512 ( varies )
- -
- Nano Banana Pro (Gemini 3 Pro Image)
- -
--$0.134
-+$0.134 at 1K or 2K ( varies )
- -
- FLUX.2 [pro]
- -
--$0.03
-+$0.03 + ( varies )
- -
- Seedream 5.0 Lite
- -
--$0.035
-+$0.035 + ( varies )
- -
- Qwen Image 2.0 Pro
- -
--$0.075
-+$0.075 + ( varies )
- -
- Qwen Image 2.0
- -
--$0.035
-+$0.035 + ( varies )
- -
- Ideogram 4.0
- -
--$0.06
-+$0.06 + ( varies )
- -
- Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite)
- -
--$0.069
-+$0.069 + ( varies )
- 0
- P-Image-Ideogram
- -
--$0.00225
-+$0.00225 + ( varies )
- 0
- Wan 2.6 Image
- -
--$0.03
-+$0.03 + ( varies )
- -
- FLUX.2 [dev]
- -
--$0.0154
-+$0.0154 + ( varies )
- -
- FLUX.2 [flex]
- -
--$0.03
-+$0.03 + ( varies )
- -
- FLUX.2 [max]
-@@ -291,9 +291,9 @@
- Juggernaut Pro Flux
- -
--$0.0049
-+$0.0049 + ( varies )
- -
- GPT Image 1.5
- -
--$0.034
-+$0.034 + ( varies )
- -
 ```
 
 
