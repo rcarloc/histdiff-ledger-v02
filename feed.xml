@@ -4,7 +4,42 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-16T11:57:33+00:00</updated>
+  <updated>2026-12-16T21:29:52+00:00</updated>
+  <entry>
+    <title>Together AI Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16-fe38a1.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16-fe38a1.html</id>
+    <updated>2026-12-16T21:29:52+00:00</updated>
+    <summary>On 2026-12-16, Together AI Pricing changed wording from &quot;$0.20 (cached)&quot; to &quot;Contact Sales&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16-8430ef.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16-8430ef.html</id>
+    <updated>2026-12-16T21:29:52+00:00</updated>
+    <summary>On 2026-12-16, Anthropic Release Notes added: &quot;OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Fly.io Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-16.html</id>
+    <updated>2026-12-16T21:29:52+00:00</updated>
+    <summary>On 2026-12-16, Fly.io Pricing changed wording from &quot;Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan&quot; to &quot;Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Post&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Apify Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16-f30050.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16-f30050.html</id>
+    <updated>2026-12-16T21:29:52+00:00</updated>
+    <summary>On 2026-12-16, Apify Pricing changed wording from &quot;Start small, pay as you grow&quot; to &quot;Value from the web, priced for any size&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Figma Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16-5cea73.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16-5cea73.html</id>
+    <updated>2026-12-16T21:29:52+00:00</updated>
+    <summary>On 2026-12-16, Figma Pricing changed wording from &quot;200 tool calls / day and 10 calls / min&quot; to &quot;5,000 tool calls / day&quot;.</summary>
+  </entry>
   <entry>
     <title>Apify Pricing change (2026-12-16)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html"/>
@@ -109,40 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15.html</id>
     <updated>2026-12-15T10:31:28+00:00</updated>
     <summary>On 2026-12-15, Anthropic Release Notes added: &quot;December 14, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Neon Pricing change (2026-12-15)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-15.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-15.html</id>
-    <updated>2026-12-15T10:31:28+00:00</updated>
-    <summary>On 2026-12-15, Neon Pricing changed wording from &quot;Typical spend: $15 /mo&quot; to &quot;Estimated cost: $16 /mo&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing change (2026-12-15)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-15.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-15.html</id>
-    <updated>2026-12-15T10:31:28+00:00</updated>
-    <summary>On 2026-12-15, Fly.io Pricing changed wording from &quot;Your personal organization can use the Free plan , with $5 of usage every month. Other org&quot; to &quot;Your personal organization can use the Free plan , with $5 of usage every month. Other org&quot;.</summary>
-  </entry>
-  <entry>
-    <title>DeepSeek API Pricing change (2026-12-14)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/deepseek-api-pricing-2026-12-14.html</id>
-    <updated>2026-12-14T14:58:58+00:00</updated>
-    <summary>On 2026-12-14, DeepSeek API Pricing changed wording from &quot;MODEL VERSION | DeepSeek-V4.1-Flash-1017 | DeepSeek-V4-Pro-0813&quot; to &quot;MODEL VERSION | DeepSeek-V4.1-Flash-1214 | DeepSeek-V4-Pro-0813&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Mistral AI Pricing change (2026-12-14)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-14.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-14.html</id>
-    <updated>2026-12-14T04:06:30+00:00</updated>
-    <summary>On 2026-12-14, Mistral AI Pricing updated 2 lines of page text.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-14)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-14.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-14.html</id>
-    <updated>2026-12-14T04:06:30+00:00</updated>
-    <summary>On 2026-12-14, OpenAI Deprecations changed wording from &quot;Before switching production traffic, use the same tasks to compare quality, latency, and c&quot; to &quot;Before switching production traffic, use the same tasks to compare quality, latency, and c&quot;.</summary>
   </entry>
 </feed>

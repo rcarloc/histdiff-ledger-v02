@@ -4,6 +4,205 @@
 
 ## Fresh detected changes
 
+### Together AI Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
+- URL: https://www.together.ai/pricing
+- Receipt: changes/together-pricing-2026-12-16-fe38a1.html (Markdown: changes/together-pricing-2026-12-16-fe38a1.md)
+- Summary: On 2026-12-16, Together AI Pricing changed wording from "$0.20 (cached)" to "Contact Sales".
+
+```diff
+--- a
++++ b
+@@ -156,13 +156,16 @@
+ Kimi K3.1 Pro
+ $2.00
+-$0.20 (cached)
++$0.20
++(cached)
+ $10.00
+ Inkling 2 Small
+ $0.30
+-$0.03 (cached)
++$0.03
++(cached)
+ $1.00
+ DeepSeek V4.1 Flash 1214
+ $0.24
+-$0.0048 (cached)
++$0.0048
++(cached)
+ $0.96
+ Qwen3.8 Flash
+@@ -171,37 +174,46 @@
+ Muse Spark Open 816B A42B
+ $1.25
+-$0.15 (cached)
++$0.15
++(cached)
+ $4.25
+ MiniMax M3.1 Flash
+ $0.15
+-$0.015 (cached)
++$0.015
++(cached)
+ $0.60
+ DeepSeek V4.1 Flash 1017
+ $0.30
+-$0.006 (cached)
++$0.006
++(cached)
+ $1.20
+ Qwen4 Max
+ $1.50
+-$0.075 (cached)
++$0.075
++(cached)
+ $4.50
+ Tencent Hy4
+ $0.83
+-$0.042 (cached)
++$0.042
++(cached)
+ $2.50
+ Step 5
+ $1.00
+-$0.10 (cached)
++$0.10
++(cached)
+ $2.70
+ GLM-5.3-Flash
+ $0.15
+-$0.03 (cached)
++$0.03
++(cached)
+ $0.50
+ NVIDIA Nemotron 3.5 Super VL
+ $0.15
+-$0.02 (cached)
++$0.02
++(cached)
+ $0.50
+ Elorian Glimpse 1.0
+ $0.60
+-$0.06 (cached)
++$0.06
++(cached)
+ $3.00
+ Qwen3.7-Plus
+@@ -213,9 +225,11 @@
+ Kimi K3
+```
+
+### Anthropic Release Notes change (2026-12-16) (2026-12-16 to 2026-12-16)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-16-8430ef.html (Markdown: changes/anthropic-release-notes-2026-12-16-8430ef.md)
+- Summary: On 2026-12-16, Anthropic Release Notes added: "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio".
+
+```diff
+--- a
++++ b
+@@ -1,7 +1,4 @@
+ Release notes
+ # Claude Platform release notes
+-Subscribe
+- Copy page
+-
+ Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
+ Subscribe
+@@ -13,6 +10,11 @@
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
+ ### December 16, 2026
++- OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .
++- In the Compliance API Activity Feed , platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com . Activities recorded before this change keep the whole URL.
++- We've launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.
++- You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app .
+ - API tracing now covers the advisor tool 's calls to its model. Each call has an anthropic.model_request span with the advisor's model and token usage.
+ - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
++- We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
+ ### December 15, 2026
+ - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
+```
+
+### Fly.io Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
+- URL: https://fly.io/docs/about/pricing/
+- Receipt: changes/fly-pricing-2026-12-16.html (Markdown: changes/fly-pricing-2026-12-16.md)
+- Summary: On 2026-12-16, Fly.io Pricing changed wording from "Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan" to "Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Post".
+
+```diff
+--- a
++++ b
+@@ -25,18 +25,18 @@
+ $0.015/GB in Asia Pacific, Oceania, and South America
+ $0.050/GB in Africa and India | Data transfer within a region is free. Different rates apply to some older organizations; see data transfer pricing
+-Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing
++Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Postgres plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing
+ Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free
+ Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice
+ App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders
+-Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use Pay As You Go pricing, or move to a Team plan.
++Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use the Developer plan, or move to a Team plan.
+ ## Plans
+-Every organization is on a plan. Free and Pay As You Go have no monthly fee. On Free, your first $5 of usage each month is covered; on Pay As You Go, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.
++Every organization is on a plan. Free and Developer have no monthly fee. On Free, your first $5 of usage each month is covered; on Developer, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.
+ Plan | Monthly fee | Included usage | Key limits | Support
+ Free | $0 | $5 of usage (with a card) | Personal org only: up to 3 Machines (no performance Machines), 3 Sprites, 5GB volumes, 1 member, Managed Postgres Developer plan only | Community
+-Pay As You Go | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons
++Developer | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons
+ Team | $250 | $150 of usage | 2,500 Machines, 2,500 active Sprites | Standard, included
+-- Free is for your personal organization. If you use more than the month's $5, it moves to Pay As You Go automatically. See Free Plan for the full details.
+-- Pay As You Go has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Pay As You Go unless they move to Team.
+-- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the Pay As You Go rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.
++- Free is for your personal organization. If you use more than the month's $5, it moves to Developer automatically. See Free Plan for the full details.
++- Developer has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Developer unless they move to Team.
++- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the standard rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.
+ You choose or change your plan on the Billing page in the dashboard .
+ ## What does a typical app cost?
+@@ -50,5 +50,5 @@
+ 10GB outbound data to the internet from North America (assumed) | $0.20
+ Total | $9.39
+-The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
++The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer Postgres plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
+ ### A Discord bot or background worker running 24/7
+ Item | Monthly cost
+```
+
+### Apify Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
+- URL: https://apify.com/pricing
+- Receipt: changes/apify-pricing-2026-12-16-f30050.html (Markdown: changes/apify-pricing-2026-12-16-f30050.md)
+- Summary: On 2026-12-16, Apify Pricing changed wording from "Start small, pay as you grow" to "Value from the web, priced for any size".
+
+```diff
+--- a
++++ b
+@@ -3,5 +3,5 @@
+ New
+ Agents can now pay for Actor runs with x402, MPP, or a card
+-# Start small, pay as you grow
++# Value from the web, priced for any size
+ Bill monthly
+ -10%
+```
+
+### Figma Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
+- URL: https://www.figma.com/pricing/
+- Receipt: changes/figma-pricing-2026-12-16-5cea73.html (Markdown: changes/figma-pricing-2026-12-16-5cea73.md)
+- Summary: On 2026-12-16, Figma Pricing changed wording from "200 tool calls / day and 10 calls / min" to "5,000 tool calls / day".
+
+```diff
+--- a
++++ b
+@@ -510,7 +510,7 @@
+ Let AI agents access Figma context to generate code and make edits to Design, FigJam, Slides, and Make files. Rate limits vary by seat and plan.
+ 20 tool calls / month
+-200 tool calls / day and 10 calls / min
+-200 tool calls / day and 15 calls / min
+-600 tool calls / day and 20 calls / min
++5,000 tool calls / day
++7,500 tool calls / day
++10,000 tool calls / day
+ Live embeds
+ Embed live Figma designs and prototypes wherever you need them.
+```
+
 ### Apify Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
 - URL: https://apify.com/pricing
 - Receipt: changes/apify-pricing-2026-12-16.html (Markdown: changes/apify-pricing-2026-12-16.md)
@@ -336,261 +535,6 @@
 -DeutschEnglishFrançaisEspañolPortuguês日本語
  # The first and last auth platform you'll ever need
  Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+
-```
-
-### Anthropic Release Notes change (2026-12-15) (2026-12-15 to 2026-12-15)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-15-19003d.html (Markdown: changes/anthropic-release-notes-2026-12-15-19003d.md)
-- Summary: On 2026-12-15, Anthropic Release Notes added: "December 15, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,7 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 15, 2026
-+- The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
-+- The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider's changelog for the full list and the steps.
- ### December 14, 2026
- - The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.
-```
-
-### Apify Pricing change (2026-12-15) (2026-12-01 to 2026-12-15)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-12-15.html (Markdown: changes/apify-pricing-2026-12-15.md)
-- Summary: On 2026-12-15, Apify Pricing changed wording from "Flexible plan + pay as you go" to "Start small, pay as you grow".
-
-```diff
---- a
-+++ b
-@@ -3,5 +3,5 @@
- New
- Agents can now pay for Actor runs with x402, MPP, or a card
--# Flexible plan + pay as you go
-+# Start small, pay as you grow
- Bill monthly
- -10%
-@@ -9,39 +9,64 @@
- ## Free
- $0
--$5 to spend in Apify Store or on your own Actors
--$0.2 per compute unit
-+$5 free usage, renews monthly
-+-
-+Full Apify Store access
-+-
-+No pay as you go
-+-
-+Standard Store prices
-+-
- Community support
--No Apify Store discount
- Start for free
--No credit card required.
-+No credit card required
- ## Starter
- $19
--/ month + pay as you go
--$19 to spend in Apify Store or on your own Actors
--$0.2 per compute unit
-+/ month
-+Everything in Free, plus:
-+-
-+$19 worth of usage
-+-
-+Pay as you go
-+-
-+Store discounts
-+-
- Chat support
--Bronze Apify Store discount
- Choose plan
- ## Scale
-+Recommended
- $199
--/ month + pay as you go
--$199 to spend in Apify Store or on your own Actors
--$0.16 per compute unit
-+/ month
-+Everything in Starter, plus:
-+-
-+$199 worth of usage
-+-
-+Pay as you go
-+-
-+Larger Store discounts
-+-
- Priority chat support
--Silver Apify Store discount
- Choose plan
- ## Business
- $999
--/ month + pay as you go
--$999 to spend in Apify Store or on your own Actors
--$0.13 per compute unit
-+/ month
-+Everything in Scale, plus:
-+-
-+$999 worth of usage
-+-
-+Pay as you go
-+-
-+Largest Store discounts
-+-
- Account manager
--Gold Apify Store discount
- Choose plan
- ## Need a custom plan?
-```
-
-### Together AI Pricing change (2026-12-15) (2026-12-12 to 2026-12-15)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-15.html (Markdown: changes/together-pricing-2026-12-15.md)
-- Summary: On 2026-12-15, Together AI Pricing changed wording from "DeepSeek V4.1 Flash 1017" to "DeepSeek V4.1 Flash 1017".
-
-```diff
---- a
-+++ b
-@@ -40,9 +40,4 @@
- (cached)
- $3.96
--DeepSeek V4.1 Flash 1017
--$0.30
--$0.006
--(cached)
--$1.20
- Kimi K3.1 Pro
- $2.00
-@@ -73,4 +68,9 @@
- (cached)
- $0.60
-+DeepSeek V4.1 Flash 1017
-+$0.30
-+$0.006
-+(cached)
-+$1.20
- Qwen4 Max
- $1.50
-@@ -134,4 +134,7 @@
- (cached)
- $1.50
-+Qwen3.5 9B
-+$0.17
-+$0.25
- DeepSeek V4.1 Flash
- $0.30
-@@ -139,7 +142,4 @@
- (cached)
- $1.20
--Qwen3.5 9B
--$0.17
--$0.25
- Qwen3.6-Plus
- $0.50
-@@ -149,8 +149,4 @@
- Input
- output
--DeepSeek V4.1 Flash 1017
--$0.30
--$0.006 (cached)
--$1.20
- Kimi K3.1 Pro
- $2.00
-@@ -172,4 +168,8 @@
- $0.015 (cached)
- $0.60
-+DeepSeek V4.1 Flash 1017
-+$0.30
-+$0.006 (cached)
-+$1.20
- Qwen4 Max
- $1.50
-@@ -210,11 +210,11 @@
- $0.04 (cached)
- $1.50
-+Qwen3.5 9B
-+$0.17
-+$0.25
- DeepSeek V4.1 Flash
- $0.30
- $0.006 (cached)
- $1.20
--Qwen3.5 9B
--$0.17
--$0.25
- Qwen3.6-Plus
- $0.50
-@@ -580,8 +580,5 @@
- Price per GPU
- NVIDIA HGX B200
--PROMO
--Promotion valid until 12/14/2026
- $11.00
--$9.00
- ## Fine-Tuning
- Train open-source models for real production use.
-```
-
-### OpenAI Deprecations change (2026-12-15) (2026-12-14 to 2026-12-15)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-15.html (Markdown: changes/openai-deprecations-2026-12-15.md)
-- Summary: On 2026-12-15, OpenAI Deprecations changed wording from "Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026" to "If you need training history, list each job's events and save them with the job's id . Whi".
-
-```diff
---- a
-+++ b
-@@ -14,10 +14,4 @@
- ## Upcoming deprecations
- Shutdown date | Affected model | Status | Recommended replacement | Notice date
--Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026
--Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | Deprecated | gpt-6.1-terra | Jun 11, 2026
--Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | Deprecated | gpt-6-luna | Jun 11, 2026
--Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
--Dec 11, 2026 | o3 , o3-2025-04-16 | Deprecated | gpt-6.2-sol | Jun 11, 2026
--Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | Deprecated | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
- Jan 6, 2027 | tts-1 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
- Jan 6, 2027 | tts-1-hd | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
-@@ -78,4 +72,5 @@
- - List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.
- - Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.
-+- If you need training history, list each job's events and save them with the job's id . While has_more is true , pass the last event's id as after to get the next page.
- - If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .
- - Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
-@@ -93,4 +88,10 @@
- ## Past deprecations
- Shutdown date | Affected model or feature | Listed replacement | Notice date
-+Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | gpt-6.2-sol | Jun 11, 2026
-+Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | gpt-6.1-terra | Jun 11, 2026
-+Dec 11, 2026 | gpt-5-nano , gpt-5-nano-2025-08-07 | gpt-6-luna | Jun 11, 2026
-+Dec 11, 2026 | gpt-5-pro , gpt-5-pro-2025-10-06 | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
-+Dec 11, 2026 | o3 , o3-2025-04-16 | gpt-6.2-sol | Jun 11, 2026
-+Dec 11, 2026 | o3-pro , o3-pro-2025-06-10 | gpt-6.2-sol ( reasoning.mode: pro ) in the Responses API | Jun 11, 2026
- Dec 1, 2026 | gpt-image-1-mini | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
- Dec 1, 2026 | gpt-image-1.5 , gpt-image-1.5-2025-12-16 | gpt-image-2.6-sunburst or gpt-image-2.6-flare | Jun 2, 2026
-```
-
-### Anthropic Release Notes change (2026-12-15) (2026-12-12 to 2026-12-15)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-15.html (Markdown: changes/anthropic-release-notes-2026-12-15.md)
-- Summary: On 2026-12-15, Anthropic Release Notes added: "December 14, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,4 +12,6 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 14, 2026
-+- The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure . SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.
- ### December 11, 2026
- - The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience .
-@@ -17,4 +19,5 @@
- - You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization's usage and cost. List your tag keys, add values to a tag key's list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags .
- - The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests' prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.
-+- You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag .
- ### December 9, 2026
- - We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .
 ```
 
 

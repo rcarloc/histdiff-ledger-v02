@@ -1,5 +1,118 @@
 [
   {
+    "slug": "together-pricing",
+    "name": "Together AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.together.ai/pricing",
+    "file": "changes/together-pricing-2026-12-16-fe38a1.html",
+    "summary": "On 2026-12-16, Together AI Pricing changed wording from \"$0.20 (cached)\" to \"Contact Sales\".",
+    "timestamp_a": "2026-12-16T06:18:55+00:00",
+    "timestamp_b": "2026-12-16T21:29:52+00:00",
+    "sha256_a": "26e00e51937b0321fb2f882adff5182db9b115610af06068212448e26c8f00e7",
+    "sha256_b": "fe38a161c7835bbd8fb1f3f83530088c51fc92bd8dcc7e809966e9f47e33a732",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261216011312",
+      "archive_url": "https://web.archive.org/web/20261216011312id_/https://www.together.ai/pricing",
+      "cdx_digest": "FQWUAJEMTS4U6SNMN6XDVLKZDCOBOKBQ"
+    },
+    "word_count_b": 1672,
+    "change_ratio": 0.0803,
+    "unified_diff": "--- a\n+++ b\n@@ -156,13 +156,16 @@\n Kimi K3.1 Pro\n $2.00\n-$0.20 (cached)\n+$0.20\n+(cached)\n $10.00\n Inkling 2 Small\n $0.30\n-$0.03 (cached)\n+$0.03\n+(cached)\n $1.00\n DeepSeek V4.1 Flash 1214\n $0.24\n-$0.0048 (cached)\n+$0.0048\n+(cached)\n $0.96\n Qwen3.8 Flash\n@@ -171,37 +174,46 @@\n Muse Spark Open 816B A42B\n $1.25\n-$0.15 (cached)\n+$0.15\n+(cached)\n $4.25\n MiniMax M3.1 Flash\n $0.15\n-$0.015 (cached)\n+$0.015\n+(cached)\n $0.60\n DeepSeek V4.1 Flash 1017\n $0.30\n-$0.006 (cached)\n+$0.006\n+(cached)\n $1.20\n Qwen4 Max\n $1.50\n-$0.075 (cached)\n+$0.075\n+(cached)\n $4.50\n Tencent Hy4\n $0.83\n-$0.042 (cached)\n+$0.042\n+(cached)\n $2.50\n Step 5\n $1.00\n-$0.10 (cached)\n+$0.10\n+(cached)\n $2.70\n GLM-5.3-Flash\n $0.15\n-$0.03 (cached)\n+$0.03\n+(cached)\n $0.50\n NVIDIA Nemotron 3.5 Super VL\n $0.15\n-$0.02 (cached)\n+$0.02\n+(cached)\n $0.50\n Elorian Glimpse 1.0\n $0.60\n-$0.06 (cached)\n+$0.06\n+(cached)\n $3.00\n Qwen3.7-Plus\n@@ -213,9 +225,11 @@\n Kimi K3\n $3.00\n-$0.30 (cached)\n+$0.30\n+(cached)\n $15.00\n Muse Glimmer 30B\n $0.35\n-$0.04 (cached)\n+$0.04\n+(cached)\n $1.50\n Qwen3.5 9B\n@@ -224,5 +238,6 @@\n DeepSeek V4.1 Flash\n $0.30\n-$0.006 (cached)\n+$0.006\n+(cached)\n $1.20\n Qwen3.6-Plus\n@@ -478,20 +493,20 @@\n NVIDIA HGX H100\n $5.49\n-Contact sales\n+Contact Sales\n NVIDIA HGX H200\n $5.99\n-Contact sales\n+Contact Sales\n NVIDIA HGX B200\n $9.29\n-Contact sales\n+Contact Sales\n NVIDIA HGX B300\n $11.49\n-Contact sales\n+Contact Sales\n NVIDIA GB200 NVL72\n-Contact us\n-Contact sales\n+Contact Sales\n+Contact Sales\n NVIDIA GB300 NVL72\n $15.79\n-Contact sales\n+Contact Sales\n ## GPU Clusters\n Limited offer\n@@ -556,8 +571,4 @@\n Capacity is checked live and refreshes every minute.\n *Promotion valid for new 31-90 day H100 reservations starting 12/10-12/19/2026 (PT). The promo rate applies for the full reservation and cannot be combined with custom or contract pricing.\n-## Need more GPU capacity?\n-Reserve a dedicated cluster for 3-90 days, or talk to our team about GB200 and GB300 NVL72, larger clusters and longer terms.\n-Contact Us\n-Sign In\n ## Sandbox\n Code Sandbox"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-16-8430ef.html",
+    "summary": "On 2026-12-16, Anthropic Release Notes added: \"OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio\".",
+    "timestamp_a": "2026-12-16T06:18:55+00:00",
+    "timestamp_b": "2026-12-16T21:29:52+00:00",
+    "sha256_a": "fb2693116bd8d9fcb473f27a8b82e3ed561a052115b91d79180e01895163589a",
+    "sha256_b": "8430ef9a694a8b8fc91193757879abf11ae7e49b341692cad0bc1eaa072b0eb8",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "word_count_b": 19958,
+    "change_ratio": 0.0126,
+    "unified_diff": "--- a\n+++ b\n@@ -1,7 +1,4 @@\n Release notes\n # Claude Platform release notes\n-Subscribe\n- Copy page\n-\n Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.\n Subscribe\n@@ -13,6 +10,11 @@\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n ### December 16, 2026\n+- OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .\n+- In the Compliance API Activity Feed , platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com . Activities recorded before this change keep the whole URL.\n+- We've launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.\n+- You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app .\n - API tracing now covers the advisor tool 's calls to its model. Each call has an anthropic.model_request span with the advisor's model and token usage.\n - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .\n+- We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.\n ### December 15, 2026\n - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes ."
+  },
+  {
+    "slug": "fly-pricing",
+    "name": "Fly.io Pricing",
+    "category": "Dev Pricing",
+    "url": "https://fly.io/docs/about/pricing/",
+    "file": "changes/fly-pricing-2026-12-16.html",
+    "summary": "On 2026-12-16, Fly.io Pricing changed wording from \"Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan\" to \"Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Post\".",
+    "timestamp_a": "2026-12-15T10:31:28+00:00",
+    "timestamp_b": "2026-12-16T21:29:52+00:00",
+    "sha256_a": "78cdef3e1afd825b1a4c9ed93d02513e8e84ec37f1bb505872106ee9e8b83e56",
+    "sha256_b": "9879138cdfe05925ea5fe454caeede299856af062589cc6151214b2993a60636",
+    "wayback_a": {
+      "timestamp": "20260917184311",
+      "archive_url": "https://web.archive.org/web/20260917184311id_/https://fly.io/docs/about/pricing/",
+      "cdx_digest": "CSWQXVNPSDLOU7JCZKGCLSYJOF7G2ZB3"
+    },
+    "wayback_b": {
+      "timestamp": "20260917184311",
+      "archive_url": "https://web.archive.org/web/20260917184311id_/https://fly.io/docs/about/pricing/",
+      "cdx_digest": "CSWQXVNPSDLOU7JCZKGCLSYJOF7G2ZB3"
+    },
+    "word_count_b": 3742,
+    "change_ratio": 0.0874,
+    "unified_diff": "--- a\n+++ b\n@@ -25,18 +25,18 @@\n $0.015/GB in Asia Pacific, Oceania, and South America\n $0.050/GB in Africa and India | Data transfer within a region is free. Different rates apply to some older organizations; see data transfer pricing\n-Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing\n+Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Postgres plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing\n Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free\n Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice\n App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders\n-Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use Pay As You Go pricing, or move to a Team plan.\n+Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use the Developer plan, or move to a Team plan.\n ## Plans\n-Every organization is on a plan. Free and Pay As You Go have no monthly fee. On Free, your first $5 of usage each month is covered; on Pay As You Go, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.\n+Every organization is on a plan. Free and Developer have no monthly fee. On Free, your first $5 of usage each month is covered; on Developer, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.\n Plan | Monthly fee | Included usage | Key limits | Support\n Free | $0 | $5 of usage (with a card) | Personal org only: up to 3 Machines (no performance Machines), 3 Sprites, 5GB volumes, 1 member, Managed Postgres Developer plan only | Community\n-Pay As You Go | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons\n+Developer | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons\n Team | $250 | $150 of usage | 2,500 Machines, 2,500 active Sprites | Standard, included\n-- Free is for your personal organization. If you use more than the month's $5, it moves to Pay As You Go automatically. See Free Plan for the full details.\n-- Pay As You Go has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Pay As You Go unless they move to Team.\n-- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the Pay As You Go rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.\n+- Free is for your personal organization. If you use more than the month's $5, it moves to Developer automatically. See Free Plan for the full details.\n+- Developer has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Developer unless they move to Team.\n+- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the standard rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.\n You choose or change your plan on the Billing page in the dashboard .\n ## What does a typical app cost?\n@@ -50,5 +50,5 @@\n 10GB outbound data to the internet from North America (assumed) | $0.20\n Total | $9.39\n-The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .\n+The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer Postgres plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .\n ### A Discord bot or background worker running 24/7\n Item | Monthly cost"
+  },
+  {
+    "slug": "apify-pricing",
+    "name": "Apify Pricing",
+    "category": "Dev Pricing",
+    "url": "https://apify.com/pricing",
+    "file": "changes/apify-pricing-2026-12-16-f30050.html",
+    "summary": "On 2026-12-16, Apify Pricing changed wording from \"Start small, pay as you grow\" to \"Value from the web, priced for any size\".",
+    "timestamp_a": "2026-12-16T11:57:33+00:00",
+    "timestamp_b": "2026-12-16T21:29:52+00:00",
+    "sha256_a": "24e50f0046de201bcb425e6fa6af1d0767eb5a7f41d27c9674a19d56cd8601eb",
+    "sha256_b": "f300501659b5d45d23e8f6584711a187ecb5b1f61f9f457951c6251f0b720a06",
+    "wayback_a": {
+      "timestamp": "20261216114134",
+      "archive_url": "https://web.archive.org/web/20261216114134id_/https://apify.com/pricing",
+      "cdx_digest": "PKQPSS4LCPI36UGDRIWBRFCQH73V2PF3"
+    },
+    "wayback_b": {
+      "timestamp": "20261216213017",
+      "archive_url": "https://web.archive.org/web/20261216213017id_/https://apify.com/pricing",
+      "cdx_digest": "HNHHJ36TMCR6JOW5M2ICN63WPIRD6HVN"
+    },
+    "word_count_b": 2145,
+    "change_ratio": 0.0056,
+    "unified_diff": "--- a\n+++ b\n@@ -3,5 +3,5 @@\n New\n Agents can now pay for Actor runs with x402, MPP, or a card\n-# Start small, pay as you grow\n+# Value from the web, priced for any size\n Bill monthly\n -10%"
+  },
+  {
+    "slug": "figma-pricing",
+    "name": "Figma Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://www.figma.com/pricing/",
+    "file": "changes/figma-pricing-2026-12-16-5cea73.html",
+    "summary": "On 2026-12-16, Figma Pricing changed wording from \"200 tool calls / day and 10 calls / min\" to \"5,000 tool calls / day\".",
+    "timestamp_a": "2026-12-16T06:18:55+00:00",
+    "timestamp_b": "2026-12-16T21:29:52+00:00",
+    "sha256_a": "57097989bca7f8d2cf0d90e5e8021df2a826ab1913bd345a8fd8d9bcbd849f44",
+    "sha256_b": "5cea7343bafe42d024d64280e4ca2b8edcae2c94000b4aec393309f9536ec8ea",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261216213000",
+      "archive_url": "https://web.archive.org/web/20261216213000id_/https://www.figma.com/pricing/",
+      "cdx_digest": "T4YPKO7HNSJLAPK723VITDO3NAIC2VG5"
+    },
+    "word_count_b": 4030,
+    "change_ratio": 0.0089,
+    "unified_diff": "--- a\n+++ b\n@@ -510,7 +510,7 @@\n Let AI agents access Figma context to generate code and make edits to Design, FigJam, Slides, and Make files. Rate limits vary by seat and plan.\n 20 tool calls / month\n-200 tool calls / day and 10 calls / min\n-200 tool calls / day and 15 calls / min\n-600 tool calls / day and 20 calls / min\n+5,000 tool calls / day\n+7,500 tool calls / day\n+10,000 tool calls / day\n Live embeds\n Embed live Figma designs and prototypes wherever you need them."
+  },
+  {
     "slug": "apify-pricing",
     "name": "Apify Pricing",
     "category": "Dev Pricing",
