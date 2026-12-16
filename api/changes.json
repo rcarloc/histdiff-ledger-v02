@@ -1,7 +1,33 @@
 {
-  "generated_utc": "2026-12-16T06:18:55+00:00",
-  "count": 98,
+  "generated_utc": "2026-12-16T11:57:33+00:00",
+  "count": 99,
   "changes": [
+    {
+      "slug": "apify-pricing",
+      "name": "Apify Pricing",
+      "category": "Dev Pricing",
+      "headline": "Apify Pricing change (2026-12-16)",
+      "summary": "On 2026-12-16, Apify Pricing changed wording from \"Both models draw on the platform usage credits included in your plan, and excess usage is \" to \"Both models draw on the platform usage credits included in your plan. When they run out, A\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://apify.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.md",
+      "timestamp_a": "2026-12-15T19:53:24+00:00",
+      "timestamp_b": "2026-12-16T11:57:33+00:00",
+      "wayback_a": {
+        "timestamp": "20261215195335",
+        "archive_url": "https://web.archive.org/web/20261215195335id_/https://apify.com/pricing",
+        "cdx_digest": "2OFYWELE7FXHLTOHISMWUVAF3GQER4GE"
+      },
+      "wayback_b": {
+        "timestamp": "20261216114134",
+        "archive_url": "https://web.archive.org/web/20261216114134id_/https://apify.com/pricing",
+        "cdx_digest": "PKQPSS4LCPI36UGDRIWBRFCQH73V2PF3"
+      },
+      "word_count_b": 2143,
+      "change_ratio": 0.0056
+    },
     {
       "slug": "cloudflare-r2-pricing",
       "name": "Cloudflare R2 Pricing",

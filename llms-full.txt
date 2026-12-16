@@ -4,6 +4,23 @@
 
 ## Fresh detected changes
 
+### Apify Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
+- URL: https://apify.com/pricing
+- Receipt: changes/apify-pricing-2026-12-16.html (Markdown: changes/apify-pricing-2026-12-16.md)
+- Summary: On 2026-12-16, Apify Pricing changed wording from "Both models draw on the platform usage credits included in your plan, and excess usage is " to "Both models draw on the platform usage credits included in your plan. When they run out, A".
+
+```diff
+--- a
++++ b
+@@ -327,5 +327,5 @@
+ Pay per event - you pay a fixed price for the events the Actor's developer defines, such as starting the Actor or returning a single result. Most pay-per-event Actors include the Apify platform usage in the event price, but some charge for it separately, so check the pricing section on the Actor's page.
+ Pay per usage - the developer charges nothing on top, and you only pay for the platform usage consumed by the Actor's runs: compute units, data transfer, storage operations, and residential or SERP proxies.
+-Both models draw on the platform usage credits included in your plan, and excess usage is charged to your next invoice. Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
++Both models draw on the platform usage credits included in your plan. When they run out, Apify services pause. On a paid plan, you can raise your usage limit and pay as you go (see below). Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
+ The exact platform usage depends on the specific Actor, the type of job it performs, how often it runs, and for how long. The easiest way to find out the platform usage of an Actor is to perform a test run. You can then review your platform usage in your Billing settings and figure out the best subscription plan for your needs.
+ For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
+```
+
 ### Cloudflare R2 Pricing change (2026-12-16) (2026-12-08 to 2026-12-16)
 - URL: https://developers.cloudflare.com/r2/pricing/
 - Receipt: changes/cloudflare-r2-pricing-2026-12-16.html (Markdown: changes/cloudflare-r2-pricing-2026-12-16.md)
@@ -574,94 +591,6 @@
 +- You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See Report usage and cost by project and project tag .
  ### December 9, 2026
  - We've added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply . See Custom tools .
-```
-
-### Neon Pricing change (2026-12-15) (2026-12-08 to 2026-12-15)
-- URL: https://neon.tech/pricing
-- Receipt: changes/neon-pricing-2026-12-15.html (Markdown: changes/neon-pricing-2026-12-15.md)
-- Summary: On 2026-12-15, Neon Pricing changed wording from "Typical spend: $15 /mo" to "Estimated cost: $16 /mo".
-
-```diff
---- a
-+++ b
-@@ -34,6 +34,6 @@
- ### Launch
- Usage-based
--Typical spend: $15 /mo
--Based on: Intermittent load, 1 GB
-+Estimated cost: $16 /mo
-+Based on: Side project or MVP
- Get started
- Lakebase Postgres
-@@ -64,6 +64,6 @@
- ### Scale
- Usage-based
--Typical spend: $701 /mo
--Based on: High load, 100 GB
-+Estimated cost: $932 /mo
-+Based on: Production SaaS at scale
- Get started
- Lakebase Postgres
-@@ -104,4 +104,116 @@
- Sponsorship for the open source you maintain.
- Learn more about Open source projects
-+## What a full backend costs on Neon
-+Neon charges for usage, with no monthly minimum or per-project fee. These five estimates cover Postgres, Auth, Object Storage, Functions, and egress.
-+- Side project or MVP
-+- SaaS with paying users
-+- AI agent app, a backend per user
-+- Production SaaS at scale
-+- High-traffic platform
-+Low load
-+### Side project or MVP
-+An app with its first users, used a few hours a day. Users sign in, upload files, and a few webhooks run in the background.
-+Launch $16 /mo
-+Neon setup
-+One project with a production branch that scales to zero when idle, plus short-lived preview branches.
-+Database
-+One Postgres database, 1 GB. Active about 9 hours a day, mostly at 0.25 to 1 CU (≈1 to 4 GB RAM), peaking at 2 CU (≈8 GB RAM). Scales to zero when idle: 140 CU-hours a month.
-+Users
-+1,000 monthly active users, with email and social sign-in.
-+Files
-+2 GB stored in Object Storage.
-+Functions
-+100,000 API and webhook calls a month, about 0.25 s each.
-+Egress
-+10 GB a month.
-+Branches
-+Production, plus preview branches that live a few hours.
-+Intermittent load
-+### SaaS with paying users
-+A small B2B SaaS with steady traffic during the day and background jobs at night. The production database stays on around the clock.
-+Launch $26 /mo
-+Neon setup
-+One project with an always-on production branch, plus a staging branch kept all month that scales to zero when nobody is testing.
-+Database
-+One Postgres database, 5 GB. Always on (730 hours a month), mostly at 0.25 CU (≈1 GB RAM), with short bursts to 0.5 CU (≈2 GB RAM): 190 CU-hours a month.
-+Users
-+10,000 monthly active users.
-+Files
-+25 GB stored in Object Storage.
-+Functions
-+1 million API calls and background jobs a month, about 0.25 s each.
-+Egress
-+50 GB a month.
-+Branches
-+Production, plus one staging branch kept all month, used about 30 minutes a day.
-+Medium load
-+### AI agent app, a backend per user
-+An AI agent app where each user's agent deploys its own isolated backend (memory, tool results, and files).
-+Launch $94 /mo
-+Scale $180 /mo
-+Neon setup
-+One project per creator. Each of the 100 backends has its own Postgres compute that scales to zero when idle. Functions run the agent loop. Usage and prices cover all 100 projects.
-+Database
-+100 separate Postgres databases, 100 MB each (10 GB in total). Each one is active about an hour a day at 0.25 CU (≈1 GB RAM) and idle the rest: 720 CU-hours a month in total.
-+Users
-+100 creators serving 5,000 monthly active users across all projects.
-+Files
-+50 GB stored in Object Storage.
-+Functions
 ```
 
 

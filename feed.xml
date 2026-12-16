@@ -4,7 +4,14 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-16T06:18:55+00:00</updated>
+  <updated>2026-12-16T11:57:33+00:00</updated>
+  <entry>
+    <title>Apify Pricing change (2026-12-16)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html</id>
+    <updated>2026-12-16T11:57:33+00:00</updated>
+    <summary>On 2026-12-16, Apify Pricing changed wording from &quot;Both models draw on the platform usage credits included in your plan, and excess usage is &quot; to &quot;Both models draw on the platform usage credits included in your plan. When they run out, A&quot;.</summary>
+  </entry>
   <entry>
     <title>Cloudflare R2 Pricing change (2026-12-16)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-16.html"/>
@@ -137,12 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-14.html</id>
     <updated>2026-12-14T04:06:30+00:00</updated>
     <summary>On 2026-12-14, OpenAI Deprecations changed wording from &quot;Before switching production traffic, use the same tasks to compare quality, latency, and c&quot; to &quot;Before switching production traffic, use the same tasks to compare quality, latency, and c&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-13)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-13.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-13.html</id>
-    <updated>2026-12-13T05:00:12+00:00</updated>
-    <summary>On 2026-12-13, OpenAI Deprecations changed wording from &quot;In Upcoming deprecations , look for your model ID in the Affected model column. For a fine&quot; to &quot;In Upcoming deprecations and Past deprecations , look for the exact model ID from your req&quot;.</summary>
   </entry>
 </feed>

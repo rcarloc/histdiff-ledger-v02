@@ -1,5 +1,30 @@
 [
   {
+    "slug": "apify-pricing",
+    "name": "Apify Pricing",
+    "category": "Dev Pricing",
+    "url": "https://apify.com/pricing",
+    "file": "changes/apify-pricing-2026-12-16.html",
+    "summary": "On 2026-12-16, Apify Pricing changed wording from \"Both models draw on the platform usage credits included in your plan, and excess usage is \" to \"Both models draw on the platform usage credits included in your plan. When they run out, A\".",
+    "timestamp_a": "2026-12-15T19:53:24+00:00",
+    "timestamp_b": "2026-12-16T11:57:33+00:00",
+    "sha256_a": "0064b0b27b93bb75d777f63f7751436c9050d0911b0f5b80ae1b43adc51afd19",
+    "sha256_b": "24e50f0046de201bcb425e6fa6af1d0767eb5a7f41d27c9674a19d56cd8601eb",
+    "wayback_a": {
+      "timestamp": "20261215195335",
+      "archive_url": "https://web.archive.org/web/20261215195335id_/https://apify.com/pricing",
+      "cdx_digest": "2OFYWELE7FXHLTOHISMWUVAF3GQER4GE"
+    },
+    "wayback_b": {
+      "timestamp": "20261216114134",
+      "archive_url": "https://web.archive.org/web/20261216114134id_/https://apify.com/pricing",
+      "cdx_digest": "PKQPSS4LCPI36UGDRIWBRFCQH73V2PF3"
+    },
+    "word_count_b": 2143,
+    "change_ratio": 0.0056,
+    "unified_diff": "--- a\n+++ b\n@@ -327,5 +327,5 @@\n Pay per event - you pay a fixed price for the events the Actor's developer defines, such as starting the Actor or returning a single result. Most pay-per-event Actors include the Apify platform usage in the event price, but some charge for it separately, so check the pricing section on the Actor's page.\n Pay per usage - the developer charges nothing on top, and you only pay for the platform usage consumed by the Actor's runs: compute units, data transfer, storage operations, and residential or SERP proxies.\n-Both models draw on the platform usage credits included in your plan, and excess usage is charged to your next invoice. Reading from or writing to a run's dataset after the run finishes also counts as platform usage.\n+Both models draw on the platform usage credits included in your plan. When they run out, Apify services pause. On a paid plan, you can raise your usage limit and pay as you go (see below). Reading from or writing to a run's dataset after the run finishes also counts as platform usage.\n The exact platform usage depends on the specific Actor, the type of job it performs, how often it runs, and for how long. The easiest way to find out the platform usage of an Actor is to perform a test run. You can then review your platform usage in your Billing settings and figure out the best subscription plan for your needs.\n For a full breakdown of both models, see Apify Store . If you need advice, please contact us ."
+  },
+  {
     "slug": "cloudflare-r2-pricing",
     "name": "Cloudflare R2 Pricing",
     "category": "Cloud Pricing",
