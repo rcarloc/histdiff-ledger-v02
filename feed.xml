@@ -4,7 +4,28 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-16T21:29:52+00:00</updated>
+  <updated>2026-12-17T06:44:02+00:00</updated>
+  <entry>
+    <title>OpenAI Deprecations change (2026-12-17)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-17.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-17.html</id>
+    <updated>2026-12-17T06:44:02+00:00</updated>
+    <summary>On 2026-12-17, OpenAI Deprecations changed wording from &quot;Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine&quot; to &quot;The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-17)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.html</id>
+    <updated>2026-12-17T06:44:02+00:00</updated>
+    <summary>On 2026-12-17, Anthropic Release Notes added: &quot;The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-17)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.html</id>
+    <updated>2026-12-17T06:44:02+00:00</updated>
+    <summary>On 2026-12-17, Vercel Limits changed wording from &quot;Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | &quot; to &quot;Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | &quot;.</summary>
+  </entry>
   <entry>
     <title>Together AI Pricing change (2026-12-16)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16-fe38a1.html"/>
@@ -123,26 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-15.html</id>
     <updated>2026-12-15T19:53:24+00:00</updated>
     <summary>On 2026-12-15, Apify Pricing changed wording from &quot;Flexible plan + pay as you go&quot; to &quot;Start small, pay as you grow&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-15)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-15.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-15.html</id>
-    <updated>2026-12-15T10:31:28+00:00</updated>
-    <summary>On 2026-12-15, Together AI Pricing changed wording from &quot;DeepSeek V4.1 Flash 1017&quot; to &quot;DeepSeek V4.1 Flash 1017&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-15)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-15.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-15.html</id>
-    <updated>2026-12-15T10:31:28+00:00</updated>
-    <summary>On 2026-12-15, OpenAI Deprecations changed wording from &quot;Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | Deprecated | gpt-6.2-sol | Jun 11, 2026&quot; to &quot;If you need training history, list each job&#x27;s events and save them with the job&#x27;s id . Whi&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-15)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-15.html</id>
-    <updated>2026-12-15T10:31:28+00:00</updated>
-    <summary>On 2026-12-15, Anthropic Release Notes added: &quot;December 14, 2026&quot;.</summary>
   </entry>
 </feed>

@@ -1,7 +1,77 @@
 {
-  "generated_utc": "2026-12-16T21:29:52+00:00",
-  "count": 104,
+  "generated_utc": "2026-12-17T06:44:02+00:00",
+  "count": 107,
   "changes": [
+    {
+      "slug": "openai-deprecations",
+      "name": "OpenAI Deprecations",
+      "category": "AI Docs",
+      "headline": "OpenAI Deprecations change (2026-12-17)",
+      "summary": "On 2026-12-17, OpenAI Deprecations changed wording from \"Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine\" to \"The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://platform.openai.com/docs/deprecations",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-17.md",
+      "timestamp_a": "2026-12-15T10:31:28+00:00",
+      "timestamp_b": "2026-12-17T06:44:02+00:00",
+      "wayback_a": {
+        "timestamp": "20260201152859",
+        "archive_url": "https://web.archive.org/web/20260201152859id_/https://platform.openai.com/docs/deprecations",
+        "cdx_digest": "GWSYEKNJC5IU3L24NL7VKZLGECWOKI3C"
+      },
+      "wayback_b": null,
+      "word_count_b": 3649,
+      "change_ratio": 0.0752
+    },
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-17)",
+      "summary": "On 2026-12-17, Anthropic Release Notes added: \"The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.md",
+      "timestamp_a": "2026-12-16T21:29:52+00:00",
+      "timestamp_b": "2026-12-17T06:44:02+00:00",
+      "wayback_a": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "wayback_b": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "word_count_b": 20056,
+      "change_ratio": 0.0031
+    },
+    {
+      "slug": "vercel-limits",
+      "name": "Vercel Limits",
+      "category": "Dev Docs",
+      "headline": "Vercel Limits change (2026-12-17)",
+      "summary": "On 2026-12-17, Vercel Limits changed wording from \"Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | \" to \"Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | \".",
+      "bullets": [],
+      "context": "",
+      "url": "https://vercel.com/docs/limits",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.md",
+      "timestamp_a": "2026-12-16T06:18:55+00:00",
+      "timestamp_b": "2026-12-17T06:44:02+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261217064410",
+        "archive_url": "https://web.archive.org/web/20261217064410id_/https://vercel.com/docs/limits",
+        "cdx_digest": "QWJRPRLJWTEAFBXKRIHFMSUPNL3MFNJ6"
+      },
+      "word_count_b": 8324,
+      "change_ratio": 0.007
+    },
     {
       "slug": "together-pricing",
       "name": "Together AI Pricing",

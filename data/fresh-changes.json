@@ -1,5 +1,72 @@
 [
   {
+    "slug": "openai-deprecations",
+    "name": "OpenAI Deprecations",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "file": "changes/openai-deprecations-2026-12-17.html",
+    "summary": "On 2026-12-17, OpenAI Deprecations changed wording from \"Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine\" to \"The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem\".",
+    "timestamp_a": "2026-12-15T10:31:28+00:00",
+    "timestamp_b": "2026-12-17T06:44:02+00:00",
+    "sha256_a": "bb56adfd77647d3f524c1730e6c976011a6a174325a07124844104f4be873182",
+    "sha256_b": "60ebb3c89901569a27085c9b85acf51fd8e50576079d6c04c2b047ed44cfe193",
+    "wayback_a": {
+      "timestamp": "20260201152859",
+      "archive_url": "https://web.archive.org/web/20260201152859id_/https://platform.openai.com/docs/deprecations",
+      "cdx_digest": "GWSYEKNJC5IU3L24NL7VKZLGECWOKI3C"
+    },
+    "wayback_b": null,
+    "word_count_b": 3649,
+    "change_ratio": 0.0752,
+    "unified_diff": "--- a\n+++ b\n@@ -45,5 +45,4 @@\n ## Feature and endpoint deprecations\n Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date\n-Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026\n Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026\n Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026\n@@ -67,13 +66,8 @@\n If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.\n ## Update to OpenAI's self-serve fine-tuning\n-On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.\n-Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.\n-Save the job and file IDs together so you know which files each job used or produced.\n-- List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.\n-- Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.\n-- If you need training history, list each job's events and save them with the job's id . While has_more is true , pass the last event's id as after to get the next page.\n-- If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .\n-- Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.\n-The following endpoints under /v1/fine_tuning will shut down on December 15.\n+The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026 , ahead of the original January 6, 2027 cutoff for new jobs.\n+You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.\n+Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.\n+These endpoints under /v1/fine_tuning return HTTP 410:\n Endpoint | What changes\n /jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.\n@@ -81,5 +75,5 @@\n /alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.\n /model_limits | You can no longer retrieve training limits through the API.\n-Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.\n+To revoke a project's access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.\n Date | Update\n May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.\n@@ -88,4 +82,5 @@\n ## Past deprecations\n Shutdown date | Affected model or feature | Listed replacement | Notice date\n+Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Use existing models and manage checkpoint access | May 7, 2026\n Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | gpt-6.2-sol | Jun 11, 2026\n Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | gpt-6.1-terra | Jun 11, 2026"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-17.html",
+    "summary": "On 2026-12-17, Anthropic Release Notes added: \"The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and\".",
+    "timestamp_a": "2026-12-16T21:29:52+00:00",
+    "timestamp_b": "2026-12-17T06:44:02+00:00",
+    "sha256_a": "8430ef9a694a8b8fc91193757879abf11ae7e49b341692cad0bc1eaa072b0eb8",
+    "sha256_b": "4b7d4926de3c758a44b0399b9f07e46256bfceabb4d1e1f9373f2aa81a515207",
+    "wayback_a": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "wayback_b": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "word_count_b": 20056,
+    "change_ratio": 0.0031,
+    "unified_diff": "--- a\n+++ b\n@@ -17,4 +17,5 @@\n - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .\n - We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.\n+- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report .\n ### December 15, 2026\n - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .\n@@ -49,4 +50,5 @@\n - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.\n ### December 3, 2026\n+- The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle's repositories and Manage a Claude Tag Bundle's plugins .\n - The Compliance API's remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt . See Poll for sessions with new activity .\n - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic ."
+  },
+  {
+    "slug": "vercel-limits",
+    "name": "Vercel Limits",
+    "category": "Dev Docs",
+    "url": "https://vercel.com/docs/limits",
+    "file": "changes/vercel-limits-2026-12-17.html",
+    "summary": "On 2026-12-17, Vercel Limits changed wording from \"Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | \" to \"Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | \".",
+    "timestamp_a": "2026-12-16T06:18:55+00:00",
+    "timestamp_b": "2026-12-17T06:44:02+00:00",
+    "sha256_a": "a6747bb48589a3abee5b0aa58d70171fca23bdd0d6f75c494b164c4d60a748ec",
+    "sha256_b": "0aa1546752db46570bedfe011cde02b2eb7e4d6f1cb3ca79c6a30ee49b12b6e2",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261217064410",
+      "archive_url": "https://web.archive.org/web/20261217064410id_/https://vercel.com/docs/limits",
+      "cdx_digest": "QWJRPRLJWTEAFBXKRIHFMSUPNL3MFNJ6"
+    },
+    "word_count_b": 8324,
+    "change_ratio": 0.007,
+    "unified_diff": "--- a\n+++ b\n@@ -361,5 +361,5 @@\n Team exclusivity list per user per minute. | api-teams-list-git-exclusivity | 120 | 60 | user\n Git exclusivity get per user per minute. | api-teams-get-git-exclusivity | 120 | 60 | user\n-Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner\n+Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner\n Team member deletion per ten minutes. | api-team-members-delete | 500 | 600 | owner\n Team member retrieval per minute. | api-team-members-get | 120 | 60 | owner\n@@ -482,5 +482,5 @@\n Monitoring updates per ten minutes. | billing-invoices-update-monitoring | 10 | 600 | owner\n Web Analytics updates per ten minutes. | billing-invoices-update-web-analytics | 10 | 600 | owner\n-Preview Deployment Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner\n+Custom Domain Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner\n Team Level Password Protection updates per ten minutes. | billing-invoices-update-password-protection | 10 | 600 | owner\n Create authorization for a marketplace purchase. | api-marketplace-billing-authorization-create | 30 | 60 | user"
+  },
+  {
     "slug": "together-pricing",
     "name": "Together AI Pricing",
     "category": "AI Pricing",

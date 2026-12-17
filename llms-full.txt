@@ -4,6 +4,99 @@
 
 ## Fresh detected changes
 
+### OpenAI Deprecations change (2026-12-17) (2026-12-15 to 2026-12-17)
+- URL: https://platform.openai.com/docs/deprecations
+- Receipt: changes/openai-deprecations-2026-12-17.html (Markdown: changes/openai-deprecations-2026-12-17.md)
+- Summary: On 2026-12-17, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine" to "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem".
+
+```diff
+--- a
++++ b
+@@ -45,5 +45,4 @@
+ ## Feature and endpoint deprecations
+ Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
+-Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026
+ Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
+ Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026
+@@ -67,13 +66,8 @@
+ If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.
+ ## Update to OpenAI's self-serve fine-tuning
+-On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
+-Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
+-Save the job and file IDs together so you know which files each job used or produced.
+-- List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.
+-- Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.
+-- If you need training history, list each job's events and save them with the job's id . While has_more is true , pass the last event's id as after to get the next page.
+-- If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .
+-- Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
+-The following endpoints under /v1/fine_tuning will shut down on December 15.
++The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026 , ahead of the original January 6, 2027 cutoff for new jobs.
++You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.
++Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.
++These endpoints under /v1/fine_tuning return HTTP 410:
+ Endpoint | What changes
+ /jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.
+@@ -81,5 +75,5 @@
+ /alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.
+ /model_limits | You can no longer retrieve training limits through the API.
+-Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
++To revoke a project's access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.
+ Date | Update
+ May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.
+@@ -88,4 +82,5 @@
+ ## Past deprecations
+ Shutdown date | Affected model or feature | Listed replacement | Notice date
++Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Use existing models and manage checkpoint access | May 7, 2026
+ Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | gpt-6.2-sol | Jun 11, 2026
+ Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | gpt-6.1-terra | Jun 11, 2026
+```
+
+### Anthropic Release Notes change (2026-12-17) (2026-12-16 to 2026-12-17)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-17.html (Markdown: changes/anthropic-release-notes-2026-12-17.md)
+- Summary: On 2026-12-17, Anthropic Release Notes added: "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and".
+
+```diff
+--- a
++++ b
+@@ -17,4 +17,5 @@
+ - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
+ - We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
++- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report .
+ ### December 15, 2026
+ - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
+@@ -49,4 +50,5 @@
+ - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
+ ### December 3, 2026
++- The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle's repositories and Manage a Claude Tag Bundle's plugins .
+ - The Compliance API's remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt . See Poll for sessions with new activity .
+ - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
+```
+
+### Vercel Limits change (2026-12-17) (2026-12-16 to 2026-12-17)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-17.html (Markdown: changes/vercel-limits-2026-12-17.md)
+- Summary: On 2026-12-17, Vercel Limits changed wording from "Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | " to "Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | ".
+
+```diff
+--- a
++++ b
+@@ -361,5 +361,5 @@
+ Team exclusivity list per user per minute. | api-teams-list-git-exclusivity | 120 | 60 | user
+ Git exclusivity get per user per minute. | api-teams-get-git-exclusivity | 120 | 60 | user
+-Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
++Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
+ Team member deletion per ten minutes. | api-team-members-delete | 500 | 600 | owner
+ Team member retrieval per minute. | api-team-members-get | 120 | 60 | owner
+@@ -482,5 +482,5 @@
+ Monitoring updates per ten minutes. | billing-invoices-update-monitoring | 10 | 600 | owner
+ Web Analytics updates per ten minutes. | billing-invoices-update-web-analytics | 10 | 600 | owner
+-Preview Deployment Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner
++Custom Domain Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner
+ Team Level Password Protection updates per ten minutes. | billing-invoices-update-password-protection | 10 | 600 | owner
+ Create authorization for a marketplace purchase. | api-marketplace-billing-authorization-create | 30 | 60 | user
+```
+
 ### Together AI Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
 - URL: https://www.together.ai/pricing
 - Receipt: changes/together-pricing-2026-12-16-fe38a1.html (Markdown: changes/together-pricing-2026-12-16-fe38a1.md)
@@ -401,140 +494,6 @@
 +If Cloudflare can increase the limit, we will contact you with next steps.
  ## Builds
  Each time you push new code to your Git repository, Pages builds and deploys your site. Build limits depend on your plan:
-```
-
-### Cloudflare Workers Limits change (2026-12-16) (2026-11-26 to 2026-12-16)
-- URL: https://developers.cloudflare.com/workers/platform/limits/
-- Receipt: changes/cloudflare-workers-limits-2026-12-16.html (Markdown: changes/cloudflare-workers-limits-2026-12-16.md)
-- Summary: On 2026-12-16, Cloudflare Workers Limits changed wording from "Need a higher limit?" to "For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers".
-
-```diff
---- a
-+++ b
-@@ -21,6 +21,9 @@
- Number of Static Asset files per Worker version | 20,000 | 100,000
- Individual Static Asset file size | 25 MiB | 25 MiB
--Need a higher limit?
--To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
-+For some Workers limits, the dashboard prompts you to upgrade from Workers Free to Workers Paid.
-+Request a limit increase
-+Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
-+Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
-+If Cloudflare can increase the limit, we will contact you with next steps.
- ## Request and response limits
- Limit | Value
-@@ -153,6 +156,8 @@
- To measure startup time, run npx wrangler@latest deploy or npx wrangler@latest versions upload . Wrangler reports startup_time_ms in the output.
- To reduce startup time, avoid expensive work in global scope. Move initialization logic into your handler or to build time. For example, generating or consuming a large schema at the top level is a common cause of exceeding this limit.
--Need a higher limit?
--To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
-+Request a limit increase
-+Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
-+Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
-+If Cloudflare can increase the limit, we will contact you with next steps.
- ## Number of Workers
- Limit | Workers Free | Workers Paid
-```
-
-### GitHub Copilot Plans change (2026-12-16) (2026-12-12 to 2026-12-16)
-- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
-- Receipt: changes/github-copilot-plans-2026-12-16.html (Markdown: changes/github-copilot-plans-2026-12-16.md)
-- Summary: On 2026-12-16, GitHub Copilot Plans changed wording from "Claude Haiku 4.5" to "Claude Haiku 4.5 2".
-
-```diff
---- a
-+++ b
-@@ -75,21 +75,18 @@
- On Copilot Free and Copilot Student plans, access to models is available through auto model selection only.
- Available models | Copilot Pro | Copilot Pro+ | Copilot Max
--Claude Haiku 4.5
-+Claude Haiku 4.5 2
- Claude Haiku 5.5
- Claude Opus 4.8
- Claude Opus 5.5
--Claude Fable 5 2
--Claude Fable 5.1 2
--Claude Fable 5.2 2
-+Claude Fable 5.1 3
-+Claude Fable 5.2 3
- Claude Sonnet 4.6
- Claude Sonnet 5
- Claude Sonnet 5.5
--Gemini 3.8 Flash
--Gemini 4 Argon
- Gemini 4 Carbon
- Gemini 4 Hydrogen
- Gemini 4 Neon
- GPT-5.3-Codex
--GPT-5.4 nano 3
-+GPT-5.4 nano 4
- GPT-5.6 Luna
- GPT-5.6 Sol
-@@ -103,7 +100,7 @@
- GPT-6.3 Astra
- Grok 4.5
--Grok 4.6
- Grok 4.7
- Kimi K3
-+Kimi K3.1 Pro
- MAI-Code-1.1-Flash
- MAI Code 2
-@@ -171,17 +168,14 @@
- Claude Opus 4.8
- Claude Opus 5.5
--Claude Fable 5 2
--Claude Fable 5.1 2
--Claude Fable 5.2 2
-+Claude Fable 5.1 3
-+Claude Fable 5.2 3
- Claude Sonnet 4.6
- Claude Sonnet 5
- Claude Sonnet 5.5
--Gemini 3.8 Flash
--Gemini 4 Argon
- Gemini 4 Carbon
- Gemini 4 Hydrogen
- Gemini 4 Neon
- GPT-5.3-Codex
--GPT-5.4 nano 3
-+GPT-5.4 nano 4
- GPT-5.6 Luna
- GPT-5.6 Sol
-@@ -195,7 +189,7 @@
- GPT-6.3 Astra
- Grok 4.5
--Grok 4.6
- Grok 4.7
- Kimi K3
-+Kimi K3.1 Pro
- MAI-Code-1.1-Flash
- MAI Code 2
-@@ -231,5 +225,7 @@
- Copilot Chat skills in IDEs is available in Visual Studio Code and Visual Studio. ↩ ↩2
- -
--When Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5, Claude Fable 5.1, or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5, Claude Fable 5.1, and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4 ↩5 ↩6
-+Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans. ↩
-+-
-+When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1 and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4
- -
- GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2
-```
-
-### Auth0 Pricing change (2026-12-15) (2026-11-26 to 2026-12-15)
-- URL: https://auth0.com/pricing
-- Receipt: changes/auth0-pricing-2026-12-15.html (Markdown: changes/auth0-pricing-2026-12-15.md)
-- Summary: On 2026-12-15, Auth0 Pricing removed: "Pricing - Auth0".
-
-```diff
---- a
-+++ b
-@@ -1,6 +1,2 @@
--Pricing - Auth0
--Skip to content
--Login
--DeutschEnglishFrançaisEspañolPortuguês日本語
- # The first and last auth platform you'll ever need
- Flexible pricing for all your apps and AI agents from user 1 to 1,000,000+
 ```
 
 
