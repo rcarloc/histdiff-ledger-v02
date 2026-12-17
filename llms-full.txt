@@ -4,6 +4,303 @@
 
 ## Fresh detected changes
 
+### Docker Pricing change (2026-12-17) (2026-11-26 to 2026-12-17)
+- URL: https://www.docker.com/pricing/
+- Receipt: changes/docker-hub-pricing-2026-12-17.html (Markdown: changes/docker-hub-pricing-2026-12-17.md)
+- Summary: On 2026-12-17, Docker Pricing changed wording from "From solo developers to enterprises and containers to AI. Find the plan that fits you." to "Whether you're a solo developer or an enterprise team, building with containers or agents,".
+
+```diff
+--- a
++++ b
+@@ -1,30 +1,41 @@
+ # The plan for what you're building next
+-From solo developers to enterprises and containers to AI. Find the plan that fits you.
+-On your laptop
+-## Sandboxes
+-$0
+-Free for every developer, including for commercial and professional work. No Docker Desktop required.
+-Get started free
++Whether you're a solo developer or an enterprise team, building with containers or agents, find the plan that fits you.
++## AI & Agents
++Docker Sandboxes: pay as you go plan
++### sbx flex
++$0 per month + usage
++Start free
+ Includes
+-- Private Docker Engine in every sandbox
+-- Sign in to Docker with sbx login
+-- Bring your own key for model inference
+-On Docker-managed compute
+-## Cloud Sandboxes
+-$0.07 per hour
+-See how pricing is structured.
+-Claim my $250 credit
+-Includes
+-- A paused sandbox costs nothing
+-- Volumes, egress, and hosting public images and Kits are free
+-- Pay-as-you-go, with no recurring subscription fee
+-Across your entire organization
+-## AI Governance
++- Cloud sandboxes at $0.07 / vCPU-hour
++- $50 compute credit to start
++- Inference from leading open-weight models, priced per token
++- Local sandboxes on your laptop are free
++Docker Sandboxes: Compute + Inference Bundle
++### sbx+ Limited-time offer
++$20 per month
++Get sbx+
++Everything in sbx flex, plus
++- One cloud sandbox, available 24/7
++- $30 worth of inference included every month
++- $250 compute credit through January 2027
++- Use up your credits? Keep going at sbx flex rates
++Safely deploy agents org-wide
++### AI Governance
+ Custom
+-Centrally managed network, filesystem, and MCP policies for the local sandboxes in your organization.
+ Talk to an expert
+ Includes
+-- Sign-in enforcement, audit logs, and native streaming to any SIEM tool
+-- Policy is set centrally and propagates on developer authentication
++- One policy for network, filesystem, and MCP access
++- Sign-in enforcement + audit logs, streamed to any SIEM
++- Policy reaches every developer when they sign in
++- Bring your own compute (coming soon)
++Trusted by teams at
++- Adobe
++- LEGO
++- JPMorganChase
++- Novo Nordisk
++- Notion
++- Cloudflare
++### Docker Sandboxes rate card
++Compute · per hour
+ Cloud Sandboxes pay-as-you-go rates by size
+ Size | vCPUs | GB | Per hour
+@@ -34,11 +45,14 @@
+ Large | 8 | 16 GB | $ $ 0.56
+ XL | 16 | 32 GB | $ $ 1.12
+-Trusted by teams at
+-- Adobe
+-- LEGO
+-- JPMorganChase
+-- Novo Nordisk
+-- Notion
+-- Cloudflare
++### Inference rate card
++Inference · per 1M tokens
++Inference pay-as-you-go rates by model, per million tokens
+```
+
+### Cohere Pricing change (2026-12-17) (2026-12-08 to 2026-12-17)
+- URL: https://cohere.com/pricing
+- Receipt: changes/cohere-pricing-2026-12-17.html (Markdown: changes/cohere-pricing-2026-12-17.md)
+- Summary: On 2026-12-17, Cohere Pricing changed wording from "Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl" to "Enterprise AI coding platform".
+
+```diff
+--- a
++++ b
+@@ -1,6 +1,4 @@
+ Pricing | Secure and Scalable Enterprise AI | Cohere
+ Skip to content
+-Transcribe 2 is here: the most accurate open-weight speech recognition model. Now available in Nano.
+-Learn more
+ -
+ Products
+@@ -22,4 +20,7 @@
+ Enterprise-ready AI for business
+ -
++North Code
++Enterprise AI coding platform
++-
+ Compass
+ Intelligent search and discovery
+@@ -52,9 +53,7 @@
+ -
+ Embed
+-New
+ Semantic representation model
+ -
+ Rerank
+-New
+ Retrieval optimization model
+ Models Overview
+@@ -67,5 +66,5 @@
+ Pricing
+ Featured
+-North 2: Cohere's latest platform update - with 15+ new features
++Meet North Code, sovereign AI coding for the enterprise
+ Deploy
+ -
+@@ -124,7 +123,7 @@
+ The latest news, launches, and insights
+ Read more
++Introducing North Code: The sovereign AI coding platform, built for enterprise control
+ Cohere Expands Its Sovereign AI Platform with AISLE and cubic
+ Cohere to acquire AISLE to advance cyber-resilient sovereign AI
+-North 2: Enterprise AI without compromises
+ Research
+ -
+```
+
+### Anthropic Release Notes change (2026-12-17) (2026-12-17 to 2026-12-17)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-17-94892f.html (Markdown: changes/anthropic-release-notes-2026-12-17-94892f.md)
+- Summary: On 2026-12-17, Anthropic Release Notes changed wording from "Release notes" to " Discuss with Claude Open as Markdown  Share page Link copied".
+
+```diff
+--- a
++++ b
+@@ -1,8 +1,5 @@
+-Release notes
+ # Claude Platform release notes
+ Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
+ Subscribe
+- Copy page
+-
+ The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.
+ 
+@@ -637,2 +634,3 @@
+ Was this page helpful?
+  
++ Discuss with Claude Open as Markdown  Share page Link copied
+```
+
+### Apify Pricing change (2026-12-17) (2026-12-16 to 2026-12-17)
+- URL: https://apify.com/pricing
+- Receipt: changes/apify-pricing-2026-12-17.html (Markdown: changes/apify-pricing-2026-12-17.md)
+- Summary: On 2026-12-17, Apify Pricing changed wording from "Value from the web, priced for any size" to "Value from the web, priced for any volume".
+
+```diff
+--- a
++++ b
+@@ -3,5 +3,5 @@
+ New
+ Agents can now pay for Actor runs with x402, MPP, or a card
+-# Value from the web, priced for any size
++# Value from the web, priced for any volume
+ Bill monthly
+ -10%
+@@ -198,8 +198,8 @@
+ Custom
+ Unblocker
+-$1.5 / 1,000 requests
+-$1.5 / 1,000 requests
+-$1.25 / 1,000 requests
+-$1 / 1,000 requests
++$0.15 / 1,000 units
++$0.15 / 1,000 units
++$0.13 / 1,000 units
++$0.10 / 1,000 units
+ Custom
+ Other
+```
+
+### Vercel Limits change (2026-12-17) (2026-12-17 to 2026-12-17)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-17-c78892.html (Markdown: changes/vercel-limits-2026-12-17-c78892.md)
+- Summary: On 2026-12-17, Vercel Limits changed wording from "Last updated September 16, 2026" to "Last updated December 10, 2026".
+
+```diff
+--- a
++++ b
+@@ -566,5 +566,5 @@
+ Sandbox vCPU provisioning ramp for Pro plan (vCPUs per minute). | 150 | 5000 | 500 | owner
+ Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute). | 150 | 5000 | 500 | owner
+-Last updated September 16, 2026
++Last updated December 10, 2026
+ Previous
+ Spend Management
+```
+
+### GitHub Pricing change (2026-12-17) (2026-11-26 to 2026-12-17)
+- URL: https://github.com/pricing
+- Receipt: changes/github-pricing-2026-12-17.html (Markdown: changes/github-pricing-2026-12-17.md)
+- Summary: On 2026-12-17, GitHub Pricing changed wording from "Public repositories" to "Expand all features".
+
+```diff
+--- a
++++ b
+@@ -37,4 +37,5 @@
+ - GitHub Secret Protection : Ensure your secrets stay secure. Mitigate risk associated with exposed secrets in your repositories, while preventing new leaks before they happen with push protection.
+ - GitHub Code Security : Find and fix vulnerabilities in your code before they reach production. Prioritize your Dependabot alerts with automated triage rules.
++Recommended
+ ## Enterprise
+ AI-powered development, governed at enterprise scale
+@@ -62,5 +63,4 @@
+ Exclusive add-on
+ - Premium support : With Premium, get a 30-minute SLA on Urgent tickets and 24/7 web and phone support via callback request. With Premium Plus, get everything in Premium, assigned Customer Reliability Engineer and more. Learn more about Premium Support
+-Recommended
+ ## Additional add-ons
+ ### GitHub Copilot
+@@ -95,6 +95,7 @@
+ Get started for free See plans & pricing
+ ## Compare plans
++Expand all features
+ ### Code management
+-Public repositories
++Public repositories Show description
+ Host open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.
+ Free
+@@ -107,5 +108,5 @@
+ Unlimited
+ Unlimited
+-Private repositories
++Private repositories Show description
+ Host code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.
+ Free
+@@ -119,5 +120,5 @@
+ Unlimited
+ ### Code workflow
+-GitHub Codespaces
++GitHub Codespaces Show description
+ Spin up fully configured dev environments in the cloud with the power of your favorite editor. A "core hour" denotes compute usage. On a 2-core machine, you would get 60 hours free. On a 4-core machine, you would get 30 hours free, etc. Free hours are assigned to personal accounts, rather than free organizations.
+ Free
+@@ -128,5 +129,5 @@
+ Enterprise
+ Ability to increase spend limit
+-GitHub Actions
++GitHub Actions Show description
+ Use execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.
+ Learn more about billing
+@@ -140,5 +141,5 @@
+ 50,000 minutes/month
+ Free for public repositories
+-GitHub Packages
++GitHub Packages Show description
+ Host your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.
+ Free
+@@ -151,5 +152,5 @@
+ 50GB
+ Free for public repositories
+-GitHub sandbox
++GitHub sandbox Show description
+ Run agent-generated code safely in isolated, stateful cloud environments with snapshot and resume.
+ Free
+@@ -159,5 +160,5 @@
+ Enterprise
+ Usage-based
+-Code reviews
++Code reviews Show description
+ Review new code, see visual code changes, and confidently merge code changes with automated status checks.
+ Free
+@@ -167,5 +168,5 @@
+ Enterprise
+ Included
+-Pull requests
++Pull requests Show description
+ Allow contributors to easily notify you of changes they've pushed to a repository - with access limited to the contributors you specify. Easily merge changes you accept.
+ Free
+@@ -175,5 +176,5 @@
+ Enterprise
+ Included
+-Repository rules
++Repository rules Show description
+ Enforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.
+ Free
+@@ -183,5 +184,5 @@
+```
+
 ### OpenAI Deprecations change (2026-12-17) (2026-12-15 to 2026-12-17)
 - URL: https://platform.openai.com/docs/deprecations
 - Receipt: changes/openai-deprecations-2026-12-17.html (Markdown: changes/openai-deprecations-2026-12-17.md)
@@ -311,189 +608,6 @@
 +Both models draw on the platform usage credits included in your plan. When they run out, Apify services pause. On a paid plan, you can raise your usage limit and pay as you go (see below). Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
  The exact platform usage depends on the specific Actor, the type of job it performs, how often it runs, and for how long. The easiest way to find out the platform usage of an Actor is to perform a test run. You can then review your platform usage in your Billing settings and figure out the best subscription plan for your needs.
  For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
-```
-
-### Cloudflare R2 Pricing change (2026-12-16) (2026-12-08 to 2026-12-16)
-- URL: https://developers.cloudflare.com/r2/pricing/
-- Receipt: changes/cloudflare-r2-pricing-2026-12-16.html (Markdown: changes/cloudflare-r2-pricing-2026-12-16.md)
-- Summary: On 2026-12-16, Cloudflare R2 Pricing changed wording from "Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's share" to "Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare".
-
-```diff
---- a
-+++ b
-@@ -55,6 +55,6 @@
- If your workload needs faster throughput for data ingestion or delivery, high-bandwidth options are available:
- - Reserved bandwidth: Guaranteed bandwidth through dedicated network links, reserved for your usage. Dedicated network links are available in increments of 100 Gbps.
--- Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare's shared network.
--To learn more, contact the Cloudflare Sales team ↗︎ or your account team.
-+- Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare's shared network.
-+For reserved bandwidth, contact the Cloudflare Sales team ↗︎ or your account team.
- ### Data retrieval
- Data retrieval fees apply when you access or retrieve data from the Infrequent Access storage class. This includes any time objects are read or copied.
-```
-
-### Together AI Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-16.html (Markdown: changes/together-pricing-2026-12-16.md)
-- Summary: On 2026-12-16, Together AI Pricing added: "DeepSeek V4.1 Flash 1214".
-
-```diff
---- a
-+++ b
-@@ -50,4 +50,9 @@
- (cached)
- $1.00
-+DeepSeek V4.1 Flash 1214
-+$0.24
-+$0.0048
-+(cached)
-+$0.96
- Qwen3.8 Flash
- $0.15
-@@ -157,4 +162,8 @@
- $0.03 (cached)
- $1.00
-+DeepSeek V4.1 Flash 1214
-+$0.24
-+$0.0048 (cached)
-+$0.96
- Qwen3.8 Flash
- $0.15
-```
-
-### Anthropic Release Notes change (2026-12-16) (2026-12-15 to 2026-12-16)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-16.html (Markdown: changes/anthropic-release-notes-2026-12-16.md)
-- Summary: On 2026-12-16, Anthropic Release Notes added: "December 16, 2026".
-
-```diff
---- a
-+++ b
-@@ -12,6 +12,12 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 16, 2026
-+- API tracing now covers the advisor tool 's calls to its model. Each call has an anthropic.model_request span with the advisor's model and token usage.
-+- API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
- ### December 15, 2026
- - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
-+- API tracing is now available on Claude Models on Google Cloud (Anthropic managed) . With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and the API exports spans for your requests to it. See OpenTelemetry tracing for the Claude API .
-+- API tracing now covers requests to the OpenAI-compatible endpoint , POST /v1/chat/completions , with an anthropic.chat.completions.create span. A destination set to Full content also receives these requests' prompts and responses.
-+- API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize , tools/list , and tools/call . Each one has an MCP client span on the Messages API and in Managed Agents sessions. The traceparent that your server receives references that span.
- - The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan . Comparing one with a string gives no error and can make Terraform change, destroy, or create resources. See the provider's changelog for the full list and the steps.
- ### December 14, 2026
-```
-
-### Figma Pricing change (2026-12-16) (2026-12-02 to 2026-12-16)
-- URL: https://www.figma.com/pricing/
-- Receipt: changes/figma-pricing-2026-12-16.html (Markdown: changes/figma-pricing-2026-12-16.md)
-- Summary: On 2026-12-16, Figma Pricing changed wording from "Figma Sites beta is available on Full seats." to "The Full seat includes full access to all Figma products, including Figma Design, Figma Ma".
-
-```diff
---- a
-+++ b
-@@ -10,5 +10,4 @@
- - Figma Motion
- - Figma Specs
--- Figma Sites
- - Figma Buzz
- Prices in USD
-@@ -30,5 +29,4 @@
- Full seat
- $16 /mo
---
- -
- -
-@@ -72,5 +70,4 @@
- Full seat
- $55 /mo
---
- -
- -
-@@ -125,5 +122,4 @@
- -
- -
---
- + 4,250 AI credits/mo
- Dev seat
-@@ -155,5 +151,4 @@
- If you're on a paid plan, you can let others view and comment on your files without purchasing extra seats.
- Figma Motion beta is available on Full seats.
--Figma Sites beta is available on Full seats.
- Figma Specs beta is available on all seats.
- Figma Buzz beta is available on all seats.
-@@ -319,21 +314,4 @@
- Transforms
- Design complex shapes or simple patterns more efficiently.
--Figma Sites (Beta)
--Blocks and embeds
--Drag-and-drop prebuilt web elements instead of starting from scratch.
--Breakpoints
--Customize your design for different screen sizes.
--Interactions
--Enhance your site by adding animations, transitions, and visual transformations.
--Code layers
--Add custom interactivity to your site by writing code or using AI.
--CMS
--Manage and update content in a dedicated UI within Figma Sites.
--Video
--Add videos to your site for a more engaging experience.
--Password protection
--Set a password to your site to share works publicly with more control.
--Publishing
--Publish your site to the web, with options to personalize your subdomain or set up a custom domain.
- Dev Mode
- View annotations and measurements
-@@ -590,5 +568,5 @@
- ### What is a seat?
- Seats give users access to Figma's products. The different seats are designed to support different user workflows.
--The Full seat includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Figma Sites, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.
-+The Full seat includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.
- The Dev seat includes full access to Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs. It also gives users view and comment access in Figma Design files.
- The Collab seat includes full access to FigJam, Figma Slides, Figma Buzz, and Figma Specs. It also gives users view and comment access in Figma Design files. It only includes basic inspection on Dev Mode.
-```
-
-### Vercel Limits change (2026-12-16) (2026-12-10 to 2026-12-16)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-16.html (Markdown: changes/vercel-limits-2026-12-16.md)
-- Summary: On 2026-12-16, Vercel Limits removed: "Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner".
-
-```diff
---- a
-+++ b
-@@ -539,11 +539,4 @@
- Vade audit creation requests per minute. | api-vade-audit-create | 30 | 60 | owner
- Vade apply trial credits requests per minute. | api-vade-apply-trial-credits | 10 | 60 | owner
--Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner
--Vade automations list requests per minute. | api-vade-automations-list | 250 | 60 | owner
--Vade automations retrieval requests per minute. | api-vade-automations-get | 250 | 60 | owner
--Vade automations update requests per minute. | api-vade-automations-update | 60 | 60 | owner
--Vade automations deletion requests per minute. | api-vade-automations-delete | 30 | 60 | owner
--Vade automation manual trigger requests per minute. | api-vade-automations-trigger | 30 | 60 | owner
--Vade automation runs retrieval requests per minute. | api-vade-automations-runs | 250 | 60 | owner
- Manual AI code review requests per minute. | api-vade-request-review | 30 | 60 | owner
- ## Dynamic quotas
-```
-
-### Cloudflare Pages Limits change (2026-12-16) (2026-11-28 to 2026-12-16)
-- URL: https://developers.cloudflare.com/pages/platform/limits/
-- Receipt: changes/cloudflare-pages-limits-2026-12-16.html (Markdown: changes/cloudflare-pages-limits-2026-12-16.md)
-- Summary: On 2026-12-16, Cloudflare Pages Limits changed wording from "Need a higher limit?" to "Request a limit increase".
-
-```diff
---- a
-+++ b
-@@ -1,6 +1,8 @@
- # Limits
- The following limits apply to Cloudflare Pages by plan type. For more details on plans, refer to the Cloudflare plans ↗︎ page.
--Need a higher limit?
--To request an adjustment to a limit, complete the Limit Increase Request Form ↗︎ . If the limit can be increased, Cloudflare will contact you with next steps.
-+Request a limit increase
-+Open Limits in the Cloudflare dashboard ↗︎ . To find it from your account, go to Settings > Limits under Manage account .
-+Select Request increase , then choose the product and limit. If the product is listed but the limit is missing, select Other and describe the limit.
-+If Cloudflare can increase the limit, we will contact you with next steps.
- ## Builds
- Each time you push new code to your Git repository, Pages builds and deploys your site. Build limits depend on your plan:
 ```
 
 

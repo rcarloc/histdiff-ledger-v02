@@ -1,7 +1,151 @@
 {
-  "generated_utc": "2026-12-17T06:44:02+00:00",
-  "count": 107,
+  "generated_utc": "2026-12-17T18:12:06+00:00",
+  "count": 113,
   "changes": [
+    {
+      "slug": "docker-hub-pricing",
+      "name": "Docker Pricing",
+      "category": "Dev Pricing",
+      "headline": "Docker Pricing change (2026-12-17)",
+      "summary": "On 2026-12-17, Docker Pricing changed wording from \"From solo developers to enterprises and containers to AI. Find the plan that fits you.\" to \"Whether you're a solo developer or an enterprise team, building with containers or agents,\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://www.docker.com/pricing/",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/docker-hub-pricing-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/docker-hub-pricing-2026-12-17.md",
+      "timestamp_a": "2026-11-26T05:04:26+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261215221542",
+        "archive_url": "https://web.archive.org/web/20261215221542id_/https://www.docker.com/pricing/",
+        "cdx_digest": "OQLUNB35BTJGHHAOKYYF7CV5MWBGKDPF"
+      },
+      "word_count_b": 1178,
+      "change_ratio": 0.7543
+    },
+    {
+      "slug": "cohere-pricing",
+      "name": "Cohere Pricing",
+      "category": "AI Pricing",
+      "headline": "Cohere Pricing change (2026-12-17)",
+      "summary": "On 2026-12-17, Cohere Pricing changed wording from \"Transcribe 2 is here: the most accurate open-weight speech recognition model. Now availabl\" to \"Enterprise AI coding platform\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://cohere.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-17.md",
+      "timestamp_a": "2026-12-08T02:45:10+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261216073313",
+        "archive_url": "https://web.archive.org/web/20261216073313id_/https://cohere.com/pricing",
+        "cdx_digest": "ZETBHSB3TRIVIR4JYOXASWBWADKW6MQN"
+      },
+      "word_count_b": 1504,
+      "change_ratio": 0.0348
+    },
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-17)",
+      "summary": "On 2026-12-17, Anthropic Release Notes changed wording from \"Release notes\" to \" Discuss with Claude Open as Markdown  Share page Link copied\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17-94892f.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17-94892f.md",
+      "timestamp_a": "2026-12-17T06:44:02+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "wayback_b": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "word_count_b": 20062,
+      "change_ratio": 0.0063
+    },
+    {
+      "slug": "apify-pricing",
+      "name": "Apify Pricing",
+      "category": "Dev Pricing",
+      "headline": "Apify Pricing change (2026-12-17)",
+      "summary": "On 2026-12-17, Apify Pricing changed wording from \"Value from the web, priced for any size\" to \"Value from the web, priced for any volume\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://apify.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-17.md",
+      "timestamp_a": "2026-12-16T21:29:52+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": {
+        "timestamp": "20261216213017",
+        "archive_url": "https://web.archive.org/web/20261216213017id_/https://apify.com/pricing",
+        "cdx_digest": "HNHHJ36TMCR6JOW5M2ICN63WPIRD6HVN"
+      },
+      "wayback_b": {
+        "timestamp": "20261217181236",
+        "archive_url": "https://web.archive.org/web/20261217181236id_/https://apify.com/pricing",
+        "cdx_digest": "NLGVG4GW6CW6UDAZXRHLOMLGC3Z2DJTJ"
+      },
+      "word_count_b": 2145,
+      "change_ratio": 0.0279
+    },
+    {
+      "slug": "vercel-limits",
+      "name": "Vercel Limits",
+      "category": "Dev Docs",
+      "headline": "Vercel Limits change (2026-12-17)",
+      "summary": "On 2026-12-17, Vercel Limits changed wording from \"Last updated September 16, 2026\" to \"Last updated December 10, 2026\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://vercel.com/docs/limits",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17-c78892.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17-c78892.md",
+      "timestamp_a": "2026-12-17T06:44:02+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": {
+        "timestamp": "20261217064410",
+        "archive_url": "https://web.archive.org/web/20261217064410id_/https://vercel.com/docs/limits",
+        "cdx_digest": "QWJRPRLJWTEAFBXKRIHFMSUPNL3MFNJ6"
+      },
+      "wayback_b": {
+        "timestamp": "20261210035450",
+        "archive_url": "https://web.archive.org/web/20261210035450id_/https://vercel.com/docs/limits",
+        "cdx_digest": "IXWVNSDSH2ZB5W4HF6QGNKHANFDH5HKR"
+      },
+      "word_count_b": 8324,
+      "change_ratio": 0.0035
+    },
+    {
+      "slug": "github-pricing",
+      "name": "GitHub Pricing",
+      "category": "Dev Pricing",
+      "headline": "GitHub Pricing change (2026-12-17)",
+      "summary": "On 2026-12-17, GitHub Pricing changed wording from \"Public repositories\" to \"Expand all features\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://github.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/github-pricing-2026-12-17.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/github-pricing-2026-12-17.md",
+      "timestamp_a": "2026-11-26T04:13:05+00:00",
+      "timestamp_b": "2026-12-17T18:12:06+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261217181211",
+        "archive_url": "https://web.archive.org/web/20261217181211id_/https://github.com/pricing",
+        "cdx_digest": "CEWWFIIFR6NREE22ZPM5QIYAGJQJV4C5"
+      },
+      "word_count_b": 2719,
+      "change_ratio": 0.2014
+    },
     {
       "slug": "openai-deprecations",
       "name": "OpenAI Deprecations",
