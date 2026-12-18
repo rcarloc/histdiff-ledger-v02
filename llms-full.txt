@@ -4,6 +4,348 @@
 
 ## Fresh detected changes
 
+### Turso Pricing change (2026-12-18) (2026-12-10 to 2026-12-18)
+- URL: https://turso.tech/pricing
+- Receipt: changes/turso-pricing-2026-12-18.html (Markdown: changes/turso-pricing-2026-12-18.md)
+- Summary: On 2026-12-18, Turso Pricing changed wording from "If you are on a paid plan, you will be billed on the first day of each month." to "billed yearly".
+
+```diff
+--- a
++++ b
+@@ -36,4 +36,5 @@
+ ### Developer
+ $4.99/month
++billed yearly
+ Save $1/month
+ Unlimited
+@@ -52,4 +53,5 @@
+ ### Scaler
+ $24.92/month
++billed yearly
+ Save $4.08/month
+ Unlimited
+@@ -68,4 +70,5 @@
+ ### Pro
+ $416.58/month
++billed yearly
+ Save $82.42/month
+ Unlimited
+@@ -127,4 +130,5 @@
+ ### Developer
+ $4.99/month
++billed yearly
+ Save $1/month
+ Databases
+@@ -161,4 +165,5 @@
+ ### Scaler
+ $24.92/month
++billed yearly
+ Save $4.08/month
+ Databases
+@@ -195,4 +200,5 @@
+ ### Pro
+ $416.58/month
++billed yearly
+ Save $82.42/month
+ Databases
+@@ -266,5 +272,5 @@
+ Start for free now Talk to sales →
+ When will I be billed for my plan?
+-If you are on a paid plan, you will be billed on the first day of each month.
++Monthly plans are billed on the first day of each month.
+ Will I be charged if I exceed my plan's usage limits?
+ If I hit the limit on one metric, am I blocked from using the others?
+```
+
+### Railway Pricing change (2026-12-18) (2026-12-12 to 2026-12-18)
+- URL: https://railway.com/pricing
+- Receipt: changes/railway-pricing-2026-12-18.html (Markdown: changes/railway-pricing-2026-12-18.md)
+- Summary: On 2026-12-18, Railway Pricing changed wording from "Introducing Railway Websites: free static hosting on Railway CDN." to "Introducing the Railway Express release: A new way to build 100x more ambitious products".
+
+```diff
+--- a
++++ b
+@@ -1,4 +1,4 @@
+ Pricing | Railway
+-Introducing Railway Websites: free static hosting on Railway CDN.
++Introducing the Railway Express release: A new way to build 100x more ambitious products
+ Learn more →
+ # Pay only for what your app uses, by the second
+```
+
+### Stripe API Upgrades change (2026-12-18) (2026-12-11 to 2026-12-18)
+- URL: https://docs.stripe.com/upgrades
+- Receipt: changes/stripe-upgrades-2026-12-18.html (Markdown: changes/stripe-upgrades-2026-12-18.md)
+- Summary: On 2026-12-18, Stripe API Upgrades changed wording from "client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-11-18.endi" to "United States".
+
+```diff
+--- a
++++ b
+@@ -45,5 +45,5 @@
+ Partner ecosystem
+ Partner certification
+-Canada
++United States
+ English (United States)
+ # Upgrade your integration
+@@ -74,9 +74,9 @@
+ To set the API version for all requests made by a StripeClient , provide the stripe_version option when you create the client:
+ require 'stripe' # Don't put any keys in code. See /keys-best-practices.
+-client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-11-18.endive' )
++client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-12-16.endive' )
+ Or set the version per-request:
+ require 'stripe' # Don't put any keys in code. See /keys-best-practices.
+ client = Stripe : : StripeClient . new ( 'sk_test_...' )
+-intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-11-18.endive' } , )
++intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-12-16.endive' } , )
+ intent . capture
+ Note
+@@ -130,5 +130,5 @@
+ Deploy this change and verify that the endpoint is accessible.
+ ### Create a thin event destination
+-In the Stripe Dashboard or API, create a new event destination configured for thin events.
++In the Stripe Dashboard or API, create a new disabled event destination configured for thin events.
+ Use the Dashboard
+ Use the API
+@@ -141,5 +141,12 @@
+ - invoice.paid → v1.invoice.paid
+ - Enter your new endpoint URL (for example, https://example.com/webhook/thin )
++- Deselect Activate destination .
+ Store the new webhook signing secret separately from your snapshot webhook secret. Label them clearly (for example, SNAPSHOT_WEBHOOK_SECRET and THIN_WEBHOOK_SECRET ) to avoid mixing them up.
++After you deploy your thin webhook route with the new signing secret, enable the thin event destination. Your route starts receiving thin events but doesn't process them yet.
++Use the Dashboard
++Use the API
++- In the Stripe Dashboard, go to Event destinations .
++- Find your thin event destination.
++- Click Enable .
+ At this point, both destinations are active and delivering events to your application.
+ ### Run in shadow mode
+```
+
+### Anthropic Release Notes change (2026-12-18) (2026-12-17 to 2026-12-18)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-18.html (Markdown: changes/anthropic-release-notes-2026-12-18.md)
+- Summary: On 2026-12-18, Anthropic Release Notes added: "December 17, 2026".
+
+```diff
+--- a
++++ b
+@@ -6,4 +6,6 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 17, 2026
++- Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available .
+ ### December 16, 2026
+ - OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .
+@@ -59,4 +61,6 @@
+ - In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics ). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired .
+ - If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.
++### November 24, 2026
++- We've added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud's Agent Platform. Setting a key or bucket needs Anthropic's approval. See Set a project's keys and buckets .
+ ### November 23, 2026
+ - A fix is live for an undercount of web searches in the List User Activity Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. endpoint of the Claude Enterprise Analytics API . The top-level web_search_count did not count every search tool that Claude uses in chats, so it left out some searches. It now includes them, so it can be higher. Most of the added searches come from Chat and Cowork unified .
+```
+
+### Vercel Pricing change (2026-12-18) (2026-12-13 to 2026-12-18)
+- URL: https://vercel.com/pricing
+- Receipt: changes/vercel-pricing-2026-12-18.html (Markdown: changes/vercel-pricing-2026-12-18.md)
+- Summary: On 2026-12-18, Vercel Pricing changed wording from "Multi-Factor Authentication (MFA)" to "Security Review".
+
+```diff
+--- a
++++ b
+@@ -304,4 +304,6 @@
+ Code Review
+ -
++Security Review
++-
+ Investigations
+ -
+@@ -491,5 +493,5 @@
+ Bitbucket
+ Access Security
+-Multi-Factor Authentication (MFA)
++Two-Factor Authentication (2FA)
+ Role-Based Access Control
+ -
+```
+
+### Cloudflare Workers Limits change (2026-12-18) (2026-12-16 to 2026-12-18)
+- URL: https://developers.cloudflare.com/workers/platform/limits/
+- Receipt: changes/cloudflare-workers-limits-2026-12-18.html (Markdown: changes/cloudflare-workers-limits-2026-12-18.md)
+- Summary: On 2026-12-18, Cloudflare Workers Limits changed wording from "When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with" to "When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with".
+
+```diff
+--- a
++++ b
+@@ -50,5 +50,5 @@
+ Each isolate has some built-in flexibility to allow for cases where your Worker infrequently runs over the configured limit. If your Worker starts hitting the limit consistently, its execution will be terminated according to the limit configured.
+ Error: exceeded CPU time limit
+-When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded CPU Time Limits under Metrics > Errors > Invocation Statuses . In analytics and Logpush, the invocation outcome is exceededCpu .
++When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded CPU limit in the Errors by outcome panel on the Metrics tab. In analytics and Logpush, the invocation outcome is exceededCpu .
+ To resolve a CPU time limit error:
+ - Increase the CPU time limit - On the Workers Paid plan, you can raise the limit from the default 30 seconds up to 5 minutes (300,000 ms). Set this in your Wrangler configuration or in the dashboard.
+@@ -70,5 +70,5 @@
+ When an isolate exceeds 128 MB, the Workers runtime lets in-flight requests complete and creates a new isolate for subsequent requests. During extremely high load, the runtime may cancel some incoming requests to maintain stability.
+ Error: exceeded memory limit
+-When a Worker exceeds its memory limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded Memory under Metrics > Errors > Invocation Statuses . In analytics and Logpush, the invocation outcome is exceededMemory .
++When a Worker exceeds its memory limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded memory limit in the Errors by outcome panel on the Metrics tab. In analytics and Logpush, the invocation outcome is exceededMemory .
+ You may also see the runtime error Memory limit would be exceeded before EOF when attempting to buffer a response body that exceeds the limit.
+ To resolve a memory limit error:
+@@ -84,5 +84,5 @@
+ Select the Worker you want to investigate.
+ -
+-Under Metrics , select Errors > Invocation Statuses and examine Exceeded Memory .
++Go to Metrics . In the Errors by outcome panel, review Exceeded memory limit .
+ ## Duration
+ Duration measures wall-clock time from start to end of a Worker invocation.
+```
+
+### Stripe API Versioning change (2026-12-18) (2026-11-26 to 2026-12-18)
+- URL: https://docs.stripe.com/api/versioning
+- Receipt: changes/stripe-api-versioning-2026-12-18.html (Markdown: changes/stripe-api-versioning-2026-12-18.md)
+- Summary: On 2026-12-18, Stripe API Versioning changed wording from "The current version is 2026-11-18.endive. For information on all API updates, view our API" to "The current version is 2026-12-16.endive. For information on all API updates, view our API".
+
+```diff
+--- a
++++ b
+@@ -4,5 +4,5 @@
+ View as Markdown
+ Starting with the 2024-09-30.acacia release, Stripe follows a new API release process where we release new API versions monthly with no breaking changes. Twice a year, we issue a new major release (for example, Basil ) that starts with an API version containing breaking changes. You can safely upgrade to any monthly release without updating your code. Upgrading to a new major release can require changes to your existing integration.
+-The current version is 2026-11-18.endive. For information on all API updates, view our API changelog . To upgrade your API version, see API upgrades .
++The current version is 2026-12-16.endive. For information on all API updates, view our API changelog . To upgrade your API version, see API upgrades .
+ Requests made with curl use your Stripe account's default API version (controlled in Workbench ) unless you override it by setting the Stripe-Version header.
+ Webhook events also use your account's default API version unless you set an API version during endpoint creation .
+```
+
+### OpenAI Usage Policies change (2026-12-18) (2026-11-26 to 2026-12-18)
+- URL: https://openai.com/policies/usage-policies/
+- Receipt: changes/openai-policies-2026-12-18.html (Markdown: changes/openai-policies-2026-12-18.md)
+- Summary: On 2026-12-18, OpenAI Usage Policies changed wording from "Effective: November 20, 2026" to "English (United States)العربيةአማርኛհայերենবাংলাbosanskiбългарскиမြန်မာcatalàhrvatskičeština".
+
+```diff
+--- a
++++ b
+@@ -1,8 +1,8 @@
+ OpenAI
+ Select language
+-…
+-Effective: November 20, 2026
++English (United States)العربيةአማርኛհայերենবাংলাbosanskiбългарскиမြန်မာcatalàhrvatskičeštinadanskNederlandseestisuomifrançais (Canada)français (France)ქართულიDeutschΕλληνικάગુજરાતીहिन्दीmagyaríslenskaIndonesiaGaeilgeitaliano日本語ಕನ್ನಡқазақ тілі한국어latviešulietuviųмакедонскиമലയാളംMaltiमराठीмонголnorsk bokmålpolskiportuguês (Brasil)português (Portugal)românăрусскийslovenčinaslovenščinaсрпскиSoomaaliespañol (Latinoamérica)español (España)KiswahilisvenskaFilipinoதமிழ்తెలుగుไทยTürkçeукраїнськаاردوTiếng Việt中文 (中国)中文 (台灣)中文 (中國香港特別行政區)
++Effective: December 17, 2026
+ # Usage policies
+-Effective: November 20, 2026 | Previous Version ⁠
++Effective: December 17, 2026 | Previous Version ⁠
+ We aim for our tools to be used safely and responsibly, while maximizing your control over how you use them. In building our Usage Policies, we keep a few important things in mind.
+ We empower users to innovate with AI . We build AI products that maximize helpfulness and freedom, while ensuring safety. Usage Policies are just one way we set clear expectations for the use of our products within a broader safety ecosystem that sets responsible guardrails across our services. You can learn more about our safety approach and our commitment to customizability, transparency, and intellectual freedom to explore, debate, and create with AI.
+@@ -27,4 +27,6 @@
+ -
+ destruction, compromise, or breach of another's system or property, including malicious or abusive cyber activity or attempts to infringe on intellectual property rights of others
++-
++developing or improving attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised. This restriction does not apply to explaining published work, using cryptography, designing new cryptographic schemes, or conducting mathematical research unrelated to such attacks.
+ -
+ real money gambling
+@@ -131,5 +133,10 @@
+ National security, intelligence, and law enforcement. Subject to the requirements described above, and as described in our Principles for National Security Partnerships ⁠ (opens in a new window) , we support national security, intelligence, and law enforcement uses of our services that benefit people, strengthen democratic governance, and preserve appropriate human judgment and accountability. But all customers and uses must comply with our requirements on preserving human judgment and accountability over high stakes decisions, including the use of force, in the national security and law enforcement space, and with other prohibitions in our Principles on the use of our tools for mass domestic surveillance and evasion of legal obligations, oversight, or accountability.
+ Providing access to our models. If you operate a model-access intermediary platform or other service that enables third parties to directly access OpenAI models, you must obtain our prior review and approval. This requirement does not apply solely because an application integrates OpenAI models to power its features or functionality.
++## Monthly Update
++When using OpenAI's services, you must follow our Usage Policies. We update these rules occasionally both to ensure they are not overly restrictive and to strengthen protections for our users. Here's what changed.
++Added a prohibition on using OpenAI's services to develop or improve attacks on cryptography widely used to protect real-world systems. This includes mathematical work that directly and materially advances such an attack, even if no system has been compromised.
+ ## Changelog
++-
++2026-12-17: We've updated our Usage Policies to prohibit using our services to develop or improve attacks on cryptography widely used to protect real-world systems, including mathematical work that directly and materially advances such attacks, even if no system has been compromised. This change is effective December 17, 2026.
+ -
+ 2026-10-21: We've updated our Usage Policies to clarify restrictions on using OpenAI models and outputs to train other models. We've also clarified protections for children and teens and requirements for high-stakes uses. The update also incorporates our existing national security principles and sets out approval requirements for national security and law enforcement uses, as well as for model-access intermediaries. These changes are effective November 20, 2026.
+```
+
+### Anthropic Pricing change (2026-12-18) (2026-12-11 to 2026-12-18)
+- URL: https://www.anthropic.com/pricing
+- Receipt: changes/anthropic-pricing-2026-12-18.html (Markdown: changes/anthropic-pricing-2026-12-18.md)
+- Summary: On 2026-12-18, Anthropic Pricing changed wording from "Claude Design, Slides, Docs" to "Claude Design, Slides, Docs, Sheets and Whiteboards".
+
+```diff
+--- a
++++ b
+@@ -12,5 +12,5 @@
+ - Connect your apps and tools
+ - Create Artifacts
+-- Claude Design, Slides, Docs
++- Claude Design, Slides, Docs, Sheets and Whiteboards
+ ### Pro
+ For everyday work
+@@ -22,5 +22,5 @@
+ - Fable, paid with usage credits New
+ - Hand off and schedule tasks
+-- Claude Data, plus Sheets and Whiteboards (beta)
++- Claude Data
+ - Claude Code
+ - Claude Duet§
+@@ -96,11 +96,11 @@
+ Yes
+ Yes
+-Claude Motion (beta) More information
+-No
+-No
+-No
+-No
+-New Claude Sheets (beta)
+-No
++Claude Motion More information
++No
++No
++No
++No
++Claude Sheets
++Yes
+ Yes
+ Yes
+@@ -111,6 +111,6 @@
+ Yes
+ Yes
+-New Claude Whiteboards (beta)
+-No
++Claude Whiteboards
++Yes
+ Yes
+ Yes
+@@ -361,6 +361,5 @@
+ Per seat / month if billed annually. $125 if billed monthly.
+ - Claude Code and Claude Duet§
+-- Claude Design, Slides, and Docs
+-- Claude Data, plus Motion, Sheets, and Whiteboards (beta)
++- Claude Design, Slides, Docs, Sheets, Whiteboards, Motion, and Data
+ - Claude Science
+ - Microsoft 365, Claude Tag, and more
+@@ -374,5 +373,5 @@
+ - Up to $500 per month in pooled API credits†
+ ### Enterprise
+-For large businesses operating at scale
++For teams of 20+ with security or compliance needs
+ Get Enterprise plan Chat about your plan
+ Seat price + usage at API rates
+@@ -435,9 +434,9 @@
+ Yes
+ Yes
+-Claude Motion (beta) More information
+-Yes
+-Yes
+-Yes
+-New Claude Sheets (beta) More information
++Claude Motion More information
++Yes
++Yes
++Yes
++Claude Sheets More information
+ Yes
+ Yes
+@@ -447,5 +446,5 @@
+ Yes
+ Yes
+-New Claude Whiteboards (beta) More information
++Claude Whiteboards More information
+ Yes
+```
+
 ### Docker Pricing change (2026-12-17) (2026-11-26 to 2026-12-17)
 - URL: https://www.docker.com/pricing/
 - Receipt: changes/docker-hub-pricing-2026-12-17.html (Markdown: changes/docker-hub-pricing-2026-12-17.md)
@@ -299,315 +641,6 @@
  Enforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.
  Free
 @@ -183,5 +184,5 @@
-```
-
-### OpenAI Deprecations change (2026-12-17) (2026-12-15 to 2026-12-17)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-17.html (Markdown: changes/openai-deprecations-2026-12-17.md)
-- Summary: On 2026-12-17, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine" to "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem".
-
-```diff
---- a
-+++ b
-@@ -45,5 +45,4 @@
- ## Feature and endpoint deprecations
- Shutdown date | Affected feature or endpoint | Status | Recommended replacement | Notice date
--Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine-tuning timeline . | May 7, 2026
- Jan 11, 2027 | GPT-5.2, GPT-5.4, and GPT-5.4 mini with EU data residency and service_tier: fast or priority | Deprecated | The same models with EU data residency and Standard processing ( service_tier: default ), or the GPT-6.2 model family . | Nov 18, 2026
- Feb 26, 2027 | /v1/audio/translations | Deprecated | /v1/realtime/translations | Aug 26, 2026
-@@ -67,13 +66,8 @@
- If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.
- ## Update to OpenAI's self-serve fine-tuning
--On December 15, 2026 , OpenAI will stop accepting new self-serve fine-tuning jobs and remove the Fine-tuning tab from the Platform dashboard. This moves the cutoff for new jobs up from January 6, 2027.
--Before December 15 , submit any new jobs and save any job details, training events, or checkpoint metrics you'll need. After the shutdown, you won't be able to check job status or history in the dashboard or through the API.
--Save the job and file IDs together so you know which files each job used or produced.
--- List your jobs . While has_more is true , pass the last job's id as after to get the next page. If you only need one job and know its ID, retrieve that job instead.
--- Save one record per job with id , model (the base model), fine_tuned_model , training_file , validation_file , and the full result_files array. The fine_tuned_model and validation_file fields can be null , and result_files can be empty.
--- If you need training history, list each job's events and save them with the job's id . While has_more is true , pass the last event's id as after to get the next page.
--- If you use checkpoint models, list the job's checkpoints and save each fine_tuned_model_checkpoint with the job's id . To get the next page, pass the last checkpoint's id as after .
--- Use the training, validation, and result file IDs to download any available files you need and are allowed to keep.
--The following endpoints under /v1/fine_tuning will shut down on December 15.
-+The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on December 15, 2026 , ahead of the original January 6, 2027 cutoff for new jobs.
-+You can still list the models your project can access and use each fine-tuned model for inference until its base model shuts down.
-+Job history is no longer available. If you saved file IDs, use them to download available training, validation, and result files that you have permission to keep.
-+These endpoints under /v1/fine_tuning return HTTP 410:
- Endpoint | What changes
- /jobs and its subpaths | You can no longer create jobs, look up past jobs, or list events and checkpoints by job ID.
-@@ -81,5 +75,5 @@
- /alpha/graders/run and /alpha/graders/validate | You can no longer run or validate standalone fine-tuning graders.
- /model_limits | You can no longer retrieve training limits through the API.
--Use GET /v1/models to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
-+To revoke a project's access to a checkpoint after the shutdown, an organization owner can contact Support with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.
- Date | Update
- May 7, 2026 | Organizations that have never run a fine-tuning job can no longer create one.
-@@ -88,4 +82,5 @@
- ## Past deprecations
- Shutdown date | Affected model or feature | Listed replacement | Notice date
-+Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Use existing models and manage checkpoint access | May 7, 2026
- Dec 11, 2026 | gpt-5 , gpt-5-2025-08-07 | gpt-6.2-sol | Jun 11, 2026
- Dec 11, 2026 | gpt-5-mini , gpt-5-mini-2025-08-07 | gpt-6.1-terra | Jun 11, 2026
-```
-
-### Anthropic Release Notes change (2026-12-17) (2026-12-16 to 2026-12-17)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-17.html (Markdown: changes/anthropic-release-notes-2026-12-17.md)
-- Summary: On 2026-12-17, Anthropic Release Notes added: "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and".
-
-```diff
---- a
-+++ b
-@@ -17,4 +17,5 @@
- - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
- - We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
-+- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report .
- ### December 15, 2026
- - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
-@@ -49,4 +50,5 @@
- - File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they're stored.
- ### December 3, 2026
-+- The Claude Tag API can now read and replace the GitHub repositories and the plugins in an Access bundle. The endpoints are in beta for Claude Enterprise organizations, with the experimental-claude-tag-2026-10-21 beta header. See Manage a Claude Tag Bundle's repositories and Manage a Claude Tag Bundle's plugins .
- - The Compliance API's remote session list can now return only the sessions with activity since a given time: use order_by=updated_at with updated_at.gte or updated_at.gt . See Poll for sessions with new activity .
- - We've launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS , you can manage many of these resources . On Claude Managed Agents on Amazon Bedrock , you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic .
-```
-
-### Vercel Limits change (2026-12-17) (2026-12-16 to 2026-12-17)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-17.html (Markdown: changes/vercel-limits-2026-12-17.md)
-- Summary: On 2026-12-17, Vercel Limits changed wording from "Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | " to "Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | ".
-
-```diff
---- a
-+++ b
-@@ -361,5 +361,5 @@
- Team exclusivity list per user per minute. | api-teams-list-git-exclusivity | 120 | 60 | user
- Git exclusivity get per user per minute. | api-teams-get-git-exclusivity | 120 | 60 | user
--Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
-+Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | 86400 | owner
- Team member deletion per ten minutes. | api-team-members-delete | 500 | 600 | owner
- Team member retrieval per minute. | api-team-members-get | 120 | 60 | owner
-@@ -482,5 +482,5 @@
- Monitoring updates per ten minutes. | billing-invoices-update-monitoring | 10 | 600 | owner
- Web Analytics updates per ten minutes. | billing-invoices-update-web-analytics | 10 | 600 | owner
--Preview Deployment Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner
-+Custom Domain Suffix updates per ten minutes. | billing-invoices-update-preview-deployment-suffix | 10 | 600 | owner
- Team Level Password Protection updates per ten minutes. | billing-invoices-update-password-protection | 10 | 600 | owner
- Create authorization for a marketplace purchase. | api-marketplace-billing-authorization-create | 30 | 60 | user
-```
-
-### Together AI Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-16-fe38a1.html (Markdown: changes/together-pricing-2026-12-16-fe38a1.md)
-- Summary: On 2026-12-16, Together AI Pricing changed wording from "$0.20 (cached)" to "Contact Sales".
-
-```diff
---- a
-+++ b
-@@ -156,13 +156,16 @@
- Kimi K3.1 Pro
- $2.00
--$0.20 (cached)
-+$0.20
-+(cached)
- $10.00
- Inkling 2 Small
- $0.30
--$0.03 (cached)
-+$0.03
-+(cached)
- $1.00
- DeepSeek V4.1 Flash 1214
- $0.24
--$0.0048 (cached)
-+$0.0048
-+(cached)
- $0.96
- Qwen3.8 Flash
-@@ -171,37 +174,46 @@
- Muse Spark Open 816B A42B
- $1.25
--$0.15 (cached)
-+$0.15
-+(cached)
- $4.25
- MiniMax M3.1 Flash
- $0.15
--$0.015 (cached)
-+$0.015
-+(cached)
- $0.60
- DeepSeek V4.1 Flash 1017
- $0.30
--$0.006 (cached)
-+$0.006
-+(cached)
- $1.20
- Qwen4 Max
- $1.50
--$0.075 (cached)
-+$0.075
-+(cached)
- $4.50
- Tencent Hy4
- $0.83
--$0.042 (cached)
-+$0.042
-+(cached)
- $2.50
- Step 5
- $1.00
--$0.10 (cached)
-+$0.10
-+(cached)
- $2.70
- GLM-5.3-Flash
- $0.15
--$0.03 (cached)
-+$0.03
-+(cached)
- $0.50
- NVIDIA Nemotron 3.5 Super VL
- $0.15
--$0.02 (cached)
-+$0.02
-+(cached)
- $0.50
- Elorian Glimpse 1.0
- $0.60
--$0.06 (cached)
-+$0.06
-+(cached)
- $3.00
- Qwen3.7-Plus
-@@ -213,9 +225,11 @@
- Kimi K3
-```
-
-### Anthropic Release Notes change (2026-12-16) (2026-12-16 to 2026-12-16)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-16-8430ef.html (Markdown: changes/anthropic-release-notes-2026-12-16-8430ef.md)
-- Summary: On 2026-12-16, Anthropic Release Notes added: "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio".
-
-```diff
---- a
-+++ b
-@@ -1,7 +1,4 @@
- Release notes
- # Claude Platform release notes
--Subscribe
-- Copy page
--
- Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
- Subscribe
-@@ -13,6 +10,11 @@
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
- ### December 16, 2026
-+- OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta .
-+- In the Compliance API Activity Feed , platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com . Activities recorded before this change keep the whole URL.
-+- We've launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.
-+- You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app .
- - API tracing now covers the advisor tool 's calls to its model. Each call has an anthropic.model_request span with the advisor's model and token usage.
- - API tracing now covers compactions in Managed Agents sessions. A compaction's model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction .
-+- We've launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io , run cargo add anthropic . You can authenticate with an API key, Workload Identity Federation , or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.
- ### December 15, 2026
- - The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization's API key or token. The errors reach sandboxes in stages. For the calls and how to move them, see Claude API restrictions in limited sandboxes .
-```
-
-### Fly.io Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
-- URL: https://fly.io/docs/about/pricing/
-- Receipt: changes/fly-pricing-2026-12-16.html (Markdown: changes/fly-pricing-2026-12-16.md)
-- Summary: On 2026-12-16, Fly.io Pricing changed wording from "Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan" to "Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Post".
-
-```diff
---- a
-+++ b
-@@ -25,18 +25,18 @@
- $0.015/GB in Asia Pacific, Oceania, and South America
- $0.050/GB in Africa and India | Data transfer within a region is free. Different rates apply to some older organizations; see data transfer pricing
--Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing
-+Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Postgres plan includes storage. On other plans, storage is $0.28/GB/month based on usage. See Managed Postgres pricing
- Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free
- Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice
- App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders
--Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use Pay As You Go pricing, or move to a Team plan.
-+Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use the Developer plan, or move to a Team plan.
- ## Plans
--Every organization is on a plan. Free and Pay As You Go have no monthly fee. On Free, your first $5 of usage each month is covered; on Pay As You Go, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.
-+Every organization is on a plan. Free and Developer have no monthly fee. On Free, your first $5 of usage each month is covered; on Developer, you pay for the resources you use at the prices on this page. The Team plan adds a monthly fee that includes usage, higher limits, and paid support.
- Plan | Monthly fee | Included usage | Key limits | Support
- Free | $0 | $5 of usage (with a card) | Personal org only: up to 3 Machines (no performance Machines), 3 Sprites, 5GB volumes, 1 member, Managed Postgres Developer plan only | Community
--Pay As You Go | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons
-+Developer | $0 | None | 100 active Sprites | Community; paid support plans available as add-ons
- Team | $250 | $150 of usage | 2,500 Machines, 2,500 active Sprites | Standard, included
--- Free is for your personal organization. If you use more than the month's $5, it moves to Pay As You Go automatically. See Free Plan for the full details.
--- Pay As You Go has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Pay As You Go unless they move to Team.
--- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the Pay As You Go rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.
-+- Free is for your personal organization. If you use more than the month's $5, it moves to Developer automatically. See Free Plan for the full details.
-+- Developer has no monthly fee: you pay for the resources and services you use at the prices on this page. Organizations other than your personal Free organization use Developer unless they move to Team.
-+- Team is $250 a month and includes $150 of monthly usage credit. The credit covers resource usage such as Machines (including performance), GPUs, Managed Postgres, Sprites, and extensions like Tigris and Upstash. It doesn't cover the plan fee, support, compliance, or Sprites subscriptions. Usage above $150 is billed at the standard rates on this page. Team includes Standard support and compliance, and raises your limits to 2,500 Machines and 2,500 active Sprites. You can move straight from Free to Team.
- You choose or change your plan on the Billing page in the dashboard .
- ## What does a typical app cost?
-@@ -50,5 +50,5 @@
- 10GB outbound data to the internet from North America (assumed) | $0.20
- Total | $9.39
--The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
-+The app and database run in the same region, so data transfer between them is free. The app also uses a shared IPv4 address, which is free. The Developer Postgres plan runs a two-node cluster with up to 5GB of storage and 20 connections, and pauses only when it has no client connections, so it stays awake while the app keeps a connection open. Pick the Basic plan when the app needs more storage or connections, connection pooling, a database that never pauses, or backups kept for 10 days. Basic costs $38 a month plus $0.28 per GB of storage, which brings this example to about $44 a month. See Managed Postgres pricing .
- ### A Discord bot or background worker running 24/7
- Item | Monthly cost
-```
-
-### Apify Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-12-16-f30050.html (Markdown: changes/apify-pricing-2026-12-16-f30050.md)
-- Summary: On 2026-12-16, Apify Pricing changed wording from "Start small, pay as you grow" to "Value from the web, priced for any size".
-
-```diff
---- a
-+++ b
-@@ -3,5 +3,5 @@
- New
- Agents can now pay for Actor runs with x402, MPP, or a card
--# Start small, pay as you grow
-+# Value from the web, priced for any size
- Bill monthly
- -10%
-```
-
-### Figma Pricing change (2026-12-16) (2026-12-16 to 2026-12-16)
-- URL: https://www.figma.com/pricing/
-- Receipt: changes/figma-pricing-2026-12-16-5cea73.html (Markdown: changes/figma-pricing-2026-12-16-5cea73.md)
-- Summary: On 2026-12-16, Figma Pricing changed wording from "200 tool calls / day and 10 calls / min" to "5,000 tool calls / day".
-
-```diff
---- a
-+++ b
-@@ -510,7 +510,7 @@
- Let AI agents access Figma context to generate code and make edits to Design, FigJam, Slides, and Make files. Rate limits vary by seat and plan.
- 20 tool calls / month
--200 tool calls / day and 10 calls / min
--200 tool calls / day and 15 calls / min
--600 tool calls / day and 20 calls / min
-+5,000 tool calls / day
-+7,500 tool calls / day
-+10,000 tool calls / day
- Live embeds
- Embed live Figma designs and prototypes wherever you need them.
-```
-
-### Apify Pricing change (2026-12-16) (2026-12-15 to 2026-12-16)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-12-16.html (Markdown: changes/apify-pricing-2026-12-16.md)
-- Summary: On 2026-12-16, Apify Pricing changed wording from "Both models draw on the platform usage credits included in your plan, and excess usage is " to "Both models draw on the platform usage credits included in your plan. When they run out, A".
-
-```diff
---- a
-+++ b
-@@ -327,5 +327,5 @@
- Pay per event - you pay a fixed price for the events the Actor's developer defines, such as starting the Actor or returning a single result. Most pay-per-event Actors include the Apify platform usage in the event price, but some charge for it separately, so check the pricing section on the Actor's page.
- Pay per usage - the developer charges nothing on top, and you only pay for the platform usage consumed by the Actor's runs: compute units, data transfer, storage operations, and residential or SERP proxies.
--Both models draw on the platform usage credits included in your plan, and excess usage is charged to your next invoice. Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
-+Both models draw on the platform usage credits included in your plan. When they run out, Apify services pause. On a paid plan, you can raise your usage limit and pay as you go (see below). Reading from or writing to a run's dataset after the run finishes also counts as platform usage.
- The exact platform usage depends on the specific Actor, the type of job it performs, how often it runs, and for how long. The easiest way to find out the platform usage of an Actor is to perform a test run. You can then review your platform usage in your Billing settings and figure out the best subscription plan for your needs.
- For a full breakdown of both models, see Apify Store . If you need advice, please contact us .
 ```
 
 

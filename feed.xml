@@ -4,7 +4,70 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-17T18:12:06+00:00</updated>
+  <updated>2026-12-18T05:58:57+00:00</updated>
+  <entry>
+    <title>Turso Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Turso Pricing changed wording from &quot;If you are on a paid plan, you will be billed on the first day of each month.&quot; to &quot;billed yearly&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Railway Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/railway-pricing-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Railway Pricing changed wording from &quot;Introducing Railway Websites: free static hosting on Railway CDN.&quot; to &quot;Introducing the Railway Express release: A new way to build 100x more ambitious products&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe API Upgrades change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/stripe-upgrades-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Stripe API Upgrades changed wording from &quot;client = Stripe : : StripeClient . new ( &#x27;sk_test_...&#x27; , stripe_version : &#x27;2026-11-18.endi&quot; to &quot;United States&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Anthropic Release Notes added: &quot;December 17, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Vercel Pricing changed wording from &quot;Multi-Factor Authentication (MFA)&quot; to &quot;Security Review&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Workers Limits change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Cloudflare Workers Limits changed wording from &quot;When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with&quot; to &quot;When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Stripe API Versioning change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/stripe-api-versioning-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/stripe-api-versioning-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Stripe API Versioning changed wording from &quot;The current version is 2026-11-18.endive. For information on all API updates, view our API&quot; to &quot;The current version is 2026-12-16.endive. For information on all API updates, view our API&quot;.</summary>
+  </entry>
+  <entry>
+    <title>OpenAI Usage Policies change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-policies-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-policies-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, OpenAI Usage Policies changed wording from &quot;Effective: November 20, 2026&quot; to &quot;English (United States)العربيةአማርኛհայերենবাংলাbosanskiбългарскиမြန်မာcatalàhrvatskičeština&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18.html</id>
+    <updated>2026-12-18T05:58:57+00:00</updated>
+    <summary>On 2026-12-18, Anthropic Pricing changed wording from &quot;Claude Design, Slides, Docs&quot; to &quot;Claude Design, Slides, Docs, Sheets and Whiteboards&quot;.</summary>
+  </entry>
   <entry>
     <title>Docker Pricing change (2026-12-17)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/docker-hub-pricing-2026-12-17.html"/>
@@ -81,68 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16-8430ef.html</id>
     <updated>2026-12-16T21:29:52+00:00</updated>
     <summary>On 2026-12-16, Anthropic Release Notes added: &quot;OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-16.html</id>
-    <updated>2026-12-16T21:29:52+00:00</updated>
-    <summary>On 2026-12-16, Fly.io Pricing changed wording from &quot;Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer plan&quot; to &quot;Managed Postgres | $4/month (Developer) to $1,922/month (Performance) | The Developer Post&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Apify Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16-f30050.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16-f30050.html</id>
-    <updated>2026-12-16T21:29:52+00:00</updated>
-    <summary>On 2026-12-16, Apify Pricing changed wording from &quot;Start small, pay as you grow&quot; to &quot;Value from the web, priced for any size&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Figma Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16-5cea73.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16-5cea73.html</id>
-    <updated>2026-12-16T21:29:52+00:00</updated>
-    <summary>On 2026-12-16, Figma Pricing changed wording from &quot;200 tool calls / day and 10 calls / min&quot; to &quot;5,000 tool calls / day&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Apify Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/apify-pricing-2026-12-16.html</id>
-    <updated>2026-12-16T11:57:33+00:00</updated>
-    <summary>On 2026-12-16, Apify Pricing changed wording from &quot;Both models draw on the platform usage credits included in your plan, and excess usage is &quot; to &quot;Both models draw on the platform usage credits included in your plan. When they run out, A&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare R2 Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-16.html</id>
-    <updated>2026-12-16T06:18:55+00:00</updated>
-    <summary>On 2026-12-16, Cloudflare R2 Pricing changed wording from &quot;Higher bandwidth limit: A higher R2 bandwidth limit across locations in Cloudflare&#x27;s share&quot; to &quot;Higher bandwidth limit: Request a higher R2 bandwidth limit across locations in Cloudflare&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16.html</id>
-    <updated>2026-12-16T06:18:55+00:00</updated>
-    <summary>On 2026-12-16, Together AI Pricing added: &quot;DeepSeek V4.1 Flash 1214&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16.html</id>
-    <updated>2026-12-16T06:18:55+00:00</updated>
-    <summary>On 2026-12-16, Anthropic Release Notes added: &quot;December 16, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Figma Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/figma-pricing-2026-12-16.html</id>
-    <updated>2026-12-16T06:18:55+00:00</updated>
-    <summary>On 2026-12-16, Figma Pricing changed wording from &quot;Figma Sites beta is available on Full seats.&quot; to &quot;The Full seat includes full access to all Figma products, including Figma Design, Figma Ma&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-16.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-16.html</id>
-    <updated>2026-12-16T06:18:55+00:00</updated>
-    <summary>On 2026-12-16, Vercel Limits removed: &quot;Vade automations creation requests per minute. | api-vade-automations-create | 30 | 60 | owner&quot;.</summary>
   </entry>
 </feed>
