@@ -4,7 +4,35 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-18T05:58:57+00:00</updated>
+  <updated>2026-12-18T17:58:03+00:00</updated>
+  <entry>
+    <title>OpenAI Models Docs change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-18.html</id>
+    <updated>2026-12-18T17:58:03+00:00</updated>
+    <summary>On 2026-12-18, OpenAI Models Docs changed wording from &quot;GPT-Live-1.1&quot; to &quot;GPT-Live-1.2&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18-b0780b.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18-b0780b.html</id>
+    <updated>2026-12-18T17:58:03+00:00</updated>
+    <summary>On 2026-12-18, Anthropic Release Notes changed wording from &quot;Fast mode (research preview) now supports Claude Opus 4.7. Set speed: &quot;fast&quot; with model: &quot;&quot; to &quot;December 18, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-18.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-18.html</id>
+    <updated>2026-12-18T17:58:03+00:00</updated>
+    <summary>On 2026-12-18, Linear Pricing removed: &quot;Reviews Full pricing details →&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Pricing change (2026-12-18)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18-fddb82.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18-fddb82.html</id>
+    <updated>2026-12-18T17:58:03+00:00</updated>
+    <summary>On 2026-12-18, Anthropic Pricing changed wording from &quot;For teams of 20+ with security or compliance needs&quot; to &quot;For large businesses operating at scale&quot;.</summary>
+  </entry>
   <entry>
     <title>Turso Pricing change (2026-12-18)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/turso-pricing-2026-12-18.html"/>
@@ -116,33 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-17.html</id>
     <updated>2026-12-17T06:44:02+00:00</updated>
     <summary>On 2026-12-17, OpenAI Deprecations changed wording from &quot;Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine&quot; to &quot;The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-17)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-17.html</id>
-    <updated>2026-12-17T06:44:02+00:00</updated>
-    <summary>On 2026-12-17, Anthropic Release Notes added: &quot;The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits change (2026-12-17)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-17.html</id>
-    <updated>2026-12-17T06:44:02+00:00</updated>
-    <summary>On 2026-12-17, Vercel Limits changed wording from &quot;Preview Deployment Suffix updates per day. | api-teams-update-preview-deployment-suffix | &quot; to &quot;Custom Domain Suffix updates per day. | api-teams-update-preview-deployment-suffix | 10 | &quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16-fe38a1.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-16-fe38a1.html</id>
-    <updated>2026-12-16T21:29:52+00:00</updated>
-    <summary>On 2026-12-16, Together AI Pricing changed wording from &quot;$0.20 (cached)&quot; to &quot;Contact Sales&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-16)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16-8430ef.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-16-8430ef.html</id>
-    <updated>2026-12-16T21:29:52+00:00</updated>
-    <summary>On 2026-12-16, Anthropic Release Notes added: &quot;OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinatio&quot;.</summary>
   </entry>
 </feed>

@@ -1,7 +1,91 @@
 {
-  "generated_utc": "2026-12-18T05:58:57+00:00",
-  "count": 122,
+  "generated_utc": "2026-12-18T17:58:03+00:00",
+  "count": 126,
   "changes": [
+    {
+      "slug": "openai-models",
+      "name": "OpenAI Models Docs",
+      "category": "AI Docs",
+      "headline": "OpenAI Models Docs change (2026-12-18)",
+      "summary": "On 2026-12-18, OpenAI Models Docs changed wording from \"GPT-Live-1.1\" to \"GPT-Live-1.2\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://platform.openai.com/docs/models",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-18.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/openai-models-2026-12-18.md",
+      "timestamp_a": "2026-12-12T06:19:38+00:00",
+      "timestamp_b": "2026-12-18T17:58:03+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 500,
+      "change_ratio": 0.0312
+    },
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-18)",
+      "summary": "On 2026-12-18, Anthropic Release Notes changed wording from \"Fast mode (research preview) now supports Claude Opus 4.7. Set speed: \"fast\" with model: \"\" to \"December 18, 2026\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18-b0780b.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-18-b0780b.md",
+      "timestamp_a": "2026-12-18T05:58:57+00:00",
+      "timestamp_b": "2026-12-18T17:58:03+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 20212,
+      "change_ratio": 0.0093
+    },
+    {
+      "slug": "linear-pricing",
+      "name": "Linear Pricing",
+      "category": "SaaS Pricing",
+      "headline": "Linear Pricing change (2026-12-18)",
+      "summary": "On 2026-12-18, Linear Pricing removed: \"Reviews Full pricing details →\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://linear.app/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-18.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-18.md",
+      "timestamp_a": "2026-12-10T03:54:39+00:00",
+      "timestamp_b": "2026-12-18T17:58:03+00:00",
+      "wayback_a": {
+        "timestamp": "20261210035459",
+        "archive_url": "https://web.archive.org/web/20261210035459id_/https://linear.app/pricing",
+        "cdx_digest": "SJLKBVMHYDGV6XJU7YGCVOSDSVBDDREW"
+      },
+      "wayback_b": null,
+      "word_count_b": 668,
+      "change_ratio": 0.0106
+    },
+    {
+      "slug": "anthropic-pricing",
+      "name": "Anthropic Pricing",
+      "category": "AI Pricing",
+      "headline": "Anthropic Pricing change (2026-12-18)",
+      "summary": "On 2026-12-18, Anthropic Pricing changed wording from \"For teams of 20+ with security or compliance needs\" to \"For large businesses operating at scale\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://www.anthropic.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18-fddb82.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-18-fddb82.md",
+      "timestamp_a": "2026-12-18T05:58:57+00:00",
+      "timestamp_b": "2026-12-18T17:58:03+00:00",
+      "wayback_a": {
+        "timestamp": "20250916142141",
+        "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+        "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+      },
+      "wayback_b": {
+        "timestamp": "20250916142141",
+        "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+        "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+      },
+      "word_count_b": 3590,
+      "change_ratio": 0.0021
+    },
     {
       "slug": "turso-pricing",
       "name": "Turso Pricing",

@@ -1,5 +1,85 @@
 [
   {
+    "slug": "openai-models",
+    "name": "OpenAI Models Docs",
+    "category": "AI Docs",
+    "url": "https://platform.openai.com/docs/models",
+    "file": "changes/openai-models-2026-12-18.html",
+    "summary": "On 2026-12-18, OpenAI Models Docs changed wording from \"GPT-Live-1.1\" to \"GPT-Live-1.2\".",
+    "timestamp_a": "2026-12-12T06:19:38+00:00",
+    "timestamp_b": "2026-12-18T17:58:03+00:00",
+    "sha256_a": "cc77b056167f6866905d97e73c1c59487fbd2ea094405150d9f3f2dc374fb1cf",
+    "sha256_b": "87fd3a418116771f6c883a930e1b9a79c9862e8f6a497b8dbfb8c54409e6ea8d",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 500,
+    "change_ratio": 0.0312,
+    "unified_diff": "--- a\n+++ b\n@@ -107,6 +107,6 @@\n Voice and speech\n Models for realtime speech and translation\n-GPT-Live-1.1\n-Full-duplex voice model for multilingual conversations.\n+GPT-Live-1.2\n+Full-duplex voice model with live video input.\n GPT-Realtime-2.1\n Reasoning model with tool use"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-18-b0780b.html",
+    "summary": "On 2026-12-18, Anthropic Release Notes changed wording from \"Fast mode (research preview) now supports Claude Opus 4.7. Set speed: \"fast\" with model: \"\" to \"December 18, 2026\".",
+    "timestamp_a": "2026-12-18T05:58:57+00:00",
+    "timestamp_b": "2026-12-18T17:58:03+00:00",
+    "sha256_a": "b89831e7141a72bc7822414ad6d21b9805aa685c00d56223da190ba37d408c7a",
+    "sha256_b": "b0780b5861824248e306da61908cc4fce44da4da88ab7dc014b5204d3ead3b5f",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 20212,
+    "change_ratio": 0.0093,
+    "unified_diff": "--- a\n+++ b\n@@ -6,4 +6,6 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 18, 2026\n+- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors .\n ### December 17, 2026\n - Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available .\n@@ -360,5 +362,5 @@\n - We've launched cache diagnostics in beta. Pass diagnostics.previous_message_id on a Messages request and the API reports a cache_miss_reason explaining where the prompt cache prefix diverged from the previous turn. Include the cache-diagnosis-2026-04-07 beta header in your requests.\n ### May 12, 2026\n-- Fast mode (research preview) now supports Claude Opus 4.7. Set speed: \"fast\" with model: \"claude-opus-4-7\" and the fast-mode-2026-02-01 beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and access are the same as for Opus 4.6 fast mode; interested customers should join the waitlist .\n+- Fast mode (research preview) now supports Claude Opus 4.7. Set speed: \"fast\" with model: \"claude-opus-4-7\" and the fast-mode-2026-02-01 beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode.\n ### May 11, 2026\n - We've launched Claude Platform on AWS , bringing the Claude API to Anthropic-managed infrastructure accessible through AWS, with AWS billing and IAM authentication. Access the full Messages API, Files API, Message Batches API, Claude Managed Agents, Agent Skills, code execution, and tool use through native AWS endpoints. Learn more in Claude Platform on AWS .\n@@ -418,5 +420,5 @@\n - The code execution tool , web fetch tool , tool search tool , tool use examples , and memory tool no longer require a beta header.\n ### February 7, 2026\n-- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the speed parameter. Fast mode is up to 2.5x as fast at premium pricing. Interested customers should join the fast mode waitlist .\n+- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the speed parameter. Fast mode is up to 2.5x as fast at premium pricing. Access at launch is through a waitlist.\n ### February 5, 2026\n - We've launched Claude Opus 4.6 , our most intelligent model for complex agentic tasks and long-horizon work. For Opus 4.6, we recommend adaptive thinking ( thinking: {type: \"adaptive\"} ); manual thinking ( type: \"enabled\" with budget_tokens ) is deprecated. Opus 4.6 does not support prefilling assistant messages. Learn more in Claude Opus 4.6 ."
+  },
+  {
+    "slug": "linear-pricing",
+    "name": "Linear Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://linear.app/pricing",
+    "file": "changes/linear-pricing-2026-12-18.html",
+    "summary": "On 2026-12-18, Linear Pricing removed: \"Reviews Full pricing details →\".",
+    "timestamp_a": "2026-12-10T03:54:39+00:00",
+    "timestamp_b": "2026-12-18T17:58:03+00:00",
+    "sha256_a": "00c25f8baf6e63a69590dfd0aa493b41bedbb0dfb72ad3c67e144732c4ff1c45",
+    "sha256_b": "ce3c11019a8539be9c9f8ae2f9776a7a40f2887e302bad63746f6b00d2928409",
+    "wayback_a": {
+      "timestamp": "20261210035459",
+      "archive_url": "https://web.archive.org/web/20261210035459id_/https://linear.app/pricing",
+      "cdx_digest": "SJLKBVMHYDGV6XJU7YGCVOSDSVBDDREW"
+    },
+    "wayback_b": null,
+    "word_count_b": 668,
+    "change_ratio": 0.0106,
+    "unified_diff": "--- a\n+++ b\n@@ -171,5 +171,5 @@\n Included\n Included\n-Reviews Full pricing details →\n+Reviews\n Review queue\n Included\n@@ -183,5 +183,5 @@\n Included\n Review agent\n-Not included\n+Usage-based\n Usage-based\n Usage-based"
+  },
+  {
+    "slug": "anthropic-pricing",
+    "name": "Anthropic Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.anthropic.com/pricing",
+    "file": "changes/anthropic-pricing-2026-12-18-fddb82.html",
+    "summary": "On 2026-12-18, Anthropic Pricing changed wording from \"For teams of 20+ with security or compliance needs\" to \"For large businesses operating at scale\".",
+    "timestamp_a": "2026-12-18T05:58:57+00:00",
+    "timestamp_b": "2026-12-18T17:58:03+00:00",
+    "sha256_a": "e2038585b793afdc81601d6d895f1597e1399c57ddedf7d09b0f15a82f9f3706",
+    "sha256_b": "fddb821cb7df9902c361d3b54b2de8565571b0d78621a1d4b3ebe1d6856bf430",
+    "wayback_a": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "wayback_b": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "word_count_b": 3590,
+    "change_ratio": 0.0021,
+    "unified_diff": "--- a\n+++ b\n@@ -373,5 +373,5 @@\n - Up to $500 per month in pooled API credits†\n ### Enterprise\n-For teams of 20+ with security or compliance needs\n+For large businesses operating at scale\n Get Enterprise plan Chat about your plan\n Seat price + usage at API rates"
+  },
+  {
     "slug": "turso-pricing",
     "name": "Turso Pricing",
     "category": "Dev Pricing",

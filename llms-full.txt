@@ -4,6 +4,97 @@
 
 ## Fresh detected changes
 
+### OpenAI Models Docs change (2026-12-18) (2026-12-12 to 2026-12-18)
+- URL: https://platform.openai.com/docs/models
+- Receipt: changes/openai-models-2026-12-18.html (Markdown: changes/openai-models-2026-12-18.md)
+- Summary: On 2026-12-18, OpenAI Models Docs changed wording from "GPT-Live-1.1" to "GPT-Live-1.2".
+
+```diff
+--- a
++++ b
+@@ -107,6 +107,6 @@
+ Voice and speech
+ Models for realtime speech and translation
+-GPT-Live-1.1
+-Full-duplex voice model for multilingual conversations.
++GPT-Live-1.2
++Full-duplex voice model with live video input.
+ GPT-Realtime-2.1
+ Reasoning model with tool use
+```
+
+### Anthropic Release Notes change (2026-12-18) (2026-12-18 to 2026-12-18)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-18-b0780b.html (Markdown: changes/anthropic-release-notes-2026-12-18-b0780b.md)
+- Summary: On 2026-12-18, Anthropic Release Notes changed wording from "Fast mode (research preview) now supports Claude Opus 4.7. Set speed: "fast" with model: "" to "December 18, 2026".
+
+```diff
+--- a
++++ b
+@@ -6,4 +6,6 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 18, 2026
++- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors .
+ ### December 17, 2026
+ - Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available .
+@@ -360,5 +362,5 @@
+ - We've launched cache diagnostics in beta. Pass diagnostics.previous_message_id on a Messages request and the API reports a cache_miss_reason explaining where the prompt cache prefix diverged from the previous turn. Include the cache-diagnosis-2026-04-07 beta header in your requests.
+ ### May 12, 2026
+-- Fast mode (research preview) now supports Claude Opus 4.7. Set speed: "fast" with model: "claude-opus-4-7" and the fast-mode-2026-02-01 beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and access are the same as for Opus 4.6 fast mode; interested customers should join the waitlist .
++- Fast mode (research preview) now supports Claude Opus 4.7. Set speed: "fast" with model: "claude-opus-4-7" and the fast-mode-2026-02-01 beta header for significantly faster output token generation at premium pricing. Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode.
+ ### May 11, 2026
+ - We've launched Claude Platform on AWS , bringing the Claude API to Anthropic-managed infrastructure accessible through AWS, with AWS billing and IAM authentication. Access the full Messages API, Files API, Message Batches API, Claude Managed Agents, Agent Skills, code execution, and tool use through native AWS endpoints. Learn more in Claude Platform on AWS .
+@@ -418,5 +420,5 @@
+ - The code execution tool , web fetch tool , tool search tool , tool use examples , and memory tool no longer require a beta header.
+ ### February 7, 2026
+-- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the speed parameter. Fast mode is up to 2.5x as fast at premium pricing. Interested customers should join the fast mode waitlist .
++- We've launched fast mode in research preview for Claude Opus 4.6, providing significantly faster output token generation through the speed parameter. Fast mode is up to 2.5x as fast at premium pricing. Access at launch is through a waitlist.
+ ### February 5, 2026
+ - We've launched Claude Opus 4.6 , our most intelligent model for complex agentic tasks and long-horizon work. For Opus 4.6, we recommend adaptive thinking ( thinking: {type: "adaptive"} ); manual thinking ( type: "enabled" with budget_tokens ) is deprecated. Opus 4.6 does not support prefilling assistant messages. Learn more in Claude Opus 4.6 .
+```
+
+### Linear Pricing change (2026-12-18) (2026-12-10 to 2026-12-18)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-18.html (Markdown: changes/linear-pricing-2026-12-18.md)
+- Summary: On 2026-12-18, Linear Pricing removed: "Reviews Full pricing details →".
+
+```diff
+--- a
++++ b
+@@ -171,5 +171,5 @@
+ Included
+ Included
+-Reviews Full pricing details →
++Reviews
+ Review queue
+ Included
+@@ -183,5 +183,5 @@
+ Included
+ Review agent
+-Not included
++Usage-based
+ Usage-based
+ Usage-based
+```
+
+### Anthropic Pricing change (2026-12-18) (2026-12-18 to 2026-12-18)
+- URL: https://www.anthropic.com/pricing
+- Receipt: changes/anthropic-pricing-2026-12-18-fddb82.html (Markdown: changes/anthropic-pricing-2026-12-18-fddb82.md)
+- Summary: On 2026-12-18, Anthropic Pricing changed wording from "For teams of 20+ with security or compliance needs" to "For large businesses operating at scale".
+
+```diff
+--- a
++++ b
+@@ -373,5 +373,5 @@
+ - Up to $500 per month in pooled API credits†
+ ### Enterprise
+-For teams of 20+ with security or compliance needs
++For large businesses operating at scale
+ Get Enterprise plan Chat about your plan
+ Seat price + usage at API rates
+```
+
 ### Turso Pricing change (2026-12-18) (2026-12-10 to 2026-12-18)
 - URL: https://turso.tech/pricing
 - Receipt: changes/turso-pricing-2026-12-18.html (Markdown: changes/turso-pricing-2026-12-18.md)
@@ -483,164 +574,6 @@
 -North 2: Enterprise AI without compromises
  Research
  -
-```
-
-### Anthropic Release Notes change (2026-12-17) (2026-12-17 to 2026-12-17)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-17-94892f.html (Markdown: changes/anthropic-release-notes-2026-12-17-94892f.md)
-- Summary: On 2026-12-17, Anthropic Release Notes changed wording from "Release notes" to " Discuss with Claude Open as Markdown  Share page Link copied".
-
-```diff
---- a
-+++ b
-@@ -1,8 +1,5 @@
--Release notes
- # Claude Platform release notes
- Updates to the Claude Platform, including the Claude API, client SDKs, and the Claude Console.
- Subscribe
-- Copy page
--
- The Claude Platform release notes list changes to the Claude API, the client SDKs, and the Claude Console, newest first.
- 
-@@ -637,2 +634,3 @@
- Was this page helpful?
-  
-+ Discuss with Claude Open as Markdown  Share page Link copied
-```
-
-### Apify Pricing change (2026-12-17) (2026-12-16 to 2026-12-17)
-- URL: https://apify.com/pricing
-- Receipt: changes/apify-pricing-2026-12-17.html (Markdown: changes/apify-pricing-2026-12-17.md)
-- Summary: On 2026-12-17, Apify Pricing changed wording from "Value from the web, priced for any size" to "Value from the web, priced for any volume".
-
-```diff
---- a
-+++ b
-@@ -3,5 +3,5 @@
- New
- Agents can now pay for Actor runs with x402, MPP, or a card
--# Value from the web, priced for any size
-+# Value from the web, priced for any volume
- Bill monthly
- -10%
-@@ -198,8 +198,8 @@
- Custom
- Unblocker
--$1.5 / 1,000 requests
--$1.5 / 1,000 requests
--$1.25 / 1,000 requests
--$1 / 1,000 requests
-+$0.15 / 1,000 units
-+$0.15 / 1,000 units
-+$0.13 / 1,000 units
-+$0.10 / 1,000 units
- Custom
- Other
-```
-
-### Vercel Limits change (2026-12-17) (2026-12-17 to 2026-12-17)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-17-c78892.html (Markdown: changes/vercel-limits-2026-12-17-c78892.md)
-- Summary: On 2026-12-17, Vercel Limits changed wording from "Last updated September 16, 2026" to "Last updated December 10, 2026".
-
-```diff
---- a
-+++ b
-@@ -566,5 +566,5 @@
- Sandbox vCPU provisioning ramp for Pro plan (vCPUs per minute). | 150 | 5000 | 500 | owner
- Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute). | 150 | 5000 | 500 | owner
--Last updated September 16, 2026
-+Last updated December 10, 2026
- Previous
- Spend Management
-```
-
-### GitHub Pricing change (2026-12-17) (2026-11-26 to 2026-12-17)
-- URL: https://github.com/pricing
-- Receipt: changes/github-pricing-2026-12-17.html (Markdown: changes/github-pricing-2026-12-17.md)
-- Summary: On 2026-12-17, GitHub Pricing changed wording from "Public repositories" to "Expand all features".
-
-```diff
---- a
-+++ b
-@@ -37,4 +37,5 @@
- - GitHub Secret Protection : Ensure your secrets stay secure. Mitigate risk associated with exposed secrets in your repositories, while preventing new leaks before they happen with push protection.
- - GitHub Code Security : Find and fix vulnerabilities in your code before they reach production. Prioritize your Dependabot alerts with automated triage rules.
-+Recommended
- ## Enterprise
- AI-powered development, governed at enterprise scale
-@@ -62,5 +63,4 @@
- Exclusive add-on
- - Premium support : With Premium, get a 30-minute SLA on Urgent tickets and 24/7 web and phone support via callback request. With Premium Plus, get everything in Premium, assigned Customer Reliability Engineer and more. Learn more about Premium Support
--Recommended
- ## Additional add-ons
- ### GitHub Copilot
-@@ -95,6 +95,7 @@
- Get started for free See plans & pricing
- ## Compare plans
-+Expand all features
- ### Code management
--Public repositories
-+Public repositories Show description
- Host open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.
- Free
-@@ -107,5 +108,5 @@
- Unlimited
- Unlimited
--Private repositories
-+Private repositories Show description
- Host code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.
- Free
-@@ -119,5 +120,5 @@
- Unlimited
- ### Code workflow
--GitHub Codespaces
-+GitHub Codespaces Show description
- Spin up fully configured dev environments in the cloud with the power of your favorite editor. A "core hour" denotes compute usage. On a 2-core machine, you would get 60 hours free. On a 4-core machine, you would get 30 hours free, etc. Free hours are assigned to personal accounts, rather than free organizations.
- Free
-@@ -128,5 +129,5 @@
- Enterprise
- Ability to increase spend limit
--GitHub Actions
-+GitHub Actions Show description
- Use execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.
- Learn more about billing
-@@ -140,5 +141,5 @@
- 50,000 minutes/month
- Free for public repositories
--GitHub Packages
-+GitHub Packages Show description
- Host your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.
- Free
-@@ -151,5 +152,5 @@
- 50GB
- Free for public repositories
--GitHub sandbox
-+GitHub sandbox Show description
- Run agent-generated code safely in isolated, stateful cloud environments with snapshot and resume.
- Free
-@@ -159,5 +160,5 @@
- Enterprise
- Usage-based
--Code reviews
-+Code reviews Show description
- Review new code, see visual code changes, and confidently merge code changes with automated status checks.
- Free
-@@ -167,5 +168,5 @@
- Enterprise
- Included
--Pull requests
-+Pull requests Show description
- Allow contributors to easily notify you of changes they've pushed to a repository - with access limited to the contributors you specify. Easily merge changes you accept.
- Free
-@@ -175,5 +176,5 @@
- Enterprise
- Included
--Repository rules
-+Repository rules Show description
- Enforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.
- Free
-@@ -183,5 +184,5 @@
 ```
 
 
