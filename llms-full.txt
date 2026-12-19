@@ -4,6 +4,24 @@
 
 ## Fresh detected changes
 
+### Render Pricing change (2026-12-19) (2026-12-19 to 2026-12-19)
+- URL: https://render.com/pricing
+- Receipt: changes/render-pricing-2026-12-19-fc738e.html (Markdown: changes/render-pricing-2026-12-19-fc738e.md)
+- Summary: On 2026-12-19, Render Pricing added: "Start for free".
+
+```diff
+--- a
++++ b
+@@ -1,4 +1,7 @@
+ Pricing | Render
+ # Predictable pricing that scales with you.
++## Start for free
++Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
++Deploy for free Deploy for free
+ Hobby
+ Pro
+```
+
 ### Clerk Pricing change (2026-12-19) (2026-12-02 to 2026-12-19)
 - URL: https://clerk.com/pricing
 - Receipt: changes/clerk-pricing-2026-12-19.html (Markdown: changes/clerk-pricing-2026-12-19.md)
@@ -561,55 +579,6 @@
 +Introducing the Railway Express release: A new way to build 100x more ambitious products
  Learn more →
  # Pay only for what your app uses, by the second
-```
-
-### Stripe API Upgrades change (2026-12-18) (2026-12-11 to 2026-12-18)
-- URL: https://docs.stripe.com/upgrades
-- Receipt: changes/stripe-upgrades-2026-12-18.html (Markdown: changes/stripe-upgrades-2026-12-18.md)
-- Summary: On 2026-12-18, Stripe API Upgrades changed wording from "client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-11-18.endi" to "United States".
-
-```diff
---- a
-+++ b
-@@ -45,5 +45,5 @@
- Partner ecosystem
- Partner certification
--Canada
-+United States
- English (United States)
- # Upgrade your integration
-@@ -74,9 +74,9 @@
- To set the API version for all requests made by a StripeClient , provide the stripe_version option when you create the client:
- require 'stripe' # Don't put any keys in code. See /keys-best-practices.
--client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-11-18.endive' )
-+client = Stripe : : StripeClient . new ( 'sk_test_...' , stripe_version : '2026-12-16.endive' )
- Or set the version per-request:
- require 'stripe' # Don't put any keys in code. See /keys-best-practices.
- client = Stripe : : StripeClient . new ( 'sk_test_...' )
--intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-11-18.endive' } , )
-+intent = client . v1 . payment_intents . retrieve ( '{{PAYMENT_INTENT_ID}}' , { } , { stripe_version : '2026-12-16.endive' } , )
- intent . capture
- Note
-@@ -130,5 +130,5 @@
- Deploy this change and verify that the endpoint is accessible.
- ### Create a thin event destination
--In the Stripe Dashboard or API, create a new event destination configured for thin events.
-+In the Stripe Dashboard or API, create a new disabled event destination configured for thin events.
- Use the Dashboard
- Use the API
-@@ -141,5 +141,12 @@
- - invoice.paid → v1.invoice.paid
- - Enter your new endpoint URL (for example, https://example.com/webhook/thin )
-+- Deselect Activate destination .
- Store the new webhook signing secret separately from your snapshot webhook secret. Label them clearly (for example, SNAPSHOT_WEBHOOK_SECRET and THIN_WEBHOOK_SECRET ) to avoid mixing them up.
-+After you deploy your thin webhook route with the new signing secret, enable the thin event destination. Your route starts receiving thin events but doesn't process them yet.
-+Use the Dashboard
-+Use the API
-+- In the Stripe Dashboard, go to Event destinations .
-+- Find your thin event destination.
-+- Click Enable .
- At this point, both destinations are active and delivering events to your application.
- ### Run in shadow mode
 ```
 
 

@@ -1,7 +1,29 @@
 {
-  "generated_utc": "2026-12-19T05:47:44+00:00",
-  "count": 134,
+  "generated_utc": "2026-12-19T17:26:48+00:00",
+  "count": 135,
   "changes": [
+    {
+      "slug": "render-pricing",
+      "name": "Render Pricing",
+      "category": "Dev Pricing",
+      "headline": "Render Pricing change (2026-12-19)",
+      "summary": "On 2026-12-19, Render Pricing added: \"Start for free\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://render.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19-fc738e.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19-fc738e.md",
+      "timestamp_a": "2026-12-19T05:47:44+00:00",
+      "timestamp_b": "2026-12-19T17:26:48+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261219172659",
+        "archive_url": "https://web.archive.org/web/20261219172659id_/https://render.com/pricing",
+        "cdx_digest": "QXNMGKDSUJ2XF63EDUOLFHPWFVSQT4K2"
+      },
+      "word_count_b": 3184,
+      "change_ratio": 0.0042
+    },
     {
       "slug": "clerk-pricing",
       "name": "Clerk Pricing",
