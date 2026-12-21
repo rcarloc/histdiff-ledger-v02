@@ -1,7 +1,69 @@
 {
-  "generated_utc": "2026-12-20T17:35:43+00:00",
-  "count": 135,
+  "generated_utc": "2026-12-21T06:33:15+00:00",
+  "count": 138,
   "changes": [
+    {
+      "slug": "openai-deprecations",
+      "name": "OpenAI Deprecations",
+      "category": "AI Docs",
+      "headline": "OpenAI Deprecations change (2026-12-21)",
+      "summary": "On 2026-12-21, OpenAI Deprecations added: \"The listed text-to-speech replacement can't run on /v1/audio/speech . If you choose this replacement, use the Realt\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://platform.openai.com/docs/deprecations",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-21.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-21.md",
+      "timestamp_a": "2026-12-17T06:44:02+00:00",
+      "timestamp_b": "2026-12-21T06:33:15+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 3798,
+      "change_ratio": 0.0264
+    },
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-21)",
+      "summary": "On 2026-12-21, Anthropic Release Notes changed wording from \"If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e\" to \"If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-21.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-21.md",
+      "timestamp_a": "2026-12-19T05:47:44+00:00",
+      "timestamp_b": "2026-12-21T06:33:15+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 20287,
+      "change_ratio": 0.0155
+    },
+    {
+      "slug": "cloudflare-workers-pricing",
+      "name": "Cloudflare Workers Pricing",
+      "category": "Dev Pricing",
+      "headline": "Cloudflare Workers Pricing change (2026-12-21)",
+      "summary": "On 2026-12-21, Cloudflare Workers Pricing changed wording from \"Vectorize is currently only available on the Workers paid plan.\" to \"Vectorize is available on both the Workers Free and Workers Paid plans.\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-21.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-21.md",
+      "timestamp_a": "2026-12-08T23:53:16+00:00",
+      "timestamp_b": "2026-12-21T06:33:15+00:00",
+      "wayback_a": {
+        "timestamp": "20261208235322",
+        "archive_url": "https://web.archive.org/web/20261208235322id_/https://developers.cloudflare.com/workers/platform/pricing/",
+        "cdx_digest": "GMSRNICDZQ47ELZ7WFZPQP6NMGD3CTVD"
+      },
+      "wayback_b": {
+        "timestamp": "20261219170804",
+        "archive_url": "https://web.archive.org/web/20261219170804id_/https://developers.cloudflare.com/workers/platform/pricing/",
+        "cdx_digest": "SP7UYUQK43OVCV7V6G7PQUNZHRU7LOVC"
+      },
+      "word_count_b": 4661,
+      "change_ratio": 0.0067
+    },
     {
       "slug": "render-pricing",
       "name": "Render Pricing",

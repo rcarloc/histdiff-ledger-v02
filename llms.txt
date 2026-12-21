@@ -12,6 +12,9 @@
 
 ## Fresh detected changes
 
+- [OpenAI Deprecations change (2026-12-21)](changes/openai-deprecations-2026-12-21.html) ([md](changes/openai-deprecations-2026-12-21.md)) — 2026-12-17 to 2026-12-21. On 2026-12-21, OpenAI Deprecations added: "The listed text-to-speech replacement can't run on /v1/audio/speech . If you choose this replacement, use the Realt".
+- [Anthropic Release Notes change (2026-12-21)](changes/anthropic-release-notes-2026-12-21.html) ([md](changes/anthropic-release-notes-2026-12-21.md)) — 2026-12-19 to 2026-12-21. On 2026-12-21, Anthropic Release Notes changed wording from "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e" to "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e".
+- [Cloudflare Workers Pricing change (2026-12-21)](changes/cloudflare-workers-pricing-2026-12-21.html) ([md](changes/cloudflare-workers-pricing-2026-12-21.md)) — 2026-12-08 to 2026-12-21. On 2026-12-21, Cloudflare Workers Pricing changed wording from "Vectorize is currently only available on the Workers paid plan." to "Vectorize is available on both the Workers Free and Workers Paid plans.".
 - [Render Pricing change (2026-12-19)](changes/render-pricing-2026-12-19-fc738e.html) ([md](changes/render-pricing-2026-12-19-fc738e.md)) — 2026-12-19 to 2026-12-19. On 2026-12-19, Render Pricing added: "Start for free".
 - [Clerk Pricing change (2026-12-19)](changes/clerk-pricing-2026-12-19.html) ([md](changes/clerk-pricing-2026-12-19.md)) — 2026-12-02 to 2026-12-19. On 2026-12-19, Clerk Pricing changed wording from "Advanced protections" to "Advanced and custom protections".
 - [Together AI Pricing change (2026-12-19)](changes/together-pricing-2026-12-19.html) ([md](changes/together-pricing-2026-12-19.md)) — 2026-12-16 to 2026-12-19. On 2026-12-19, Together AI Pricing changed wording from "Qwen3.8 Flash" to "No matching models".
@@ -39,9 +42,6 @@
 - [Anthropic Release Notes change (2026-12-17)](changes/anthropic-release-notes-2026-12-17-94892f.html) ([md](changes/anthropic-release-notes-2026-12-17-94892f.md)) — 2026-12-17 to 2026-12-17. On 2026-12-17, Anthropic Release Notes changed wording from "Release notes" to " Discuss with Claude Open as Markdown  Share page Link copied".
 - [Apify Pricing change (2026-12-17)](changes/apify-pricing-2026-12-17.html) ([md](changes/apify-pricing-2026-12-17.md)) — 2026-12-16 to 2026-12-17. On 2026-12-17, Apify Pricing changed wording from "Value from the web, priced for any size" to "Value from the web, priced for any volume".
 - [Vercel Limits change (2026-12-17)](changes/vercel-limits-2026-12-17-c78892.html) ([md](changes/vercel-limits-2026-12-17-c78892.md)) — 2026-12-17 to 2026-12-17. On 2026-12-17, Vercel Limits changed wording from "Last updated September 16, 2026" to "Last updated December 10, 2026".
-- [GitHub Pricing change (2026-12-17)](changes/github-pricing-2026-12-17.html) ([md](changes/github-pricing-2026-12-17.md)) — 2026-11-26 to 2026-12-17. On 2026-12-17, GitHub Pricing changed wording from "Public repositories" to "Expand all features".
-- [OpenAI Deprecations change (2026-12-17)](changes/openai-deprecations-2026-12-17.html) ([md](changes/openai-deprecations-2026-12-17.md)) — 2026-12-15 to 2026-12-17. On 2026-12-17, OpenAI Deprecations changed wording from "Dec 15, 2026 | Self-serve fine-tuning API and dashboard | Restricted access | See the fine" to "The self-serve fine-tuning API and the Fine-tuning tab in the dashboard shut down on Decem".
-- [Anthropic Release Notes change (2026-12-17)](changes/anthropic-release-notes-2026-12-17.html) ([md](changes/anthropic-release-notes-2026-12-17.md)) — 2026-12-16 to 2026-12-17. On 2026-12-17, Anthropic Release Notes added: "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and".
 
 ## Archived proof examples
 
