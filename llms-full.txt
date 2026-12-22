@@ -4,6 +4,148 @@
 
 ## Fresh detected changes
 
+### Mistral AI Pricing change (2026-12-22) (2026-12-14 to 2026-12-22)
+- URL: https://mistral.ai/pricing
+- Receipt: changes/mistral-pricing-2026-12-22.html (Markdown: changes/mistral-pricing-2026-12-22.md)
+- Summary: On 2026-12-22, Mistral AI Pricing changed wording from "Private deployments powered by custom models, UI, and tools." to "Mistral 5 Flash and Nano, our newest models.".
+
+```diff
+--- a
++++ b
+@@ -29,4 +29,6 @@
+ Subject to fair usage limits and Mistral's Terms of Service .
+ -
++Mistral 5 Flash and Nano, our newest models.
++-
+ More access and usage.
+ -
+@@ -43,4 +45,19 @@
+ Chat and email support.
+ Get Pro
++Max
++For heavy, all-day use of Vibe.
++$74.99
++/mo
++Excluding taxes
++Including taxes
++-
++Mistral 5 Flash and Nano, our newest models.
++-
++Everything in Pro.
++-
++Faster responses and priority access at peak times.
++-
++5x Pro's usage in Vibe, in the CLI, IDE, or on web.
++Upgrade to Max
+ Team
+ Secure, collaborative workspace for teams building with AI.
+@@ -51,4 +68,6 @@
+ Subject to fair usage limits and Mistral's Terms of Service .
+ -
++Mistral 5 Flash and Nano, our newest models.
++-
+ Even higher limits.
+ -
+@@ -64,19 +83,4 @@
+ Users
+ Get Team
+-Enterprise
+-Private deployments powered by custom models, UI, and tools.
+--
+-Custom models.
+--
+-Custom agents.
+--
+-Custom workflows.
+--
+-Audit logs.
+--
+-SAML SSO.
+--
+-White label.
+-Contact Sales
+ ## API Pricing
+ Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
+@@ -86,8 +90,8 @@
+ Pro
+ Get Pro
++Max
++Upgrade to Max
+ Team
+ Get Team
+-Enterprise
+-Contact Sales
+ Interfaces.
+ Vibe on web
+@@ -103,4 +107,5 @@
+ Up to 6x free
+ Up to 6x free
++Up to 6x free
+ Voice mode
+ Record or upload audio, get transcriptions, ask questions, or generate summaries.
+@@ -110,7 +115,9 @@
+ Up to 5x free
+ Up to 5x free
++Up to 5x free
+ Libraries and document upload
+ Organize and include information for your chats. Supported file formats: PDF, images, CSV, all text files (.json...), Office Suite (ppt, xls, docx).
+ Limited
+```
+
+### Anthropic Release Notes change (2026-12-22) (2026-12-22 to 2026-12-22)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-22-53ed61.html (Markdown: changes/anthropic-release-notes-2026-12-22-53ed61.md)
+- Summary: On 2026-12-22, Anthropic Release Notes added: "December 22, 2026".
+
+```diff
+--- a
++++ b
+@@ -6,4 +6,7 @@
+ For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
++### December 22, 2026
++- The Claude Tag API can now manage a Claude Tag Bundle's service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle's credentials and Manage a Claude Tag Bundle's domains .
++- We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
+ ### December 21, 2026
+ - We've launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .
+```
+
+### Linear Pricing change (2026-12-22) (2026-12-18 to 2026-12-22)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-22.html (Markdown: changes/linear-pricing-2026-12-22.md)
+- Summary: On 2026-12-22, Linear Pricing updated 4 lines of page text.
+
+```diff
+--- a
++++ b
+@@ -169,6 +169,6 @@
+ Not included
+ Not included
+-Included
+-Included
++Usage-based
++Usage-based
+ Reviews
+ Review queue
+```
+
+### Cloudflare Workers Limits change (2026-12-22) (2026-12-22 to 2026-12-22)
+- URL: https://developers.cloudflare.com/workers/platform/limits/
+- Receipt: changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html (Markdown: changes/cloudflare-workers-limits-2026-12-22-2a6b8c.md)
+- Summary: On 2026-12-22, Cloudflare Workers Limits changed wording from "Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for " to "Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for ".
+
+```diff
+--- a
++++ b
+@@ -40,5 +40,5 @@
+ Enterprise customers can adjust the maximum request body size up to 5 GB themselves from the zone's Network page ( Maximum Upload Size ). For limits above 5 GB, contact your account team or Cloudflare Support .
+ Cloudflare limits each HTTP request body sent to an external service by a Durable Object or through a Container outbound handler to 100 MiB by default . Increasing Maximum Upload Size for your domain does not increase this limit. Refer to the product limits for upload guidance and how to request an increase.
+-Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise.
++Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise. On Enterprise, requests that use Origin Range Requests have a default limit of 200 GB. To turn on Origin Range Requests for a fetch() request, set cf.originRangeRequests to "on" or use a Cache Rule.
+ ## CPU time
+ CPU time measures how long the CPU spends executing your Worker code. Waiting on network requests (such as fetch() calls, KV reads, or database queries) does not count toward CPU time.
+```
+
 ### Anthropic Release Notes change (2026-12-22) (2026-12-21 to 2026-12-22)
 - URL: https://docs.anthropic.com/en/release-notes/overview
 - Receipt: changes/anthropic-release-notes-2026-12-22.html (Markdown: changes/anthropic-release-notes-2026-12-22.md)
@@ -441,171 +583,6 @@
 +- We've launched the display field for extended thinking, letting you omit thinking content from responses for faster streaming. Set thinking.display: "omitted" to receive thinking blocks with an empty thinking field and the signature preserved for multi-turn continuity. Billing is unchanged. Learn more in Display values .
  ### March 13, 2026
  - The 1M token context window is out of beta for Claude Opus 4.6 and Sonnet 4.6, at standard pricing. Requests over 200k tokens work automatically for these models with no beta header required. The 1M token context window remains in beta for Claude Sonnet 4.5 and Sonnet 4.
-```
-
-### Cloudflare Workers Pricing change (2026-12-21) (2026-12-08 to 2026-12-21)
-- URL: https://developers.cloudflare.com/workers/platform/pricing/
-- Receipt: changes/cloudflare-workers-pricing-2026-12-21.html (Markdown: changes/cloudflare-workers-pricing-2026-12-21.md)
-- Summary: On 2026-12-21, Cloudflare Workers Pricing changed wording from "Vectorize is currently only available on the Workers paid plan." to "Vectorize is available on both the Workers Free and Workers Paid plans.".
-
-```diff
---- a
-+++ b
-@@ -244,5 +244,5 @@
- For more information and examples of Durable Objects billing , refer to Durable Objects Pricing .
- ## Vectorize
--Vectorize is currently only available on the Workers paid plan.
-+Vectorize is available on both the Workers Free and Workers Paid plans.
- Workers Free | Workers Paid
- Total queried vector dimensions | 30 million queried vector dimensions / month | First 50 million queried vector dimensions / month included + $0.01 per million
-```
-
-### Render Pricing change (2026-12-19) (2026-12-19 to 2026-12-19)
-- URL: https://render.com/pricing
-- Receipt: changes/render-pricing-2026-12-19-fc738e.html (Markdown: changes/render-pricing-2026-12-19-fc738e.md)
-- Summary: On 2026-12-19, Render Pricing added: "Start for free".
-
-```diff
---- a
-+++ b
-@@ -1,4 +1,7 @@
- Pricing | Render
- # Predictable pricing that scales with you.
-+## Start for free
-+Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
-+Deploy for free Deploy for free
- Hobby
- Pro
-```
-
-### Clerk Pricing change (2026-12-19) (2026-12-02 to 2026-12-19)
-- URL: https://clerk.com/pricing
-- Receipt: changes/clerk-pricing-2026-12-19.html (Markdown: changes/clerk-pricing-2026-12-19.md)
-- Summary: On 2026-12-19, Clerk Pricing changed wording from "Advanced protections" to "Advanced and custom protections".
-
-```diff
---- a
-+++ b
-@@ -94,5 +94,5 @@
- -
- Protect
--Advanced protections
-+Advanced and custom protections
- ### Enterprise
- Custom
-@@ -153,7 +153,8 @@
- -
- Custom Roles & Rolesets
--### Protect
-+### Protect Beta
- Fraud and abuse protection, built into every sign-up and sign-in.
- Start now
-+*While this is in beta, we're not charging for usage.
- Included
- Free in all plans
-@@ -166,4 +167,6 @@
- -
- Advanced protections Rate limits, network-type blocks, country restrictions, and more
-+-
-+Custom protections App-specific conditions and actions
- 0
- $0 /mo
-@@ -386,4 +389,7 @@
- Advanced protections
- Stronger protections for applications under frequent attack, such as rate limits, network-type blocks, country restrictions, and more.
-+Not included | Not included | Included
-+Custom protections
-+App-specific conditions and actions.
- Not included | Not included | Included
- Session management features
-```
-
-### Together AI Pricing change (2026-12-19) (2026-12-16 to 2026-12-19)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-19.html (Markdown: changes/together-pricing-2026-12-19.md)
-- Summary: On 2026-12-19, Together AI Pricing changed wording from "Qwen3.8 Flash" to "No matching models".
-
-```diff
---- a
-+++ b
-@@ -55,7 +55,4 @@
- (cached)
- $0.96
--Qwen3.8 Flash
--$0.15
--$0.47
- Muse Spark Open 816B A42B
- $1.25
-@@ -63,9 +60,4 @@
- (cached)
- $4.25
--Beam 1.0 501B A23B
--$0.40
--$0.04
--(cached)
--$1.20
- MiniMax M3.1 Flash
- $0.15
-@@ -78,9 +70,4 @@
- (cached)
- $1.20
--Qwen4 Max
--$1.50
--$0.075
--(cached)
--$4.50
- Tencent Hy4
- $0.83
-@@ -113,12 +100,4 @@
- (cached)
- $0.60
--Qwen3.7-Max
--$2.50
--$0.50
--(cached)
--$7.50
--Qwen3.7-Plus
--$0.32
--$1.28
- GLM-5.2
- $1.40
-@@ -147,7 +126,4 @@
- (cached)
- $1.20
--Qwen3.6-Plus
--$0.50
--$3.00
- Price per 1M tokens
- Model
-@@ -169,7 +145,4 @@
- (cached)
- $0.96
--Qwen3.8 Flash
--$0.15
--$0.47
- Muse Spark Open 816B A42B
- $1.25
-@@ -187,9 +160,4 @@
- (cached)
- $1.20
--Qwen4 Max
--$1.50
--$0.075
--(cached)
--$4.50
- Tencent Hy4
- $0.83
-@@ -217,7 +185,4 @@
- (cached)
- $3.00
--Qwen3.7-Plus
--$0.32
--$1.28
- Ternary Bonsai 27B
- Free
-@@ -241,7 +206,4 @@
- (cached)
- $1.20
 ```
 
 

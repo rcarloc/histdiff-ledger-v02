@@ -4,7 +4,35 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-22T07:07:48+00:00</updated>
+  <updated>2026-12-22T19:47:31+00:00</updated>
+  <entry>
+    <title>Mistral AI Pricing change (2026-12-22)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-22.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-22.html</id>
+    <updated>2026-12-22T19:47:31+00:00</updated>
+    <summary>On 2026-12-22, Mistral AI Pricing changed wording from &quot;Private deployments powered by custom models, UI, and tools.&quot; to &quot;Mistral 5 Flash and Nano, our newest models.&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-22)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22-53ed61.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22-53ed61.html</id>
+    <updated>2026-12-22T19:47:31+00:00</updated>
+    <summary>On 2026-12-22, Anthropic Release Notes added: &quot;December 22, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing change (2026-12-22)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-22.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-22.html</id>
+    <updated>2026-12-22T19:47:31+00:00</updated>
+    <summary>On 2026-12-22, Linear Pricing updated 4 lines of page text.</summary>
+  </entry>
+  <entry>
+    <title>Cloudflare Workers Limits change (2026-12-22)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html</id>
+    <updated>2026-12-22T19:47:31+00:00</updated>
+    <summary>On 2026-12-22, Cloudflare Workers Limits changed wording from &quot;Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for &quot; to &quot;Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for &quot;.</summary>
+  </entry>
   <entry>
     <title>Anthropic Release Notes change (2026-12-22)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22.html"/>
@@ -116,33 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-19.html</id>
     <updated>2026-12-19T05:47:44+00:00</updated>
     <summary>On 2026-12-19, Anthropic Release Notes added: &quot;We&#x27;ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Cla&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Render Pricing changed wording from &quot;Start for free&quot; to &quot;Up to 32 CPUs and 128 GB of RAM per sandbox&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Fly.io Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Fly.io Pricing changed wording from &quot;$0.12/GB in Africa and India | Inbound data is free&quot; to &quot;$0.12/GB in Africa and India | Inbound data is free. Pulling images from the Fly.io regist&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Limits change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Vercel Limits added: &quot;Project trusted sources updates per minute. | api-projects-trusted-sources-patch | 100 | 60 | owner&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Vercel Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Vercel Pricing changed wording from &quot;All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST&quot; to &quot;Holiday Bundle&quot;.</summary>
   </entry>
 </feed>

@@ -1,5 +1,97 @@
 [
   {
+    "slug": "mistral-pricing",
+    "name": "Mistral AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://mistral.ai/pricing",
+    "file": "changes/mistral-pricing-2026-12-22.html",
+    "summary": "On 2026-12-22, Mistral AI Pricing changed wording from \"Private deployments powered by custom models, UI, and tools.\" to \"Mistral 5 Flash and Nano, our newest models.\".",
+    "timestamp_a": "2026-12-14T04:06:30+00:00",
+    "timestamp_b": "2026-12-22T19:47:31+00:00",
+    "sha256_a": "660b7f09dbe53fb1a84b017f48dc186c567d4732478e44e6ae081ba8b3a0d31a",
+    "sha256_b": "fbe3ca9a3afb4d58be5421d63d90079e9402d0a3603b8210a2df0a7f52bc13e9",
+    "wayback_a": {
+      "timestamp": "20261214040653",
+      "archive_url": "https://web.archive.org/web/20261214040653id_/https://mistral.ai/pricing/",
+      "cdx_digest": "4CH2R5G6XN6AQTTFB4SQPOA4JEXJ3HYM"
+    },
+    "wayback_b": {
+      "timestamp": "20261222194819",
+      "archive_url": "https://web.archive.org/web/20261222194819id_/https://mistral.ai/pricing/",
+      "cdx_digest": "ESXRL6VYOGDCHJKLF4FISGZVMYOHQBBY"
+    },
+    "word_count_b": 1195,
+    "change_ratio": 0.2227,
+    "unified_diff": "--- a\n+++ b\n@@ -29,4 +29,6 @@\n Subject to fair usage limits and Mistral's Terms of Service .\n -\n+Mistral 5 Flash and Nano, our newest models.\n+-\n More access and usage.\n -\n@@ -43,4 +45,19 @@\n Chat and email support.\n Get Pro\n+Max\n+For heavy, all-day use of Vibe.\n+$74.99\n+/mo\n+Excluding taxes\n+Including taxes\n+-\n+Mistral 5 Flash and Nano, our newest models.\n+-\n+Everything in Pro.\n+-\n+Faster responses and priority access at peak times.\n+-\n+5x Pro's usage in Vibe, in the CLI, IDE, or on web.\n+Upgrade to Max\n Team\n Secure, collaborative workspace for teams building with AI.\n@@ -51,4 +68,6 @@\n Subject to fair usage limits and Mistral's Terms of Service .\n -\n+Mistral 5 Flash and Nano, our newest models.\n+-\n Even higher limits.\n -\n@@ -64,19 +83,4 @@\n Users\n Get Team\n-Enterprise\n-Private deployments powered by custom models, UI, and tools.\n--\n-Custom models.\n--\n-Custom agents.\n--\n-Custom workflows.\n--\n-Audit logs.\n--\n-SAML SSO.\n--\n-White label.\n-Contact Sales\n ## API Pricing\n Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.\n@@ -86,8 +90,8 @@\n Pro\n Get Pro\n+Max\n+Upgrade to Max\n Team\n Get Team\n-Enterprise\n-Contact Sales\n Interfaces.\n Vibe on web\n@@ -103,4 +107,5 @@\n Up to 6x free\n Up to 6x free\n+Up to 6x free\n Voice mode\n Record or upload audio, get transcriptions, ask questions, or generate summaries.\n@@ -110,7 +115,9 @@\n Up to 5x free\n Up to 5x free\n+Up to 5x free\n Libraries and document upload\n Organize and include information for your chats. Supported file formats: PDF, images, CSV, all text files (.json...), Office Suite (ppt, xls, docx).\n Limited\n+Up to 15GB\n Up to 15GB\n Up to 30GB / user\n@@ -118,4 +125,6 @@\n Schedule prompts, agents, or workflows to run automatically at set times.\n Up to 5\n+Unlimited\n+Subject to fair usage limits and Mistral's Terms of Service.\n Unlimited\n Subject to fair usage limits and Mistral's Terms of Service.\n@@ -139,6 +148,8 @@\n 100\n 100\n+100\n Image generation\n Generate and edit high-quality AI images, turning ideas into visuals with just a few words.\n+Up to 40x free\n Up to 40x free\n Up to 40x free\n@@ -178,5 +189,5 @@\n Opt-out available\n Opt-out available\n-Opt-out\n+Opt-out available\n Customer service.\n Help center"
+  },
+  {
+    "slug": "anthropic-release-notes",
+    "name": "Anthropic Release Notes",
+    "category": "AI Docs",
+    "url": "https://docs.anthropic.com/en/release-notes/overview",
+    "file": "changes/anthropic-release-notes-2026-12-22-53ed61.html",
+    "summary": "On 2026-12-22, Anthropic Release Notes added: \"December 22, 2026\".",
+    "timestamp_a": "2026-12-22T07:07:48+00:00",
+    "timestamp_b": "2026-12-22T19:47:31+00:00",
+    "sha256_a": "9374c11d50127f5b3ef51d4952e08bc27bfe159973b1ce88934e7297e6dcdc2c",
+    "sha256_b": "53ed614d0d3098ef53d4b17e20cdd396ec024b92ab1f51eac38b4aa7a370cba3",
+    "wayback_a": {
+      "timestamp": "20250916025827",
+      "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+      "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+    },
+    "wayback_b": null,
+    "word_count_b": 20962,
+    "change_ratio": 0.0046,
+    "unified_diff": "--- a\n+++ b\n@@ -6,4 +6,7 @@\n For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .\n For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.\n+### December 22, 2026\n+- The Claude Tag API can now manage a Claude Tag Bundle's service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle's credentials and Manage a Claude Tag Bundle's domains .\n+- We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .\n ### December 21, 2026\n - We've launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Opus 5.6 and Prompting Claude Opus 5.6 ."
+  },
+  {
+    "slug": "linear-pricing",
+    "name": "Linear Pricing",
+    "category": "SaaS Pricing",
+    "url": "https://linear.app/pricing",
+    "file": "changes/linear-pricing-2026-12-22.html",
+    "summary": "On 2026-12-22, Linear Pricing updated 4 lines of page text.",
+    "timestamp_a": "2026-12-18T17:58:03+00:00",
+    "timestamp_b": "2026-12-22T19:47:31+00:00",
+    "sha256_a": "ce3c11019a8539be9c9f8ae2f9776a7a40f2887e302bad63746f6b00d2928409",
+    "sha256_b": "2c644f9fa6a1224a94b2b6e0c8f5d2b108acbb342aa4cec8020dcf9b5720f9f0",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261222194748",
+      "archive_url": "https://web.archive.org/web/20261222194748id_/https://linear.app/pricing",
+      "cdx_digest": "DIZCIHQVVLLXBI6HNDZULZ2MMD57I4JZ"
+    },
+    "word_count_b": 668,
+    "change_ratio": 0.0106,
+    "unified_diff": "--- a\n+++ b\n@@ -169,6 +169,6 @@\n Not included\n Not included\n-Included\n-Included\n+Usage-based\n+Usage-based\n Reviews\n Review queue"
+  },
+  {
+    "slug": "cloudflare-workers-limits",
+    "name": "Cloudflare Workers Limits",
+    "category": "Dev Docs",
+    "url": "https://developers.cloudflare.com/workers/platform/limits/",
+    "file": "changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html",
+    "summary": "On 2026-12-22, Cloudflare Workers Limits changed wording from \"Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for \" to \"Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for \".",
+    "timestamp_a": "2026-12-22T07:07:48+00:00",
+    "timestamp_b": "2026-12-22T19:47:31+00:00",
+    "sha256_a": "d2b5e9bcadaf817eabf4b2ab0ffedf94440db50f4f8e929ec314492218dc0ef2",
+    "sha256_b": "2a6b8c8fe1d7886ada4f427d9c033276e26cc877295a7c99f6059ae35bf583aa",
+    "wayback_a": {
+      "timestamp": "20261222070803",
+      "archive_url": "https://web.archive.org/web/20261222070803id_/https://developers.cloudflare.com/workers/platform/limits/",
+      "cdx_digest": "HC4C5TPXPUVPXARHJKODUZD5R64Z4FGJ"
+    },
+    "wayback_b": {
+      "timestamp": "20261222194737",
+      "archive_url": "https://web.archive.org/web/20261222194737id_/https://developers.cloudflare.com/workers/platform/limits/",
+      "cdx_digest": "DQMOF45V5QW2PPCHIM2IDJXRCQ7B4WXE"
+    },
+    "word_count_b": 3471,
+    "change_ratio": 0.0082,
+    "unified_diff": "--- a\n+++ b\n@@ -40,5 +40,5 @@\n Enterprise customers can adjust the maximum request body size up to 5 GB themselves from the zone's Network page ( Maximum Upload Size ). For limits above 5 GB, contact your account team or Cloudflare Support .\n Cloudflare limits each HTTP request body sent to an external service by a Durable Object or through a Container outbound handler to 100 MiB by default . Increasing Maximum Upload Size for your domain does not increase this limit. Refer to the product limits for upload guidance and how to request an increase.\n-Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise.\n+Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for Free, Pro, and Business plans, and 5 GB for Enterprise. On Enterprise, requests that use Origin Range Requests have a default limit of 200 GB. To turn on Origin Range Requests for a fetch() request, set cf.originRangeRequests to \"on\" or use a Cache Rule.\n ## CPU time\n CPU time measures how long the CPU spends executing your Worker code. Waiting on network requests (such as fetch() calls, KV reads, or database queries) does not count toward CPU time."
+  },
+  {
     "slug": "anthropic-release-notes",
     "name": "Anthropic Release Notes",
     "category": "AI Docs",
