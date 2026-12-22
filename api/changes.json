@@ -1,7 +1,77 @@
 {
-  "generated_utc": "2026-12-21T21:25:16+00:00",
-  "count": 144,
+  "generated_utc": "2026-12-22T07:07:48+00:00",
+  "count": 147,
   "changes": [
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-22)",
+      "summary": "On 2026-12-22, Anthropic Release Notes changed wording from \"We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4\" to \"We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22.md",
+      "timestamp_a": "2026-12-21T21:25:16+00:00",
+      "timestamp_b": "2026-12-22T07:07:48+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20250916025827",
+        "archive_url": "https://web.archive.org/web/20250916025827id_/https://docs.anthropic.com/en/release-notes/overview",
+        "cdx_digest": "Z6Q3JTERMCIKC5WNMEEV37L7ZJPEWY43"
+      },
+      "word_count_b": 20843,
+      "change_ratio": 0.0152
+    },
+    {
+      "slug": "cloudflare-workers-limits",
+      "name": "Cloudflare Workers Limits",
+      "category": "Dev Docs",
+      "headline": "Cloudflare Workers Limits change (2026-12-22)",
+      "summary": "On 2026-12-22, Cloudflare Workers Limits changed wording from \"Increase the CPU time limit - On the Workers Paid plan, you can raise the limit from the d\" to \"Redeploy after a Workers Paid upgrade\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://developers.cloudflare.com/workers/platform/limits/",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22.md",
+      "timestamp_a": "2026-12-18T05:58:57+00:00",
+      "timestamp_b": "2026-12-22T07:07:48+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261222070803",
+        "archive_url": "https://web.archive.org/web/20261222070803id_/https://developers.cloudflare.com/workers/platform/limits/",
+        "cdx_digest": "HC4C5TPXPUVPXARHJKODUZD5R64Z4FGJ"
+      },
+      "word_count_b": 3437,
+      "change_ratio": 0.0288
+    },
+    {
+      "slug": "github-copilot-plans",
+      "name": "GitHub Copilot Plans",
+      "category": "AI Pricing",
+      "headline": "GitHub Copilot Plans change (2026-12-22)",
+      "summary": "On 2026-12-22, GitHub Copilot Plans changed wording from \"Claude Fable 5.1 3\" to \"Claude Opus 5.6 3\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-22.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/github-copilot-plans-2026-12-22.md",
+      "timestamp_a": "2026-12-19T05:47:44+00:00",
+      "timestamp_b": "2026-12-22T07:07:48+00:00",
+      "wayback_a": {
+        "timestamp": "20250724084651",
+        "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+        "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+      },
+      "wayback_b": {
+        "timestamp": "20250724084651",
+        "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+        "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+      },
+      "word_count_b": 2247,
+      "change_ratio": 0.0851
+    },
     {
       "slug": "together-pricing",
       "name": "Together AI Pricing",

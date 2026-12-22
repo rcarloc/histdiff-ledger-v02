@@ -4,6 +4,135 @@
 
 ## Fresh detected changes
 
+### Anthropic Release Notes change (2026-12-22) (2026-12-21 to 2026-12-22)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-22.html (Markdown: changes/anthropic-release-notes-2026-12-22.md)
+- Summary: On 2026-12-22, Anthropic Release Notes changed wording from "We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4" to "We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4".
+
+```diff
+--- a
++++ b
+@@ -72,5 +72,5 @@
+ ### November 30, 2026
+ - The Claude Enterprise Analytics API now reports daily usage of the new projects experience, in beta for Claude Enterprise organizations, at GET /v1/organizations/analytics/projects . The classic project usage endpoint reports classic projects only. See How metrics are defined .
+-- We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .
++- We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. To check which dates apply on other platforms, see Model deprecations .
+ - The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_ , and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects' IDs. See The new projects experience .
+ - We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Availability of fast mode .
+@@ -87,5 +87,5 @@
+ - The List User Activity Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. endpoint will change in the same way when you filter by project_id . message_count and distinct_conversation_count can be higher, last_activity_date can be later, and more users can appear. Without the filter, some of these messages count in chat_cowork_unified_metrics.sessions.message_count . So the chat message_count for a user can be higher with the filter than without it.
+ - The project fix will apply to data for November 20, 2026 (UTC), and later, so counts that you already pulled for those days can change. It does not recount earlier days.
+-- We announced the deprecation of the Claude Opus 4.5 model ( claude-opus-4-5-20251101 and claude-opus-4-5 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. See Migrating from Claude Opus 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .
++- We announced the deprecation of the Claude Opus 4.5 model ( claude-opus-4-5-20251101 and claude-opus-4-5 ), with retirement on the Claude API scheduled for January 22, 2027. We recommend migrating to Claude Opus 5.5. To check which dates apply on other platforms, see Model deprecations .
+ - We've launched Enterprise Frontier Safeguards (EFS) in beta on Claude Platform, Claude Platform on AWS, and Claude Models on Google Cloud (Anthropic managed). EFS is Zero Data Retention (ZDR) for eligible organizations that use Claude's most capable models . Anthropic doesn't retain your prompts and responses. Encrypted copies of them, called Sealed Safety Data, go to a bucket in your own cloud account. A workspace on Anthropic-managed storage isn't on EFS, because Anthropic stores that workspace's Sealed Safety Data. To get access, see Setup guide .
+ - We've added two event types to organization webhooks , which are in beta. We send external_storage.failed when a bucket that you use as customer-owned storage fails our daily check, and external_storage.recovered when it passes again.
+@@ -192,5 +192,5 @@
+ ### September 28, 2026
+ - We've launched Claude Sonnet 5.5 ( claude-sonnet-5-5 ). It's available on the Claude API, Claude in Amazon Bedrock , Claude Platform on AWS , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . For its context window, output limits, and prices, see the Claude Sonnet 5.5 model page .
+-- Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {"type": "between_tools"} instead of "disabled" , at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Google Cloud, the earlier computer_20251124 computer use tool isn't accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See What's new in Claude Sonnet 5.5 for each change and the Claude Sonnet 5.5 migration guide for before-and-after requests. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5 .
++- Code written for Claude Sonnet 5 can break on Claude Sonnet 5.5 in five ways. To turn off up-front thinking, send thinking: {"type": "between_tools"} instead of "disabled" , at high effort or below. Forced tool use ( tool_choice types any and tool ) returns a 400 error. Thinking blocks are tied to the model and the conversation. On the Claude API and Claude Models on Google Cloud (Google managed), the earlier computer_20251124 computer use tool isn't accepted. The advisor tool rejects Claude Opus 4.8, Claude Opus 4.7, and Claude Sonnet 5 as advisors. See Claude Sonnet 5.5 for specifications. For model-specific prompting patterns, see Prompting Claude Sonnet 5.5 .
+ - Thinking blocks that Claude Sonnet 5.5 produces work only in the account that produced them, or in an account linked to it. When another account sends one of these blocks, the API drops the block before the model sees it, and the request succeeds. Blocks from earlier models aren't affected. See Thinking blocks stay with the account that produced them .
+ - The Compliance API Activity Feed now records a system_actor on memory activities from Anthropic's bulk migration off the legacy memory experience . The actor's service is memory-migration . These memory activities used to have a user_actor for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
+@@ -202,6 +202,6 @@
+ - Cache diagnostics is out of beta on the Claude API and no longer requires the cache-diagnosis-2026-04-07 beta header. Include the diagnostics object on a Messages request to opt in; requests that still send the header work as before. Responses from POST /v1/messages now always include the diagnostics field, which is null when the request did not include the diagnostics object.
+ ### September 22, 2026
+-- We've launched Claude Opus 5.5 ( claude-opus-5-5 ), a model for long-running agentic coding and knowledge work. It has a 1M token context window by default, 128k max output tokens, and always-on adaptive thinking , at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock , Claude Platform on AWS , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See What's new in Claude Opus 5.5 for capabilities, API changes, and migration guidance.
+-- On Claude Opus 5.5, thinking can't be disabled: thinking: {"type": "disabled"} and thinking: {"type": "enabled", ...} return a 400 error. Omit the thinking field and control thinking depth with the effort parameter . tool_choice types any and tool also return a 400 error, as on Claude Fable 5.1; use auto with strict tool use . On the Claude API and Google Cloud, computer use on this model requires the computer_toolset_20260801 toolset and the earlier computer_20251124 tool returns a 400 error; on Amazon Bedrock, computer_20251124 keeps working. See the Claude Opus 5.5 migration guide .
++- We've launched Claude Opus 5.5 ( claude-opus-5-5 ), a model for long-running agentic coding and knowledge work. It has a 1M token context window , 128k max output tokens, and always-on adaptive thinking , at $4 / $20 USD per MTok (Claude Opus 5 is $5 / $25 USD). Claude Opus 5.5 is available on the Claude API, Claude in Amazon Bedrock , Claude Platform on AWS , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . See Claude Opus 5.5 for specifications.
++- On Claude Opus 5.5, thinking can't be disabled: thinking: {"type": "disabled"} and thinking: {"type": "enabled", ...} return a 400 error. Omit the thinking field and control thinking depth with the effort parameter . tool_choice types any and tool also return a 400 error, as on Claude Fable 5.1; use auto with strict tool use . On the Claude API and Claude Models on Google Cloud (Google managed), computer use on this model requires the computer_toolset_20260801 toolset. The earlier computer_20251124 tool returns a 400 error there. On Amazon Bedrock, computer_20251124 keeps working.
+ - Fast mode (research preview) is available for Claude Opus 5.5 on the Claude API.
+ - Tools can now be defined inside a mid-conversation system message , in beta on the Claude API with the inline-tools-2026-09-15 beta header. A tool_addition block can carry the tool's full definition ( tool: {"type": "tool_definition", "definition": {...}} ), so you can add a tool, change its schema, or move a server tool to a newer version without editing tools or invalidating the prompt cache. The same header covers adding and removing tools by reference. With the MCP connector's mcp-client-2026-09-15 beta header as well, the definition can be an MCP toolset, and a response records each server's fetched tool list in an mcp_tool_listing block, which pins that list when you send it back.
+```
+
+### Cloudflare Workers Limits change (2026-12-22) (2026-12-18 to 2026-12-22)
+- URL: https://developers.cloudflare.com/workers/platform/limits/
+- Receipt: changes/cloudflare-workers-limits-2026-12-22.html (Markdown: changes/cloudflare-workers-limits-2026-12-22.md)
+- Summary: On 2026-12-22, Cloudflare Workers Limits changed wording from "Increase the CPU time limit - On the Workers Paid plan, you can raise the limit from the d" to "Redeploy after a Workers Paid upgrade".
+
+```diff
+--- a
++++ b
+@@ -49,12 +49,15 @@
+ Most Workers consume very little CPU time. The average Worker uses approximately 2.2 ms per request. Heavier workloads that handle authentication, server-side rendering, or parse large payloads typically use 10-20 ms.
+ Each isolate has some built-in flexibility to allow for cases where your Worker infrequently runs over the configured limit. If your Worker starts hitting the limit consistently, its execution will be terminated according to the limit configured.
++Redeploy after a Workers Paid upgrade
++Cloudflare sets the default CPU time limit on each Worker version at upload time, based on your account plan at that moment. Versions deployed before you upgrade from Workers Free to Workers Paid do not automatically receive the Workers Paid default for their invocation type. Deploy a new version to apply the Workers Paid default. You do not need to change your code or configuration.
+ Error: exceeded CPU time limit
+ When a Worker exceeds its CPU time limit, Cloudflare returns Error 1102 to the client with the message Worker exceeded resource limits . In the dashboard, this appears as Exceeded CPU limit in the Errors by outcome panel on the Metrics tab. In analytics and Logpush, the invocation outcome is exceededCpu .
+ To resolve a CPU time limit error:
+-- Increase the CPU time limit - On the Workers Paid plan, you can raise the limit from the default 30 seconds up to 5 minutes (300,000 ms). Set this in your Wrangler configuration or in the dashboard.
++- Redeploy after a Workers Paid upgrade - If the serving Worker version predates your upgrade, deploy a new version (for example, run npx wrangler deploy ) and retest before investigating billing or optimizing code. You do not need to change your code or configuration.
++- Increase the CPU time limit - On Workers Paid, you can raise the CPU time limit for HTTP requests and Cron Triggers with intervals under one hour.
+ - Optimize your code - Use CPU profiling with DevTools to identify CPU-intensive sections of your code.
+ - Offload work - Move expensive computation to Durable Objects or process data in smaller chunks across multiple requests.
+ Increasing the CPU time limit
+-On the Workers Paid plan, you can increase the maximum CPU time from the default 30 seconds to 5 minutes (300,000 ms).
++On Workers Paid, HTTP requests and Cron Triggers with intervals under one hour default to 30 seconds of CPU time. You can raise this limit to 5 minutes (300,000 ms). Cron Triggers with intervals of one hour or more have a separate 15-minute CPU time limit.
+ { // ...rest of your configuration... "limits" : { "cpu_ms" : 300000 , // default is 30000 (30 seconds) }, // ...rest of your configuration... }
+ [ limits ] cpu_ms = 300_000
+```
+
+### GitHub Copilot Plans change (2026-12-22) (2026-12-19 to 2026-12-22)
+- URL: https://docs.github.com/en/copilot/get-started/plans-for-github-copilot
+- Receipt: changes/github-copilot-plans-2026-12-22.html (Markdown: changes/github-copilot-plans-2026-12-22.md)
+- Summary: On 2026-12-22, GitHub Copilot Plans changed wording from "Claude Fable 5.1 3" to "Claude Opus 5.6 3".
+
+```diff
+--- a
++++ b
+@@ -79,9 +79,11 @@
+ Claude Opus 4.8
+ Claude Opus 5.5
+-Claude Fable 5.1 3
+-Claude Fable 5.2 3
++Claude Opus 5.6 3
++Claude Fable 5.1 4
++Claude Fable 5.2 4
+ Claude Sonnet 4.6
+ Claude Sonnet 5
+ Claude Sonnet 5.5
++Claude Sonnet 5.6
+ Gemini 4 Carbon
+ Gemini 4 Hydrogen
+@@ -89,5 +91,5 @@
+ Gemini 4 Neon
+ GPT-5.3-Codex
+-GPT-5.4 nano 4
++GPT-5.4 nano 5
+ GPT-5.6 Luna
+ GPT-5.6 Sol
+@@ -167,9 +169,11 @@
+ Claude Opus 4.8
+ Claude Opus 5.5
+-Claude Fable 5.1 3
+-Claude Fable 5.2 3
++Claude Opus 5.6 3
++Claude Fable 5.1 4
++Claude Fable 5.2 4
+ Claude Sonnet 4.6
+ Claude Sonnet 5
+ Claude Sonnet 5.5
++Claude Sonnet 5.6
+ Gemini 4 Carbon
+ Gemini 4 Hydrogen
+@@ -177,5 +181,5 @@
+ Gemini 4 Neon
+ GPT-5.3-Codex
+-GPT-5.4 nano 4
++GPT-5.4 nano 5
+ GPT-5.6 Luna
+ GPT-5.6 Sol
+@@ -225,5 +229,7 @@
+ Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans. ↩
+ -
+-When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1 and Claude Fable 5.2, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4
++When Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Opus 5.6 with ZDR agree to use it only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable this model, see Configuring access to AI models in GitHub Copilot . ↩ ↩2
++-
++When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4
+ -
+ GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2
+```
+
 ### Together AI Pricing change (2026-12-21) (2026-12-19 to 2026-12-21)
 - URL: https://www.together.ai/pricing
 - Receipt: changes/together-pricing-2026-12-21.html (Markdown: changes/together-pricing-2026-12-21.md)
@@ -477,127 +606,6 @@
 @@ -241,7 +206,4 @@
  (cached)
  $1.20
-```
-
-### Anthropic Release Notes change (2026-12-19) (2026-12-18 to 2026-12-19)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-19.html (Markdown: changes/anthropic-release-notes-2026-12-19.md)
-- Summary: On 2026-12-19, Anthropic Release Notes added: "We've launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Cla".
-
-```diff
---- a
-+++ b
-@@ -7,5 +7,7 @@
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
- ### December 18, 2026
-+- We've launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools .
- - The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors .
-+- Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version .
- ### December 17, 2026
- - Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it's available .
-```
-
-### Render Pricing change (2026-12-19) (2026-12-11 to 2026-12-19)
-- URL: https://render.com/pricing
-- Receipt: changes/render-pricing-2026-12-19.html (Markdown: changes/render-pricing-2026-12-19.md)
-- Summary: On 2026-12-19, Render Pricing changed wording from "Start for free" to "Up to 32 CPUs and 128 GB of RAM per sandbox".
-
-```diff
---- a
-+++ b
-@@ -1,7 +1,4 @@
- Pricing | Render
- # Predictable pricing that scales with you.
--## Start for free
--Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
--Deploy for free Deploy for free
- Hobby
- Pro
-@@ -218,5 +215,5 @@
- Sandboxes
- Beta
--Scale up to 8 CPU and 16 GB of RAM
-+Up to 32 CPUs and 128 GB of RAM per sandbox
- -
- Isolated VMs for agents
-@@ -224,15 +221,18 @@
- Automatic suspend when idle
- -
--Billing for active CPU time + provisioned memory
-+Pay for active CPU and provisioned RAM
- -
- Snapshot storage for $0.08/GB per month
- -
--Default limit of 1,000 concurrent sandboxes on Pro, Scale workspaces
---
- Higher limits on request
-+-
-+Run up to 100 sandboxes at once per group on Hobby, 5,000 on Pro, or 10,000 on Scale
- 1 CPU | $0.12 / active CPU hour | 2 GB RAM | $0.038/hour for provisioned memory | 1c-2g
- 2 CPU | $0.12 / active CPU hour | 4 GB RAM | $0.076/hour for provisioned memory | 2c-4g
- 4 CPU | $0.12 / active CPU hour | 8 GB RAM | $0.152/hour for provisioned memory | 4c-8g
- 8 CPU | $0.12 / active CPU hour | 16 GB RAM | $0.304/hour for provisioned memory | 8c-16g
-+16 CPU | $0.12 / active CPU hour | 32 GB RAM | $0.608/hour for provisioned memory | 16c-32g
-+32 CPU | $0.12 / active CPU hour | 64 GB RAM | $1.216/hour for provisioned memory | 32c-64g
-+32 CPU | $0.12 / active CPU hour | 128 GB RAM | $2.432/hour for provisioned memory | 32c-128g
- Expand compute table Expand compute table
- Static Sites
-@@ -308,10 +308,10 @@
- $0.25 per GB
- Sandboxes
--Default concurrent sandboxes
-+Default concurrent sandboxes per group
- 100
--1,000
--Up to 5,000 on request
--1,000
--Up to 10,000 on request
-+5,000
-+Some new workspaces start at 1,000
-+10,000
-+Some new workspaces start at 1,000
- Custom
- Maximum session length
-@@ -550,5 +550,5 @@
- $0.25 per GB
- Sandboxes
--Default concurrent sandboxes
-+Default concurrent sandboxes per group
- 100
- Maximum session length
-```
-
-### Fly.io Pricing change (2026-12-19) (2026-12-16 to 2026-12-19)
-- URL: https://fly.io/docs/about/pricing/
-- Receipt: changes/fly-pricing-2026-12-19.html (Markdown: changes/fly-pricing-2026-12-19.md)
-- Summary: On 2026-12-19, Fly.io Pricing changed wording from "$0.12/GB in Africa and India | Inbound data is free" to "$0.12/GB in Africa and India | Inbound data is free. Pulling images from the Fly.io regist".
-
-```diff
---- a
-+++ b
-@@ -21,5 +21,5 @@
- Outbound data to the internet | $0.02/GB in North America and Europe
- $0.04/GB in Asia Pacific, Oceania, and South America
--$0.12/GB in Africa and India | Inbound data is free
-+$0.12/GB in Africa and India | Inbound data is free. Pulling images from the Fly.io registry is free
- Private network data between regions | $0.006/GB in North America and Europe
- $0.015/GB in Asia Pacific, Oceania, and South America
-@@ -28,5 +28,5 @@
- Support | $29/month Standard; $199/month Premium; Enterprise starts at $2,500/month | Optional. Community support is free
- Extensions such as Tigris and Upstash | Provider's list price | Pricing is set by the extension provider and charges appear on your Fly.io invoice
--App builders and registry image storage | No charge | Building images with Depot or Fly builders, and storing images in the Fly.io registry, are currently free. See App builders
-+App builders and the Fly.io registry | No charge | Building images with Depot or Fly builders, and storing, pushing and pulling images in the Fly.io registry from anywhere, are currently free. See App builders
- Your personal organization can use the Free plan , with $5 of usage every month. Other organizations use the Developer plan, or move to a Team plan.
- ## Plans
-@@ -130,6 +130,6 @@
- Volume Snapshot billing is pro-rated to the hour. Automatic daily snapshots with 5 days retention are enabled by default on new volumes. This can be adjusted or disabled . Usage is calculated based on the total stored size of the snapshots, not the provisioned volume size. You're only charged for the actual data stored - if you've written 1GB to a 10GB volume, you'll be charged for around 1GB of snapshot storage. Snapshots for each volume are stored incrementally, so you'll only be charged for data that has changed since the previously stored snapshot. You can check your snapshot usage in the Billing section of the dashboard , on your Upcoming Invoice and in the Cost Explorer.
- ## App builders
--Fly.io offers two builders for creating Docker images from your app's source code: Depot (the default) and Fly builders ( fly deploy --depot=false ). Both run on Linux x86_64. There's currently no charge for builders. You aren't charged for build time, resources, or cache, whether a build succeeds, fails, or is canceled. There's currently no charge for storing images in the Fly.io registry or for data transfer when Machines pull images from the registry. Images used by existing Machines are retained. Images that aren't used by any existing Machines may be deleted. To build an image without deploying your app, use fly deploy --build-only . To also push the image to the Fly.io registry, use fly deploy --build-only --push .
--We may start charging for builders or registry storage in the future. If we do, we'll give you advance notice before any charges apply.
-+Fly.io offers two builders for creating Docker images from your app's source code: Depot (the default) and Fly builders ( fly deploy --depot=false ). Both run on Linux x86_64. There's currently no charge for builders. You aren't charged for build time, resources, or cache, whether a build succeeds, fails, or is canceled. There's currently no charge for the Fly.io registry. You aren't charged for storing images or for any registry traffic, including pulls to your own computer or CI. Registry traffic doesn't count as outbound data transfer. Images used by existing Machines are retained. Images that aren't used by any existing Machines may be deleted. To check what's in an image without starting a Machine, see Inspecting an image's files . To build an image without deploying your app, use fly deploy --build-only . To also push the image to the Fly.io registry, use fly deploy --build-only --push .
-+We may start charging for builders or the registry in the future. If we do, we'll give you advance notice before any charges apply.
- ## Network prices
- ### Anycast IP addresses
 ```
 
 
