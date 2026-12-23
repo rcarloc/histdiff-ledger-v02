@@ -4,7 +4,42 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-23T06:41:13+00:00</updated>
+  <updated>2026-12-23T19:26:44+00:00</updated>
+  <entry>
+    <title>Cohere Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cohere-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T19:26:44+00:00</updated>
+    <summary>On 2026-12-23, Cohere Pricing changed wording from &quot;Cohere to acquire AISLE to advance cyber-resilient sovereign AI&quot; to &quot;Cohere and Aleph Alpha complete business combination, creating a global sovereign AI power&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T19:26:44+00:00</updated>
+    <summary>On 2026-12-23, Neon Pricing changed wording from &quot;Last updated on December 14, 2026&quot; to &quot;Last updated on December 23, 2026&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Render Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T19:26:44+00:00</updated>
+    <summary>On 2026-12-23, Render Pricing changed wording from &quot;Start for free&quot; to &quot;Up to 8 CPU and 32 GB of RAM per run&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Fly.io Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/fly-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T19:26:44+00:00</updated>
+    <summary>On 2026-12-23, Fly.io Pricing changed wording from &quot;Fly.io services are billed per organization, with Linked Organizations reporting resource &quot; to &quot;Fly.io services are billed per organization, with Linked Organizations reporting resource &quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T19:26:44+00:00</updated>
+    <summary>On 2026-12-23, Vercel Pricing changed wording from &quot;Monthly allowance&quot; to &quot;Included usage at list price&quot;.</summary>
+  </entry>
   <entry>
     <title>Anthropic Release Notes change (2026-12-23)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-23.html"/>
@@ -109,40 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/vercel-pricing-2026-12-21.html</id>
     <updated>2026-12-21T21:25:16+00:00</updated>
     <summary>On 2026-12-21, Vercel Pricing changed wording from &quot;Preview Deployment Suffix&quot; to &quot;Custom Domain Suffix&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Pricing change (2026-12-21)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-21.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-21.html</id>
-    <updated>2026-12-21T21:25:16+00:00</updated>
-    <summary>On 2026-12-21, Anthropic Pricing changed wording from &quot;Daily driver for agentic coding and enterprise work&quot; to &quot;Claude 3D Builds (beta)&quot;.</summary>
-  </entry>
-  <entry>
-    <title>OpenAI Deprecations change (2026-12-21)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-21.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/openai-deprecations-2026-12-21.html</id>
-    <updated>2026-12-21T06:33:15+00:00</updated>
-    <summary>On 2026-12-21, OpenAI Deprecations added: &quot;The listed text-to-speech replacement can&#x27;t run on /v1/audio/speech . If you choose this replacement, use the Realt&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-21)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-21.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-21.html</id>
-    <updated>2026-12-21T06:33:15+00:00</updated>
-    <summary>On 2026-12-21, Anthropic Release Notes changed wording from &quot;If your fast mode requests can fall back to Claude Opus 4.8, check that model&#x27;s fallback e&quot; to &quot;If your fast mode requests can fall back to Claude Opus 4.8, check that model&#x27;s fallback e&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Workers Pricing change (2026-12-21)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-21.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-pricing-2026-12-21.html</id>
-    <updated>2026-12-21T06:33:15+00:00</updated>
-    <summary>On 2026-12-21, Cloudflare Workers Pricing changed wording from &quot;Vectorize is currently only available on the Workers paid plan.&quot; to &quot;Vectorize is available on both the Workers Free and Workers Paid plans.&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Render Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19-fc738e.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19-fc738e.html</id>
-    <updated>2026-12-19T17:26:48+00:00</updated>
-    <summary>On 2026-12-19, Render Pricing added: &quot;Start for free&quot;.</summary>
   </entry>
 </feed>

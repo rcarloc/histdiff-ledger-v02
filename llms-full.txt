@@ -4,6 +4,114 @@
 
 ## Fresh detected changes
 
+### Cohere Pricing change (2026-12-23) (2026-12-17 to 2026-12-23)
+- URL: https://cohere.com/pricing
+- Receipt: changes/cohere-pricing-2026-12-23.html (Markdown: changes/cohere-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Cohere Pricing changed wording from "Cohere to acquire AISLE to advance cyber-resilient sovereign AI" to "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI power".
+
+```diff
+--- a
++++ b
+@@ -123,7 +123,7 @@
+ The latest news, launches, and insights
+ Read more
++Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse
+ Introducing North Code: The sovereign AI coding platform, built for enterprise control
+ Cohere Expands Its Sovereign AI Platform with AISLE and cubic
+-Cohere to acquire AISLE to advance cyber-resilient sovereign AI
+ Research
+ -
+```
+
+### Neon Pricing change (2026-12-23) (2026-12-15 to 2026-12-23)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-23.html (Markdown: changes/neon-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Neon Pricing changed wording from "Last updated on December 14, 2026" to "Last updated on December 23, 2026".
+
+```diff
+--- a
++++ b
+@@ -453,5 +453,5 @@
+ -
+ Multiple options
+-Last updated on December 14, 2026
++Last updated on December 23, 2026
+ ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.
+ -
+```
+
+### Render Pricing change (2026-12-23) (2026-12-19 to 2026-12-23)
+- URL: https://render.com/pricing
+- Receipt: changes/render-pricing-2026-12-23.html (Markdown: changes/render-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Render Pricing changed wording from "Start for free" to "Up to 8 CPU and 32 GB of RAM per run".
+
+```diff
+--- a
++++ b
+@@ -1,7 +1,4 @@
+ Pricing | Render
+ # Predictable pricing that scales with you.
+-## Start for free
+-Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.
+-Deploy for free Deploy for free
+ Hobby
+ Pro
+@@ -196,5 +193,5 @@
+ Expand compute table Expand compute table
+ Workflows
+-Scale up to 8 CPU and 32 GB of RAM
++Up to 8 CPU and 32 GB of RAM per run
+ -
+ Fully managed durable execution
+```
+
+### Fly.io Pricing change (2026-12-23) (2026-12-19 to 2026-12-23)
+- URL: https://fly.io/docs/about/pricing/
+- Receipt: changes/fly-pricing-2026-12-23.html (Markdown: changes/fly-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Fly.io Pricing changed wording from "Fly.io services are billed per organization, with Linked Organizations reporting resource " to "Fly.io services are billed per organization, with Linked Organizations reporting resource ".
+
+```diff
+--- a
++++ b
+@@ -72,5 +72,5 @@
+ Yes. Every new account starts on the Free plan . You get $1 of credit with no credit card, and $5 of usage every month once you add a card, for Machines, volumes, data transfer, Sprites and the $4 Managed Postgres Developer plan. The Free plan has limits, such as up to 3 Machines. The cheapest always-on app is a shared-cpu-1x Machine with 256MB of RAM in Ashburn ( iad ) or Secaucus ( ewr ). It costs $2.19 per 30 days of continuous runtime, plus any outbound data transfer ($0.02/GB in North America and Europe). Some resources and allowances are free on every plan. These include the first 10GB of volume snapshot storage each month, the first 10 single-hostname SSL certificates, inbound data transfer, shared IPv4 addresses, and IPv6 addresses. Organizations on plans discontinued in October 2024 keep the free allowances included with those plans. See Discontinued Plans .
+ ## How it works
+-Fly.io services are billed per organization, with Linked Organizations reporting resource usage to their parent Billing Organization. Plans get complicated, so we just charge based on usage. Pick and choose which pieces you need for your application; that's all you'll see on your invoice. Organizations are administrative entities on Fly.io that let you add members, share app development environments, and manage billing. Billing is based on the resources provisioned for your apps, pro-rated for the time they are provisioned. Organizations may be subject to automated scaling limits to prevent abuse or to help with capacity planning. Email the address in the error message if you run into such a limit and it's getting in your way. All organizations (except for Linked Organizations) require a credit card on file.
++Fly.io services are billed per organization, with Linked Organizations reporting resource usage to their parent Billing Organization. Plans get complicated, so we just charge based on usage. Pick and choose which pieces you need for your application; that's all you'll see on your invoice. Organizations are administrative entities on Fly.io that let you add members, share app development environments, and manage billing. Billing is based on the resources provisioned for your apps, pro-rated for the time they are provisioned. Organizations may be subject to automated scaling limits to prevent abuse or to help with capacity planning. Email the address in the error message if you run into such a limit and it's getting in your way. You don't need a credit card to start. A new account gets $1 of one-time credit that expires after 7 days. To keep going after that, and to get $5 of usage every month on the Free plan , add a credit card . Organizations on the Agent Plan run on prepaid credit and don't need a card, and Linked Organizations are billed to their Billing Organization.
+ ## Compute
+ We charge for started and stopped Machines differently. For more details about how costs are calculated, see Machine billing . To understand the difference between performance and shared CPU types in Machines, see CPU performance .
+```
+
+### Vercel Pricing change (2026-12-23) (2026-12-21 to 2026-12-23)
+- URL: https://vercel.com/pricing
+- Receipt: changes/vercel-pricing-2026-12-23.html (Markdown: changes/vercel-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Vercel Pricing changed wording from "Monthly allowance" to "Included usage at list price".
+
+```diff
+--- a
++++ b
+@@ -44,5 +44,5 @@
+ Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per month. No hosting subscription required.
+ Learn more
+-Monthly allowance
++Included usage at list price
+ $5/mo
+ Plus $20/mo
+@@ -50,5 +50,5 @@
+ GLM 5.3 $100 20×
+ -
+-DeepSeek V4.1 Flash 1214 $50 10×
++DeepSeek V4.1 Flash 1214 up to $100 20×
+ -
+ Kimi / Kimi 3.1 $25 5×
+@@ -58,4 +58,5 @@
+ Ergo 1.0 $25 5×
+ Monthly allowance is shared across all featured models.
++Token Pass bills DeepSeek off-peak during peak hours , worth $50 if all spent off-peak or $100 if all spent on-peak ($100/$200 on Plus).
+ Learn about Fluid Compute
+ ### No idle, no waste
+```
+
 ### Anthropic Release Notes change (2026-12-23) (2026-12-22 to 2026-12-23)
 - URL: https://docs.anthropic.com/en/release-notes/overview
 - Receipt: changes/anthropic-release-notes-2026-12-23.html (Markdown: changes/anthropic-release-notes-2026-12-23.md)
@@ -338,168 +446,6 @@
 +When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4
  -
  GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2
-```
-
-### Together AI Pricing change (2026-12-21) (2026-12-19 to 2026-12-21)
-- URL: https://www.together.ai/pricing
-- Receipt: changes/together-pricing-2026-12-21.html (Markdown: changes/together-pricing-2026-12-21.md)
-- Summary: On 2026-12-21, Together AI Pricing removed: "Limited offer".
-
-```diff
---- a
-+++ b
-@@ -318,8 +318,4 @@
- Contact Sales
- ## GPU Clusters
--Limited offer
--### Save 5% on H100 reservations
--Reserve for 31-90 days at $3.28 per GPU-hour (normally $3.45) for clusters starting by December 19.*
--Reserve now
- On-demand hourly rates and reserved capacity
- All prices are per GPU per hour.
-@@ -378,5 +374,4 @@
- Request Capacity
- Capacity is checked live and refreshes every minute.
--*Promotion valid for new 31-90 day H100 reservations starting 12/10-12/19/2026 (PT). The promo rate applies for the full reservation and cannot be combined with custom or contract pricing.
- ## Sandbox
- Code Sandbox
-```
-
-### OpenAI Models Docs change (2026-12-21) (2026-12-18 to 2026-12-21)
-- URL: https://platform.openai.com/docs/models
-- Receipt: changes/openai-models-2026-12-21.html (Markdown: changes/openai-models-2026-12-21.md)
-- Summary: On 2026-12-21, OpenAI Models Docs added: "GPT-6.2 Cyber".
-
-```diff
---- a
-+++ b
-@@ -88,4 +88,6 @@
- OpenAI Daybreak
- Advanced cyber models for defenders
-+GPT-6.2 Cyber
-+Investigate vulnerabilities in code and binaries, then verify fixes.
- GPT-6 Cyber
- Investigate a vulnerability, reproduce it in an authorized test environment, or verify a fix.
-```
-
-### Anthropic Release Notes change (2026-12-21) (2026-12-21 to 2026-12-21)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-21-f14533.html (Markdown: changes/anthropic-release-notes-2026-12-21-f14533.md)
-- Summary: On 2026-12-21, Anthropic Release Notes changed wording from "We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" to "December 21, 2026".
-
-```diff
---- a
-+++ b
-@@ -6,4 +6,16 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 21, 2026
-+- We've launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .
-+- Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement .
-+- Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation's system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. Before you switch, work through the Claude Opus 5.6 migration checklist .
-+- We've launched Claude Sonnet 5.6 ( claude-sonnet-5-6 ), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6 .
-+- On Claude Sonnet 5.6, thinking is always on and the default effort is medium . If you rely on Claude Sonnet 5.5's high default, test several levels and set one explicitly.
-+- Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation's system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist .
-+- On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed . It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models .
-+- Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn't available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API .
-+- On Claude Models on Google Cloud (Anthropic managed) , we've launched fast mode for Claude Opus 5.6. To get faster output at premium pricing , set speed: "fast" .
-+- On Claude Models on Google Cloud (Google managed) , we've launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: "fast" on a Messages API request. Google Cloud sets the prices .
-+- We've launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary, set thinking.display to "titles" on a streaming request with the thinking-display-titles-2026-12-01 beta header.
- ### December 18, 2026
- - We've launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools .
-@@ -62,5 +74,5 @@
- - We've retired the Claude Sonnet 4.5 model ( claude-sonnet-4-5-20250929 and claude-sonnet-4-5 ) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier . To check which dates apply on other platforms, see Model deprecations .
- - The Compliance API now covers the new projects experience, in beta for Claude Enterprise organizations. The project endpoints return these projects with is_coordinated set to true and IDs that start with chan_ , and the remote session endpoints return their sessions. A new project_ids[] filter on the remote session list returns the sessions of the projects that you name, and takes only these projects' IDs. See The new projects experience .
--- We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .
-+- We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Availability of fast mode .
- - In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics ). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired .
- - If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware.
-```
-
-### Vercel Limits change (2026-12-21) (2026-12-19 to 2026-12-21)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-21.html (Markdown: changes/vercel-limits-2026-12-21.md)
-- Summary: On 2026-12-21, Vercel Limits changed wording from "On this page" to "Ask AI about this page".
-
-```diff
---- a
-+++ b
-@@ -1,37 +1,6 @@
--## On this page
--- Request a limit increase
--- General limits
--- Pro trial limits
--- Routes created per deployment
--- Build time per deployment
--- Build container resources
--- Static file uploads
--- Build cache maximum size
--- Observability Plus
--- Logs
--- Environment variables
--- Domains
--- Files
--- Proxied request timeout
--- Web Analytics
--- Speed Insights
--- Cron Jobs
--- Vercel Workflows limits
--- Vercel Functions
--- Connecting a project to a Git repository
--- Reserved variables
--- Rate limits
--- Rate limit headers
--- Rate limit examples
--- Domain deletion
--- Team deletion
--- Username change
--- Builds per hour (Hobby)
--- Deployments per day (Hobby)
--- Deploy hook triggers
--- Dynamic quotas
--Copy page Copy page
-+Menu
-+Ask AI about this page
- # Limits
--Copy page Copy page
-+Copy for LLM View Markdown
- ## Request a limit increase
- You can raise many of the limits on this page. The process depends on your plan:
-@@ -146,4 +115,5 @@
- Builds per hour (Hobby)
- You are able to build 100 Deployments every 3600 seconds (1 hour). Should you hit the rate limit, you will need to wait another hour before you can build a deployment again. This corresponds to the api-deployments-free-per-hour limit in the table below.
-+Note
- Using Next.js or any similar framework to build your deployment is classed as
- a build. Each Vercel Function is also classed as a build. Hosting static files
-@@ -568,10 +538,3 @@
- Sandbox vCPU provisioning ramp for Pro plan (vCPUs per minute). | 150 | 5000 | 500 | owner
- Sandbox vCPU provisioning ramp for Enterprise plan (vCPUs per minute). | 150 | 5000 | 500 | owner
--Last updated December 10, 2026
--Previous
--Spend Management
--Next
--Fair Use Guidelines
--Was this helpful?
--supported.
--Send
-+Previous Spend Management Next Fair Use Guidelines
-```
-
-### Vercel Pricing change (2026-12-21) (2026-12-19 to 2026-12-21)
-- URL: https://vercel.com/pricing
-- Receipt: changes/vercel-pricing-2026-12-21.html (Markdown: changes/vercel-pricing-2026-12-21.md)
-- Summary: On 2026-12-21, Vercel Pricing changed wording from "Preview Deployment Suffix" to "Custom Domain Suffix".
-
-```diff
---- a
-+++ b
-@@ -421,5 +421,5 @@
- 1 project included
- Custom
--Preview Deployment Suffix
-+Custom Domain Suffix
- -
- $100 / month
 ```
 
 

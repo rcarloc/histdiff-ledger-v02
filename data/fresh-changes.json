@@ -1,5 +1,110 @@
 [
   {
+    "slug": "cohere-pricing",
+    "name": "Cohere Pricing",
+    "category": "AI Pricing",
+    "url": "https://cohere.com/pricing",
+    "file": "changes/cohere-pricing-2026-12-23.html",
+    "summary": "On 2026-12-23, Cohere Pricing changed wording from \"Cohere to acquire AISLE to advance cyber-resilient sovereign AI\" to \"Cohere and Aleph Alpha complete business combination, creating a global sovereign AI power\".",
+    "timestamp_a": "2026-12-17T18:12:06+00:00",
+    "timestamp_b": "2026-12-23T19:26:44+00:00",
+    "sha256_a": "6264b154f15a446fc5ca223b19ba7f18cadf73e98e1a93be087692e7d3188818",
+    "sha256_b": "03d74c3d127da4e4289b05f91a6b461c29f3c4fa27573aa2e96530f9366e4dc6",
+    "wayback_a": {
+      "timestamp": "20261216073313",
+      "archive_url": "https://web.archive.org/web/20261216073313id_/https://cohere.com/pricing",
+      "cdx_digest": "ZETBHSB3TRIVIR4JYOXASWBWADKW6MQN"
+    },
+    "wayback_b": null,
+    "word_count_b": 1508,
+    "change_ratio": 0.0063,
+    "unified_diff": "--- a\n+++ b\n@@ -123,7 +123,7 @@\n The latest news, launches, and insights\n Read more\n+Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse\n Introducing North Code: The sovereign AI coding platform, built for enterprise control\n Cohere Expands Its Sovereign AI Platform with AISLE and cubic\n-Cohere to acquire AISLE to advance cyber-resilient sovereign AI\n Research\n -"
+  },
+  {
+    "slug": "neon-pricing",
+    "name": "Neon Pricing",
+    "category": "Dev Pricing",
+    "url": "https://neon.tech/pricing",
+    "file": "changes/neon-pricing-2026-12-23.html",
+    "summary": "On 2026-12-23, Neon Pricing changed wording from \"Last updated on December 14, 2026\" to \"Last updated on December 23, 2026\".",
+    "timestamp_a": "2026-12-15T10:31:28+00:00",
+    "timestamp_b": "2026-12-23T19:26:44+00:00",
+    "sha256_a": "024edb8fa859b05f24f44cb3e457c46aada940f05d69400245079c68a3afee94",
+    "sha256_b": "6d4189ef51f9e78907742ffcf0111f295a9b309c23146b53479333da0a79f85d",
+    "wayback_a": {
+      "timestamp": "20250518053555",
+      "archive_url": "https://web.archive.org/web/20250518053555id_/https://neon.tech/pricing",
+      "cdx_digest": "KPOBMH2NTCBVECYLHW2PIHI6RBJ6VTNX"
+    },
+    "wayback_b": null,
+    "word_count_b": 6511,
+    "change_ratio": 0.0027,
+    "unified_diff": "--- a\n+++ b\n@@ -453,5 +453,5 @@\n -\n Multiple options\n-Last updated on December 14, 2026\n+Last updated on December 23, 2026\n ## Included in every Neon project, on every plan, by default. Lakebase Postgres and the backend around it, with high availability and compliance built in.\n -"
+  },
+  {
+    "slug": "render-pricing",
+    "name": "Render Pricing",
+    "category": "Dev Pricing",
+    "url": "https://render.com/pricing",
+    "file": "changes/render-pricing-2026-12-23.html",
+    "summary": "On 2026-12-23, Render Pricing changed wording from \"Start for free\" to \"Up to 8 CPU and 32 GB of RAM per run\".",
+    "timestamp_a": "2026-12-19T17:26:48+00:00",
+    "timestamp_b": "2026-12-23T19:26:44+00:00",
+    "sha256_a": "fc738ef295df0612b54f1a3cb9a71d561500c89bcd7961999056c57be10b7c3b",
+    "sha256_b": "e55ee192f3cfe38703f631979d35dea9ea837e34465649bd59580ea674772fde",
+    "wayback_a": {
+      "timestamp": "20261219172659",
+      "archive_url": "https://web.archive.org/web/20261219172659id_/https://render.com/pricing",
+      "cdx_digest": "QXNMGKDSUJ2XF63EDUOLFHPWFVSQT4K2"
+    },
+    "wayback_b": null,
+    "word_count_b": 3158,
+    "change_ratio": 0.0071,
+    "unified_diff": "--- a\n+++ b\n@@ -1,7 +1,4 @@\n Pricing | Render\n # Predictable pricing that scales with you.\n-## Start for free\n-Run a small full-stack app for free, with web services, Key Value, Postgres, and static site hosting.\n-Deploy for free Deploy for free\n Hobby\n Pro\n@@ -196,5 +193,5 @@\n Expand compute table Expand compute table\n Workflows\n-Scale up to 8 CPU and 32 GB of RAM\n+Up to 8 CPU and 32 GB of RAM per run\n -\n Fully managed durable execution"
+  },
+  {
+    "slug": "fly-pricing",
+    "name": "Fly.io Pricing",
+    "category": "Dev Pricing",
+    "url": "https://fly.io/docs/about/pricing/",
+    "file": "changes/fly-pricing-2026-12-23.html",
+    "summary": "On 2026-12-23, Fly.io Pricing changed wording from \"Fly.io services are billed per organization, with Linked Organizations reporting resource \" to \"Fly.io services are billed per organization, with Linked Organizations reporting resource \".",
+    "timestamp_a": "2026-12-19T05:47:44+00:00",
+    "timestamp_b": "2026-12-23T19:26:44+00:00",
+    "sha256_a": "acd6ad3d96ef1d47cee12b1884e517b2ccc60f7a4eca3235f1faebe4b2e4539d",
+    "sha256_b": "a393eaa5360cae8b99385896efc4f0f1c8ad48ab5a6a47a3858df1386b8a58e9",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 3839,
+    "change_ratio": 0.0109,
+    "unified_diff": "--- a\n+++ b\n@@ -72,5 +72,5 @@\n Yes. Every new account starts on the Free plan . You get $1 of credit with no credit card, and $5 of usage every month once you add a card, for Machines, volumes, data transfer, Sprites and the $4 Managed Postgres Developer plan. The Free plan has limits, such as up to 3 Machines. The cheapest always-on app is a shared-cpu-1x Machine with 256MB of RAM in Ashburn ( iad ) or Secaucus ( ewr ). It costs $2.19 per 30 days of continuous runtime, plus any outbound data transfer ($0.02/GB in North America and Europe). Some resources and allowances are free on every plan. These include the first 10GB of volume snapshot storage each month, the first 10 single-hostname SSL certificates, inbound data transfer, shared IPv4 addresses, and IPv6 addresses. Organizations on plans discontinued in October 2024 keep the free allowances included with those plans. See Discontinued Plans .\n ## How it works\n-Fly.io services are billed per organization, with Linked Organizations reporting resource usage to their parent Billing Organization. Plans get complicated, so we just charge based on usage. Pick and choose which pieces you need for your application; that's all you'll see on your invoice. Organizations are administrative entities on Fly.io that let you add members, share app development environments, and manage billing. Billing is based on the resources provisioned for your apps, pro-rated for the time they are provisioned. Organizations may be subject to automated scaling limits to prevent abuse or to help with capacity planning. Email the address in the error message if you run into such a limit and it's getting in your way. All organizations (except for Linked Organizations) require a credit card on file.\n+Fly.io services are billed per organization, with Linked Organizations reporting resource usage to their parent Billing Organization. Plans get complicated, so we just charge based on usage. Pick and choose which pieces you need for your application; that's all you'll see on your invoice. Organizations are administrative entities on Fly.io that let you add members, share app development environments, and manage billing. Billing is based on the resources provisioned for your apps, pro-rated for the time they are provisioned. Organizations may be subject to automated scaling limits to prevent abuse or to help with capacity planning. Email the address in the error message if you run into such a limit and it's getting in your way. You don't need a credit card to start. A new account gets $1 of one-time credit that expires after 7 days. To keep going after that, and to get $5 of usage every month on the Free plan , add a credit card . Organizations on the Agent Plan run on prepaid credit and don't need a card, and Linked Organizations are billed to their Billing Organization.\n ## Compute\n We charge for started and stopped Machines differently. For more details about how costs are calculated, see Machine billing . To understand the difference between performance and shared CPU types in Machines, see CPU performance ."
+  },
+  {
+    "slug": "vercel-pricing",
+    "name": "Vercel Pricing",
+    "category": "Dev Pricing",
+    "url": "https://vercel.com/pricing",
+    "file": "changes/vercel-pricing-2026-12-23.html",
+    "summary": "On 2026-12-23, Vercel Pricing changed wording from \"Monthly allowance\" to \"Included usage at list price\".",
+    "timestamp_a": "2026-12-21T21:25:16+00:00",
+    "timestamp_b": "2026-12-23T19:26:44+00:00",
+    "sha256_a": "50f762fb2191aff8756db09b6808819aae04712e0204fadd44dfe1b5537be10c",
+    "sha256_b": "87573bdb34c082719337bcfd47fbae6f726d3e13495a968ac3b28115606ea230",
+    "wayback_a": {
+      "timestamp": "20261221212532",
+      "archive_url": "https://web.archive.org/web/20261221212532id_/https://vercel.com/pricing",
+      "cdx_digest": "3RL4YX42SSGCCEVCBA7FUTP2SFCMLHPJ"
+    },
+    "wayback_b": {
+      "timestamp": "20261223192652",
+      "archive_url": "https://web.archive.org/web/20261223192652id_/https://vercel.com/pricing",
+      "cdx_digest": "6OK433FR3GYHN5W7IFF6MYP53XCV3GTS"
+    },
+    "word_count_b": 2461,
+    "change_ratio": 0.0078,
+    "unified_diff": "--- a\n+++ b\n@@ -44,5 +44,5 @@\n Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per month. No hosting subscription required.\n Learn more\n-Monthly allowance\n+Included usage at list price\n $5/mo\n Plus $20/mo\n@@ -50,5 +50,5 @@\n GLM 5.3 $100 20×\n -\n-DeepSeek V4.1 Flash 1214 $50 10×\n+DeepSeek V4.1 Flash 1214 up to $100 20×\n -\n Kimi / Kimi 3.1 $25 5×\n@@ -58,4 +58,5 @@\n Ergo 1.0 $25 5×\n Monthly allowance is shared across all featured models.\n+Token Pass bills DeepSeek off-peak during peak hours , worth $50 if all spent off-peak or $100 if all spent on-peak ($100/$200 on Plus).\n Learn about Fluid Compute\n ### No idle, no waste"
+  },
+  {
     "slug": "anthropic-release-notes",
     "name": "Anthropic Release Notes",
     "category": "AI Docs",
