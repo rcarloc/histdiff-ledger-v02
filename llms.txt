@@ -12,6 +12,9 @@
 
 ## Fresh detected changes
 
+- [Anthropic Release Notes change (2026-12-23)](changes/anthropic-release-notes-2026-12-23.html) ([md](changes/anthropic-release-notes-2026-12-23.md)) — 2026-12-22 to 2026-12-23. On 2026-12-23, Anthropic Release Notes changed wording from "On models later than Claude 5.5, a response with structured outputs or strict tool calls c" to "Claude Enterprise cost and usage reports can now have null in model , product , and contex".
+- [Linear Pricing change (2026-12-23)](changes/linear-pricing-2026-12-23.html) ([md](changes/linear-pricing-2026-12-23.md)) — 2026-12-22 to 2026-12-23. On 2026-12-23, Linear Pricing changed wording from "Review agent" to "Workbench Beta".
+- [Vercel Limits change (2026-12-23)](changes/vercel-limits-2026-12-23.html) ([md](changes/vercel-limits-2026-12-23.md)) — 2026-12-21 to 2026-12-23. On 2026-12-23, Vercel Limits changed wording from "Copy for LLM View Markdown" to "Copy for LLM View Markdown Ask AI about this page".
 - [Mistral AI Pricing change (2026-12-22)](changes/mistral-pricing-2026-12-22.html) ([md](changes/mistral-pricing-2026-12-22.md)) — 2026-12-14 to 2026-12-22. On 2026-12-22, Mistral AI Pricing changed wording from "Private deployments powered by custom models, UI, and tools." to "Mistral 5 Flash and Nano, our newest models.".
 - [Anthropic Release Notes change (2026-12-22)](changes/anthropic-release-notes-2026-12-22-53ed61.html) ([md](changes/anthropic-release-notes-2026-12-22-53ed61.md)) — 2026-12-22 to 2026-12-22. On 2026-12-22, Anthropic Release Notes added: "December 22, 2026".
 - [Linear Pricing change (2026-12-22)](changes/linear-pricing-2026-12-22.html) ([md](changes/linear-pricing-2026-12-22.md)) — 2026-12-18 to 2026-12-22. On 2026-12-22, Linear Pricing updated 4 lines of page text.
@@ -39,9 +42,6 @@
 - [GitHub Copilot Plans change (2026-12-19)](changes/github-copilot-plans-2026-12-19.html) ([md](changes/github-copilot-plans-2026-12-19.md)) — 2026-12-16 to 2026-12-19. On 2026-12-19, GitHub Copilot Plans changed wording from "MAI-Code-1.1-Flash" to "Gemini Helium".
 - [OpenAI Models Docs change (2026-12-18)](changes/openai-models-2026-12-18.html) ([md](changes/openai-models-2026-12-18.md)) — 2026-12-12 to 2026-12-18. On 2026-12-18, OpenAI Models Docs changed wording from "GPT-Live-1.1" to "GPT-Live-1.2".
 - [Anthropic Release Notes change (2026-12-18)](changes/anthropic-release-notes-2026-12-18-b0780b.html) ([md](changes/anthropic-release-notes-2026-12-18-b0780b.md)) — 2026-12-18 to 2026-12-18. On 2026-12-18, Anthropic Release Notes changed wording from "Fast mode (research preview) now supports Claude Opus 4.7. Set speed: "fast" with model: "" to "December 18, 2026".
-- [Linear Pricing change (2026-12-18)](changes/linear-pricing-2026-12-18.html) ([md](changes/linear-pricing-2026-12-18.md)) — 2026-12-10 to 2026-12-18. On 2026-12-18, Linear Pricing removed: "Reviews Full pricing details →".
-- [Anthropic Pricing change (2026-12-18)](changes/anthropic-pricing-2026-12-18-fddb82.html) ([md](changes/anthropic-pricing-2026-12-18-fddb82.md)) — 2026-12-18 to 2026-12-18. On 2026-12-18, Anthropic Pricing changed wording from "For teams of 20+ with security or compliance needs" to "For large businesses operating at scale".
-- [Turso Pricing change (2026-12-18)](changes/turso-pricing-2026-12-18.html) ([md](changes/turso-pricing-2026-12-18.md)) — 2026-12-10 to 2026-12-18. On 2026-12-18, Turso Pricing changed wording from "If you are on a paid plan, you will be billed on the first day of each month." to "billed yearly".
 
 ## Archived proof examples
 

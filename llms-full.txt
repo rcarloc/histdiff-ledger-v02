@@ -4,6 +4,71 @@
 
 ## Fresh detected changes
 
+### Anthropic Release Notes change (2026-12-23) (2026-12-22 to 2026-12-23)
+- URL: https://docs.anthropic.com/en/release-notes/overview
+- Receipt: changes/anthropic-release-notes-2026-12-23.html (Markdown: changes/anthropic-release-notes-2026-12-23.md)
+- Summary: On 2026-12-23, Anthropic Release Notes changed wording from "On models later than Claude 5.5, a response with structured outputs or strict tool calls c" to "Claude Enterprise cost and usage reports can now have null in model , product , and contex".
+
+```diff
+--- a
++++ b
+@@ -7,4 +7,6 @@
+ For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
+ ### December 22, 2026
++- Claude Enterprise cost and usage reports can now have null in model , product , and context_window . This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API . Update your integration to accept these values. See Working with the API .
++- These reports now show some costs during the month instead of after it closes. They aren't new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.
+ - The Claude Tag API can now manage a Claude Tag Bundle's service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle's credentials and Manage a Claude Tag Bundle's domains .
+ - We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
+@@ -16,5 +18,5 @@
+ - On Claude Sonnet 5.6, thinking is always on and the default effort is medium . If you rely on Claude Sonnet 5.5's high default, test several levels and set one explicitly.
+ - Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation's system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist .
+-- On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed . It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models .
++- In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed . It means that the output didn't match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords .
+ - Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn't available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API .
+ - On Claude Models on Google Cloud (Anthropic managed) , we've launched fast mode for Claude Opus 5.6. To get faster output at premium pricing , set speed: "fast" .
+```
+
+### Linear Pricing change (2026-12-23) (2026-12-22 to 2026-12-23)
+- URL: https://linear.app/pricing
+- Receipt: changes/linear-pricing-2026-12-23.html (Markdown: changes/linear-pricing-2026-12-23.md)
+- Summary: On 2026-12-23, Linear Pricing changed wording from "Review agent" to "Workbench Beta".
+
+```diff
+--- a
++++ b
+@@ -151,5 +151,5 @@
+ Included
+ Code
+-Workbench
++Workbench Beta
+ Included
+ Included
+@@ -182,5 +182,5 @@
+ Included
+ Included
+-Review agent
++Review agent Beta
+ Usage-based
+ Usage-based
+```
+
+### Vercel Limits change (2026-12-23) (2026-12-21 to 2026-12-23)
+- URL: https://vercel.com/docs/limits
+- Receipt: changes/vercel-limits-2026-12-23.html (Markdown: changes/vercel-limits-2026-12-23.md)
+- Summary: On 2026-12-23, Vercel Limits changed wording from "Copy for LLM View Markdown" to "Copy for LLM View Markdown Ask AI about this page".
+
+```diff
+--- a
++++ b
+@@ -2,5 +2,5 @@
+ Ask AI about this page
+ # Limits
+-Copy for LLM View Markdown
++Copy for LLM View Markdown Ask AI about this page
+ ## Request a limit increase
+ You can raise many of the limits on this page. The process depends on your plan:
+```
+
 ### Mistral AI Pricing change (2026-12-22) (2026-12-14 to 2026-12-22)
 - URL: https://mistral.ai/pricing
 - Receipt: changes/mistral-pricing-2026-12-22.html (Markdown: changes/mistral-pricing-2026-12-22.md)
@@ -435,154 +500,6 @@
 +Custom Domain Suffix
  -
  $100 / month
-```
-
-### Anthropic Pricing change (2026-12-21) (2026-12-18 to 2026-12-21)
-- URL: https://www.anthropic.com/pricing
-- Receipt: changes/anthropic-pricing-2026-12-21.html (Markdown: changes/anthropic-pricing-2026-12-21.md)
-- Summary: On 2026-12-21, Anthropic Pricing changed wording from "Daily driver for agentic coding and enterprise work" to "Claude 3D Builds (beta)".
-
-```diff
---- a
-+++ b
-@@ -113,4 +113,9 @@
- Claude Whiteboards
- Yes
-+Yes
-+Yes
-+Yes
-+Claude 3D Builds (beta)
-+No
- Yes
- Yes
-@@ -703,6 +708,6 @@
- Output
- $40/ MTok
--### Opus 5.5
--Daily driver for agentic coding and enterprise work
-+### Opus 5.6
-+Daily driver for complex coding and enterprise work
- Prompt caching
- Read
-@@ -714,6 +719,6 @@
- Output
- $20/ MTok
--### Sonnet 5.5
--High-performance model for coding and agents
-+### Sonnet 5.6
-+High-performance model for everyday coding and knowledge work
- Prompt caching
- Read
-@@ -778,4 +783,26 @@
- ## Legacy models
- Learn more (opens in new tab) Explore detailed pricing (opens in new tab)
-+### Opus 5.5
-+Prompt caching
-+Read
-+$0.20/ MTok
-+Write
-+$5/ MTok
-+Input
-+$4/ MTok
-+Output
-+$20/ MTok
-+### Sonnet 5.5
-+Prompt caching
-+Read
-+$0.10/ MTok
-+Write
-+$2.50/ MTok
-+Input
-+$2/ MTok
-+Output
-+$10/ MTok
-+Save 50% with batch processing. Learn more
-+Batch processing
- ### Fable 5.1
- Prompt caching
-@@ -798,6 +825,4 @@
- Output
- $5/ MTok
--Save 50% with batch processing. Learn more
--Batch processing
- ### Sonnet 5
- Prompt caching
-```
-
-### OpenAI Deprecations change (2026-12-21) (2026-12-17 to 2026-12-21)
-- URL: https://platform.openai.com/docs/deprecations
-- Receipt: changes/openai-deprecations-2026-12-21.html (Markdown: changes/openai-deprecations-2026-12-21.md)
-- Summary: On 2026-12-21, OpenAI Deprecations added: "The listed text-to-speech replacement can't run on /v1/audio/speech . If you choose this replacement, use the Realt".
-
-```diff
---- a
-+++ b
-@@ -13,4 +13,5 @@
- See feature and endpoint deprecations for other upcoming API shutdowns.
- ## Upcoming deprecations
-+The listed text-to-speech replacement can't run on /v1/audio/speech . If you choose this replacement, use the Realtime API . Check the voice, audio format, and data retention requirements. The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.
- Shutdown date | Affected model | Status | Recommended replacement | Notice date
- Jan 6, 2027 | tts-1 | Deprecated | gpt-realtime-2.1-mini | Oct 1, 2026
-@@ -58,4 +59,5 @@
- - In CI, retrieve each model by its exact ID or list models . Check shutdown_date for both your current model and its proposed replacement. If the field is missing, check Upcoming deprecations and Past deprecations . A value of null means OpenAI hasn't announced a shutdown date.
- ## Migration guidance
-+A model_not_found error alone doesn't confirm retirement. Check model availability . If the API confirms that the model has retired, stop retrying that ID.
- Check which parameters and tools the recommended replacement supports.
- - For gpt-6.2-sol , check the API and model parameters .
-@@ -63,4 +65,8 @@
- - In Codex, invoke the OpenAI Docs skill with $openai-docs and ask it to migrate your project to the recommended replacement.
- Before switching production traffic, use the same tasks to compare quality, latency, and cost per successful task, including usage from retries and corrections. If the old model has shut down, use saved outputs, timings, and usage as your baseline.
-+For jobs that send requests in parallel, test the replacement before resuming the queue.
-+- Choose a replacement model explicitly and check its pricing .
-+- Run one pending item with the credentials, organization, project, endpoint, and settings the updated job will use. If the job lacks access to that model, leave the remaining items queued.
-+- Wait for a complete, usable result. Keep the result and resume only the unfinished items.
- Look for model IDs in your eval assertions, including nested ones. If you replace a grader, check how often the new grader agrees with human labels . Use the same grader and rubric to score saved and new outputs.
- If you have no saved results or only scores from a different grader, compare the replacement model against your application's targets.
-```
-
-### Anthropic Release Notes change (2026-12-21) (2026-12-19 to 2026-12-21)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-21.html (Markdown: changes/anthropic-release-notes-2026-12-21.md)
-- Summary: On 2026-12-21, Anthropic Release Notes changed wording from "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e" to "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e".
-
-```diff
---- a
-+++ b
-@@ -64,5 +64,5 @@
- - We've removed fast mode for Claude Opus 4.8. Requests to claude-opus-4-8 with speed: "fast" now return an error. Claude Opus 4.8 itself remains available. To stay on it, remove speed from your requests to that model. To continue using fast mode, migrate to Claude Opus 5.5 and keep speed: "fast" . See Migrating to Claude Opus 5.5 from Claude Opus 4.8 and Availability of fast mode .
- - In Claude Managed Agents, update each agent that sets speed: "fast" on Claude Opus 4.8 (see Update semantics ). To stay on that model, send a model object that leaves out speed and repeats the settings that you want to keep. The update creates a new agent version. To use that version, make the same changes as in When a model is retired .
--- If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback for fast mode requests says what to set for speed with server-side fallback and with the SDK middleware.
-+- If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback entry. Fallback with fast mode says what to set for speed with server-side fallback and with the SDK middleware.
- ### November 24, 2026
- - We've added the data controls API, in beta. It sets the Cloud Storage buckets and Cloud KMS keys that Enterprise Frontier Safeguards uses for your project on Google Cloud's Agent Platform. Setting a key or bucket needs Anthropic's approval. See Set a project's keys and buckets .
-@@ -184,5 +184,5 @@
- - The Compliance API Activity Feed now records a system_actor on memory activities from Anthropic's bulk migration off the legacy memory experience . The actor's service is memory-migration . These memory activities used to have a user_actor for the user who owns the memory. The change did not relabel activities that were already recorded. See Understand the Activity object .
- ### September 24, 2026
--- We're resuming billing for refusals that arrive before any output when stop_details.category is "bio" , "frontier_llm" , or "reasoning_extraction" , the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged. This change applies on all platforms. See How refusals are billed .
-+- We're resuming billing for refusals that arrive before any output when stop_details.category is "bio" , "frontier_llm" , or "reasoning_extraction" , the categories where we measure low volumes of false positives. Mid-stream refusals were already billed. Refusals billed under this change are charged like any other request, at the rates of the model that ran it. Refusals before any output in other categories are still not billed, and fallback credit is unchanged. This change applies on all platforms. See Refusals and fallback pricing .
- - The Compliance API local session endpoints are out of beta for Claude for Microsoft 365 sessions in Excel, PowerPoint, Word, and Outlook ( product_surface values beginning with office_agents ). See Sessions on users' machines .
- - The Compliance API Activity Feed no longer returns file names, project document names, or artifact titles. The filename and title fields on file, project document, and artifact activities are now always empty or omitted, including on activities recorded before this change. To look up a name or title by the ID on the activity, use a Compliance Access Key with the read:compliance_user_data scope. See Understand the Activity object .
-@@ -215,5 +215,5 @@
- - Per-message effort changes are in beta on Claude Fable 5.1, Claude Mythos 5.1, and Claude Opus 5 on the Claude API. Add a role: "system" message with output_config.effort inside messages to change effort for later turns while preserving the prompt cache. Include the mid-conversation-output-config-2026-07-01 beta header in your requests. See Per-message effort .
- - Turn-scoped system messages are in beta ( mid-conversation-system-clear-at-2026-08-21 header). Set clear_at: "next_user_message" on a mid-conversation role: "system" message and it renders for the current turn only, then stays in the history at no token cost. Per-turn reminders don't accumulate and don't invalidate the prompt cache or later thinking blocks.
--- thinking.display accepts a third value, "updates" , in beta ( thinking-display-updates-2026-08-18 header). Reasoning comes back with an empty thinking field, as under "omitted" , and the short progress updates that Claude Fable 5.1, Claude Mythos 5.1, and Claude Fable 5 write between tool calls come back as text, at most one thinking block before a tool call. See Progress updates between tool calls .
-+- thinking.display accepts a third value, "updates" , in beta ( thinking-display-updates-2026-08-18 header). Reasoning comes back with an empty thinking field, as under "omitted" , and the short progress updates that Claude Fable 5.1, Claude Mythos 5.1, and Claude Fable 5 write between tool calls come back as text, at most one thinking block before a tool call. See Progress updates .
- - Text generated by Claude Fable 5.1 and Claude Mythos 5.1 carries Anthropic's text watermark, and supported image, video, and audio files that Claude produces through the code execution tool carry C2PA Content Credentials when you retrieve them through the Files API on the Claude API. Marking requires no changes to your requests or response handling.
- - Like Claude Fable 5, both models require 30-day data retention and aren't available under zero data retention unless expressly authorized by Anthropic. See Model-specific data retention requirements .
-@@ -320,5 +320,5 @@
- - The stop_details.category field on refusal responses now includes "reasoning_extraction" on Claude Fable 5, returned when a request is blocked under Anthropic's Terms of Service restrictions on reverse engineering or duplicating model outputs. The existing "cyber" and "bio" categories are unchanged. No beta header is required.
- - On Claude Fable 5 and Claude Mythos 5, adaptive thinking is the only thinking mode: thinking: {"type": "disabled"} is not supported, and manual extended thinking budgets and assistant prefill are not supported (both return a 400 error).
--- On Claude Fable 5 and Claude Mythos 5, thinking.display defaults to "omitted" , the same as Claude Opus 4.8, Claude Opus 4.7, and Claude Mythos Preview; set display: "summarized" to receive readable thinking summaries. The raw chain of thought is never returned; pass thinking blocks back unchanged in multi-turn conversations on the same model. See Thinking output on Claude Fable 5 and Claude Mythos 5 .
-+- On Claude Fable 5 and Claude Mythos 5, thinking.display defaults to "omitted" , the same as Claude Opus 4.8, Claude Opus 4.7, and Claude Mythos Preview; set display: "summarized" to receive readable thinking summaries. The raw chain of thought is never returned; pass thinking blocks back unchanged in multi-turn conversations on the same model. See Display defaults by model .
- - Claude Fable 5 requires 30-day data retention and is not available under zero data retention. See Model-specific data retention requirements .
- - Claude Managed Agents now supports scheduled deployments , letting you run sessions on a cron schedule without managing your own scheduler.
-@@ -407,5 +407,5 @@
- - We've added model capability fields to the Models API Preview with links to the API reference available - press Tab until focus enters the card, Escape to return. . GET /v1/models and GET /v1/models/{model_id} now return max_input_tokens , max_tokens , and a capabilities object. Query the API to discover what each model supports.
- ### March 16, 2026
--- We've launched the display field for extended thinking, letting you omit thinking content from responses for faster streaming. Set thinking.display: "omitted" to receive thinking blocks with an empty thinking field and the signature preserved for multi-turn continuity. Billing is unchanged. Learn more in Controlling thinking display .
-+- We've launched the display field for extended thinking, letting you omit thinking content from responses for faster streaming. Set thinking.display: "omitted" to receive thinking blocks with an empty thinking field and the signature preserved for multi-turn continuity. Billing is unchanged. Learn more in Display values .
- ### March 13, 2026
- - The 1M token context window is out of beta for Claude Opus 4.6 and Sonnet 4.6, at standard pricing. Requests over 200k tokens work automatically for these models with no beta header required. The 1M token context window remains in beta for Claude Sonnet 4.5 and Sonnet 4.
 ```
 
 

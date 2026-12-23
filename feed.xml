@@ -4,7 +4,28 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-22T19:47:31+00:00</updated>
+  <updated>2026-12-23T06:41:13+00:00</updated>
+  <entry>
+    <title>Anthropic Release Notes change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-23.html</id>
+    <updated>2026-12-23T06:41:13+00:00</updated>
+    <summary>On 2026-12-23, Anthropic Release Notes changed wording from &quot;On models later than Claude 5.5, a response with structured outputs or strict tool calls c&quot; to &quot;Claude Enterprise cost and usage reports can now have null in model , product , and contex&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Linear Pricing change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-23.html</id>
+    <updated>2026-12-23T06:41:13+00:00</updated>
+    <summary>On 2026-12-23, Linear Pricing changed wording from &quot;Review agent&quot; to &quot;Workbench Beta&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Vercel Limits change (2026-12-23)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-23.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-23.html</id>
+    <updated>2026-12-23T06:41:13+00:00</updated>
+    <summary>On 2026-12-23, Vercel Limits changed wording from &quot;Copy for LLM View Markdown&quot; to &quot;Copy for LLM View Markdown Ask AI about this page&quot;.</summary>
+  </entry>
   <entry>
     <title>Mistral AI Pricing change (2026-12-22)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/mistral-pricing-2026-12-22.html"/>
@@ -123,26 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/render-pricing-2026-12-19-fc738e.html</id>
     <updated>2026-12-19T17:26:48+00:00</updated>
     <summary>On 2026-12-19, Render Pricing added: &quot;Start for free&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Clerk Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/clerk-pricing-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/clerk-pricing-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Clerk Pricing changed wording from &quot;Advanced protections&quot; to &quot;Advanced and custom protections&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Together AI Pricing change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/together-pricing-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Together AI Pricing changed wording from &quot;Qwen3.8 Flash&quot; to &quot;No matching models&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Anthropic Release Notes change (2026-12-19)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-19.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-19.html</id>
-    <updated>2026-12-19T05:47:44+00:00</updated>
-    <summary>On 2026-12-19, Anthropic Release Notes added: &quot;We&#x27;ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Cla&quot;.</summary>
   </entry>
 </feed>

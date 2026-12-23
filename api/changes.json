@@ -1,7 +1,73 @@
 {
-  "generated_utc": "2026-12-22T19:47:31+00:00",
-  "count": 151,
+  "generated_utc": "2026-12-23T06:41:13+00:00",
+  "count": 154,
   "changes": [
+    {
+      "slug": "anthropic-release-notes",
+      "name": "Anthropic Release Notes",
+      "category": "AI Docs",
+      "headline": "Anthropic Release Notes change (2026-12-23)",
+      "summary": "On 2026-12-23, Anthropic Release Notes changed wording from \"On models later than Claude 5.5, a response with structured outputs or strict tool calls c\" to \"Claude Enterprise cost and usage reports can now have null in model , product , and contex\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://docs.anthropic.com/en/release-notes/overview",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-23.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-23.md",
+      "timestamp_a": "2026-12-22T19:47:31+00:00",
+      "timestamp_b": "2026-12-23T06:41:13+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 21064,
+      "change_ratio": 0.0061
+    },
+    {
+      "slug": "linear-pricing",
+      "name": "Linear Pricing",
+      "category": "SaaS Pricing",
+      "headline": "Linear Pricing change (2026-12-23)",
+      "summary": "On 2026-12-23, Linear Pricing changed wording from \"Review agent\" to \"Workbench Beta\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://linear.app/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-23.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-23.md",
+      "timestamp_a": "2026-12-22T19:47:31+00:00",
+      "timestamp_b": "2026-12-23T06:41:13+00:00",
+      "wayback_a": {
+        "timestamp": "20261222194748",
+        "archive_url": "https://web.archive.org/web/20261222194748id_/https://linear.app/pricing",
+        "cdx_digest": "DIZCIHQVVLLXBI6HNDZULZ2MMD57I4JZ"
+      },
+      "wayback_b": {
+        "timestamp": "20261223064131",
+        "archive_url": "https://web.archive.org/web/20261223064131id_/https://linear.app/pricing",
+        "cdx_digest": "A647MZUHY35D4DOLKWSUIAK5DWEEA2W6"
+      },
+      "word_count_b": 670,
+      "change_ratio": 0.0106
+    },
+    {
+      "slug": "vercel-limits",
+      "name": "Vercel Limits",
+      "category": "Dev Docs",
+      "headline": "Vercel Limits change (2026-12-23)",
+      "summary": "On 2026-12-23, Vercel Limits changed wording from \"Copy for LLM View Markdown\" to \"Copy for LLM View Markdown Ask AI about this page\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://vercel.com/docs/limits",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-23.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/vercel-limits-2026-12-23.md",
+      "timestamp_a": "2026-12-21T21:25:16+00:00",
+      "timestamp_b": "2026-12-23T06:41:13+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20261223064120",
+        "archive_url": "https://web.archive.org/web/20261223064120id_/https://vercel.com/docs/limits",
+        "cdx_digest": "2ZS3SOGACXXNWXHVBXUOPIBZ5WTIWC7K"
+      },
+      "word_count_b": 8234,
+      "change_ratio": 0.0037
+    },
     {
       "slug": "mistral-pricing",
       "name": "Mistral AI Pricing",
