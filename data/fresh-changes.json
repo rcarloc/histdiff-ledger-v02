@@ -1,5 +1,26 @@
 [
   {
+    "slug": "upstash-pricing",
+    "name": "Upstash Pricing",
+    "category": "Dev Pricing",
+    "url": "https://upstash.com/pricing",
+    "file": "changes/upstash-pricing-2026-12-24.html",
+    "summary": "On 2026-12-24, Upstash Pricing changed wording from \"Max commands per second | 10,000 | 10,000 | 10,000 | Custom\" to \"Max commands per second | 10,000 | 20,000 | 10,000 | Custom\".",
+    "timestamp_a": "2026-12-08T11:24:55+00:00",
+    "timestamp_b": "2026-12-24T19:21:54+00:00",
+    "sha256_a": "b261d65df08e7e50f0e11dbbd2d860e2e78cf13a6c77bfc2922712cc5d9bb2f5",
+    "sha256_b": "98a0b48dccd56712a238b38ba2dc3a407d8edd7c18a7ac1fd33286b0fc44f48e",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20260705151239",
+      "archive_url": "https://web.archive.org/web/20260705151239id_/https://upstash.com/pricing",
+      "cdx_digest": "6OMQMVKYMIM76JSL5FPDDPAEYBNJH7R3"
+    },
+    "word_count_b": 2191,
+    "change_ratio": 0.0737,
+    "unified_diff": "--- a\n+++ b\n@@ -72,5 +72,5 @@\n -\n Capacity\n-Max commands per second | 10,000 | 10,000 | 10,000 | Custom\n+Max commands per second | 10,000 | 20,000 | 10,000 | Custom\n Max request size | 10 MB | 10 MB | 10 MB | 500 MB\n Max record size | 100 MB | 100 MB | 100 MB | 5 GB\n@@ -137,5 +137,5 @@\n Operational commands like AUTH, HELLO, SELECT, COMMAND, CONFIG, INFO, PING, RESET, and QUIT are not charged.\n ### Are databases faster in higher plans?\n-Ops/sec limits are the same in the initial plans, while higher plans increase throughput and other limits. There is no performance difference between plans as long as you stay within the limits.\n+Higher plans have higher ops/sec and other limits. There is no performance difference between plans as long as you stay within the limits.\n ### Are read and write commands same price?\n Yes. But for Global databases, the write commands are replicated to all read regions in addition to the primary region. Replications are also counted as commands. For example, if you have one primary and one read region, 100K writes cost $0.4 ($0.2 x 2).\n@@ -201,10 +201,10 @@\n Tier | Monthly price | Per read region | Max data | Max bandwidth | Max commands/sec | Max request size | Max record size\n Fixed 250MB | $10/month | +$5/region | 250 MB | 50 GB | 10,000 | 10 MB | 100 MB\n-Fixed 1GB | $20/month | +$10/region | 1 GB | 100 GB | 10,000 | 10 MB | 200 MB\n-Fixed 5GB | $100/month | +$50/region | 5 GB | 500 GB | 10,000 | 20 MB | 300 MB\n-Fixed 10GB | $200/month | +$100/region | 10 GB | 1 TB | 10,000 | 30 MB | 400 MB\n-Fixed 50GB | $400/month | +$200/region | 50 GB | 5 TB | 10,000 | 50 MB | 500 MB\n-Fixed 100GB | $800/month | +$400/region | 100 GB | 10 TB | 16,000 | 75 MB | 1 GB\n-Fixed 500GB | $1500/month | +$750/region | 500 GB | 20 TB | 16,000 | 100 MB | 5 GB\n+Fixed 1GB | $20/month | +$10/region | 1 GB | 100 GB | 15,000 | 10 MB | 200 MB\n+Fixed 5GB | $100/month | +$50/region | 5 GB | 500 GB | 20,000 | 20 MB | 300 MB\n+Fixed 10GB | $200/month | +$100/region | 10 GB | 1 TB | 25,000 | 30 MB | 400 MB\n+Fixed 50GB | $400/month | +$200/region | 50 GB | 5 TB | 30,000 | 50 MB | 500 MB\n+Fixed 100GB | $800/month | +$400/region | 100 GB | 10 TB | 40,000 | 75 MB | 1 GB\n+Fixed 500GB | $1500/month | +$750/region | 500 GB | 20 TB | 50,000 | 100 MB | 5 GB\n ### Pay as You Go - pricing details\n - Commands: $0.20 per 100K commands"
+  },
+  {
     "slug": "together-pricing",
     "name": "Together AI Pricing",
     "category": "AI Pricing",
