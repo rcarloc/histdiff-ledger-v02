@@ -1,5 +1,68 @@
 [
   {
+    "slug": "together-pricing",
+    "name": "Together AI Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.together.ai/pricing",
+    "file": "changes/together-pricing-2026-12-24.html",
+    "summary": "On 2026-12-24, Together AI Pricing removed: \"Price per mp\".",
+    "timestamp_a": "2026-12-21T21:25:16+00:00",
+    "timestamp_b": "2026-12-24T06:52:28+00:00",
+    "sha256_a": "7c66f54db229213f9ce5974ca2420db36862f7dd47be7f81c43877b6a80a6f67",
+    "sha256_b": "383649628a4d64ace64be2b70961317379a338c03de958dc549a6e00f535a557",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 1173,
+    "change_ratio": 0.0221,
+    "unified_diff": "--- a\n+++ b\n@@ -21,7 +21,5 @@\n Chat\n Vision\n-Image\n Audio\n-Video\n Transcribe\n Embeddings\n@@ -207,10 +205,4 @@\n $1.20\n Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.\n-Model\n-Price per mp\n-Price per iMAGE\n-Default steps\n-No matching models\n-Prices include default steps shown above. Additional costs apply only when exceeding default steps. See full pricing details →\n Price per 1M Characters\n Model\n@@ -222,9 +214,4 @@\n Cartesia Sonic-2\n $65.00\n-Price per video\n-Model\n-Price\n-No matching models\n-Displayed prices refer to the lowest resolution/duration settings. Actual prices might vary.\n Price per audio minute\n Batch API price"
+  },
+  {
+    "slug": "render-pricing",
+    "name": "Render Pricing",
+    "category": "Dev Pricing",
+    "url": "https://render.com/pricing",
+    "file": "changes/render-pricing-2026-12-24.html",
+    "summary": "On 2026-12-24, Render Pricing changed wording from \"Introducing Render Sandboxes: a computer for every agent.\" to \"To set up Render with an AI agent, fetch https://render.com/agents.md.\".",
+    "timestamp_a": "2026-12-23T19:26:44+00:00",
+    "timestamp_b": "2026-12-24T06:52:28+00:00",
+    "sha256_a": "e55ee192f3cfe38703f631979d35dea9ea837e34465649bd59580ea674772fde",
+    "sha256_b": "3cfd3c0e9730e78c82a8b5aa80468544e11ade492476278b34b70e02eb9514fa",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20261223133053",
+      "archive_url": "https://web.archive.org/web/20261223133053id_/https://render.com/pricing",
+      "cdx_digest": "FPOQSZ4OCJJC6KV2TW7OI2GFPXWZPXEF"
+    },
+    "word_count_b": 3169,
+    "change_ratio": 0.0071,
+    "unified_diff": "--- a\n+++ b\n@@ -696,6 +696,7 @@\n The Zero DevOps cloud for developers and teams.\n Get Started Get Started\n-Introducing Render Sandboxes: a computer for every agent.\n-Learn more\n+To set up Render with an AI agent, fetch https://render.com/agents.md.\n+Happy holidays! New customers get $15 in Render credits.\n+Claim now\n Workspace Plans\n Plan Details and Features Prompt"
+  },
+  {
+    "slug": "github-copilot-plans",
+    "name": "GitHub Copilot Plans",
+    "category": "AI Pricing",
+    "url": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+    "file": "changes/github-copilot-plans-2026-12-24.html",
+    "summary": "On 2026-12-24, GitHub Copilot Plans changed wording from \"Claude Fable 5.1 4\" to \"Claude Fable 5.1 3\".",
+    "timestamp_a": "2026-12-22T07:07:48+00:00",
+    "timestamp_b": "2026-12-24T06:52:28+00:00",
+    "sha256_a": "bfaa25b404c7eead4c0b3fd1ba603d0abeb1a8116cab469b8a0625ff234da1f4",
+    "sha256_b": "6c3018edc85eccf1e39e2b686cea5e091df5d677e5712b6b23bf52bf30213ec1",
+    "wayback_a": {
+      "timestamp": "20250724084651",
+      "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+    },
+    "wayback_b": {
+      "timestamp": "20250724084651",
+      "archive_url": "https://web.archive.org/web/20250724084651id_/https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "cdx_digest": "IWE5CS3ONZKTXUBTNL2F6T4OLLA2GZEU"
+    },
+    "word_count_b": 2104,
+    "change_ratio": 0.0681,
+    "unified_diff": "--- a\n+++ b\n@@ -80,6 +80,6 @@\n Claude Opus 5.5\n Claude Opus 5.6 3\n-Claude Fable 5.1 4\n-Claude Fable 5.2 4\n+Claude Fable 5.1 3\n+Claude Fable 5.2 3\n Claude Sonnet 4.6\n Claude Sonnet 5\n@@ -91,5 +91,5 @@\n Gemini 4 Neon\n GPT-5.3-Codex\n-GPT-5.4 nano 5\n+GPT-5.4 nano 4\n GPT-5.6 Luna\n GPT-5.6 Sol\n@@ -170,6 +170,6 @@\n Claude Opus 5.5\n Claude Opus 5.6 3\n-Claude Fable 5.1 4\n-Claude Fable 5.2 4\n+Claude Fable 5.1 3\n+Claude Fable 5.2 3\n Claude Sonnet 4.6\n Claude Sonnet 5\n@@ -181,5 +181,5 @@\n Gemini 4 Neon\n GPT-5.3-Codex\n-GPT-5.4 nano 5\n+GPT-5.4 nano 4\n GPT-5.6 Luna\n GPT-5.6 Sol\n@@ -229,7 +229,5 @@\n Claude Haiku 4.5 was retired on December 14, 2026, but remains available to individual Copilot subscribers on annual Copilot Pro and Copilot Pro+ plans. It is not available to subscribers on monthly plans. ↩\n -\n-When Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Opus 5.6 with ZDR agree to use it only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable this model, see Configuring access to AI models in GitHub Copilot . ↩ ↩2\n--\n-When Claude Fable 5.1 or Claude Fable 5.2 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Customers can request to use Claude Fable 5.1 or Claude Fable 5.2 with zero data retention (ZDR) through the end of 2026 under a time-bound exemption while Anthropic rolls out Enterprise Frontier Safeguards (EFS). After that point, continued use of these models would require EFS, which will enable eligible customers to keep their data under their own control while also enabling automated safety monitoring. For an enterprise that has been approved and configured for this type of access, Claude Fable 5.1 and Claude Fable 5.2 requests will use the ZDR endpoint through the end of 2026 when the models are enabled. To learn whether your enterprise is eligible and request access, contact your GitHub account team. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. Customers who enable a Fable model with ZDR agree to use this model only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4\n+When Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 is used, Anthropic retains data, including prompts and outputs, by default to operate safety classifiers that detect harmful use. Certain eligible Copilot Business and Copilot Enterprise customers may be approved for zero data retention (ZDR) access. To learn whether your organization qualifies, check your model policy settings or contact your GitHub account team. GitHub Support cannot determine eligibility or enable access. Customers who use Claude Fable 5.1, Claude Fable 5.2, or Claude Opus 5.6 with ZDR agree to use these models only for internal operations, including to develop and evaluate products for their own customers. They may not make the model endpoints or outputs available externally. Approval for access does not automatically enable Claude Fable 5.1 or Claude Fable 5.2. An enterprise or organization administrator must still enable each model before users can access it. For enterprises approved for ZDR, Claude Opus 5.6 follows your default model settings. Otherwise, an administrator must enable it. For more information, see About default availability of Copilot features and models . Other Claude models, except for Claude Fable 5.1, Claude Fable 5.2, and Claude Opus 5.6, continue to operate under ZDR. To enable these models, see Configuring access to AI models in GitHub Copilot . ↩ ↩2 ↩3 ↩4 ↩5 ↩6\n -\n GPT-5.4 nano is currently only available in the Codex Visual Studio Code extension (Copilot Pro+ only) and is not available in Copilot Chat. ↩ ↩2"
+  },
+  {
     "slug": "cohere-pricing",
     "name": "Cohere Pricing",
     "category": "AI Pricing",
