@@ -4,6 +4,35 @@
 
 ## Fresh detected changes
 
+### Vercel Pricing change (2026-12-25) (2026-12-23 to 2026-12-25)
+- URL: https://vercel.com/pricing
+- Receipt: changes/vercel-pricing-2026-12-25.html (Markdown: changes/vercel-pricing-2026-12-25.md)
+- Summary: On 2026-12-25, Vercel Pricing changed wording from "Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont" to "Use featured open models on Token Pass for $5/team/month. Double your allowance and remove".
+
+```diff
+--- a
++++ b
+@@ -42,7 +42,9 @@
+ Holiday Bundle renews at $25/month until canceled, plus additional usage and taxes. All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes. Taxes are calculated based on your billing address and added to your invoice where required by law. Learn more about taxes .
+ ### Token Pass
+-Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per month. No hosting subscription required.
+-Learn more
++Use featured open models on Token Pass for $5/team/month. Double your allowance and remove the 5-hour usage limit with Token Pass Plus for $20/team/month. No hosting subscription required.
++Get Token Pass Learn more
+ Included usage at list price
++Includes a 5-hour usage limit
++2× monthly usage · No 5-hour usage limit
+ $5/mo
+ Plus $20/mo
+@@ -51,4 +53,6 @@
+ -
+ DeepSeek V4.1 Flash 1214 up to $100 20×
++-
++GLM 5.4 $75 15×
+ -
+ Kimi / Kimi 3.1 $25 5×
+```
+
 ### Upstash Pricing change (2026-12-24) (2026-12-08 to 2026-12-24)
 - URL: https://upstash.com/pricing
 - Receipt: changes/upstash-pricing-2026-12-24.html (Markdown: changes/upstash-pricing-2026-12-24.md)
@@ -432,25 +461,6 @@
 +- We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
  ### December 21, 2026
  - We've launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .
-```
-
-### Linear Pricing change (2026-12-22) (2026-12-18 to 2026-12-22)
-- URL: https://linear.app/pricing
-- Receipt: changes/linear-pricing-2026-12-22.html (Markdown: changes/linear-pricing-2026-12-22.md)
-- Summary: On 2026-12-22, Linear Pricing updated 4 lines of page text.
-
-```diff
---- a
-+++ b
-@@ -169,6 +169,6 @@
- Not included
- Not included
--Included
--Included
-+Usage-based
-+Usage-based
- Reviews
- Review queue
 ```
 
 

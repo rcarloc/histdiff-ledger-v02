@@ -12,6 +12,7 @@
 
 ## Fresh detected changes
 
+- [Vercel Pricing change (2026-12-25)](changes/vercel-pricing-2026-12-25.html) ([md](changes/vercel-pricing-2026-12-25.md)) — 2026-12-23 to 2026-12-25. On 2026-12-25, Vercel Pricing changed wording from "Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont" to "Use featured open models on Token Pass for $5/team/month. Double your allowance and remove".
 - [Upstash Pricing change (2026-12-24)](changes/upstash-pricing-2026-12-24.html) ([md](changes/upstash-pricing-2026-12-24.md)) — 2026-12-08 to 2026-12-24. On 2026-12-24, Upstash Pricing changed wording from "Max commands per second | 10,000 | 10,000 | 10,000 | Custom" to "Max commands per second | 10,000 | 20,000 | 10,000 | Custom".
 - [Together AI Pricing change (2026-12-24)](changes/together-pricing-2026-12-24.html) ([md](changes/together-pricing-2026-12-24.md)) — 2026-12-21 to 2026-12-24. On 2026-12-24, Together AI Pricing removed: "Price per mp".
 - [Render Pricing change (2026-12-24)](changes/render-pricing-2026-12-24.html) ([md](changes/render-pricing-2026-12-24.md)) — 2026-12-23 to 2026-12-24. On 2026-12-24, Render Pricing changed wording from "Introducing Render Sandboxes: a computer for every agent." to "To set up Render with an AI agent, fetch https://render.com/agents.md.".
@@ -41,7 +42,6 @@
 - [Anthropic Release Notes change (2026-12-21)](changes/anthropic-release-notes-2026-12-21.html) ([md](changes/anthropic-release-notes-2026-12-21.md)) — 2026-12-19 to 2026-12-21. On 2026-12-21, Anthropic Release Notes changed wording from "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e" to "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e".
 - [Cloudflare Workers Pricing change (2026-12-21)](changes/cloudflare-workers-pricing-2026-12-21.html) ([md](changes/cloudflare-workers-pricing-2026-12-21.md)) — 2026-12-08 to 2026-12-21. On 2026-12-21, Cloudflare Workers Pricing changed wording from "Vectorize is currently only available on the Workers paid plan." to "Vectorize is available on both the Workers Free and Workers Paid plans.".
 - [Render Pricing change (2026-12-19)](changes/render-pricing-2026-12-19-fc738e.html) ([md](changes/render-pricing-2026-12-19-fc738e.md)) — 2026-12-19 to 2026-12-19. On 2026-12-19, Render Pricing added: "Start for free".
-- [Clerk Pricing change (2026-12-19)](changes/clerk-pricing-2026-12-19.html) ([md](changes/clerk-pricing-2026-12-19.md)) — 2026-12-02 to 2026-12-19. On 2026-12-19, Clerk Pricing changed wording from "Advanced protections" to "Advanced and custom protections".
 
 ## Archived proof examples
 

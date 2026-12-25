@@ -1,5 +1,30 @@
 [
   {
+    "slug": "vercel-pricing",
+    "name": "Vercel Pricing",
+    "category": "Dev Pricing",
+    "url": "https://vercel.com/pricing",
+    "file": "changes/vercel-pricing-2026-12-25.html",
+    "summary": "On 2026-12-25, Vercel Pricing changed wording from \"Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont\" to \"Use featured open models on Token Pass for $5/team/month. Double your allowance and remove\".",
+    "timestamp_a": "2026-12-23T19:26:44+00:00",
+    "timestamp_b": "2026-12-25T07:09:23+00:00",
+    "sha256_a": "87573bdb34c082719337bcfd47fbae6f726d3e13495a968ac3b28115606ea230",
+    "sha256_b": "b9beb956d60e457094eb9eafa489982c8024343c0139946f1ad4dfc8d9fca080",
+    "wayback_a": {
+      "timestamp": "20261223192652",
+      "archive_url": "https://web.archive.org/web/20261223192652id_/https://vercel.com/pricing",
+      "cdx_digest": "6OK433FR3GYHN5W7IFF6MYP53XCV3GTS"
+    },
+    "wayback_b": {
+      "timestamp": "20261225070929",
+      "archive_url": "https://web.archive.org/web/20261225070929id_/https://vercel.com/pricing",
+      "cdx_digest": "BM6UZGZ4M3LDN27MLK74BZYPIRFHZKNL"
+    },
+    "word_count_b": 2487,
+    "change_ratio": 0.0124,
+    "unified_diff": "--- a\n+++ b\n@@ -42,7 +42,9 @@\n Holiday Bundle renews at $25/month until canceled, plus additional usage and taxes. All prices shown are in USD and exclude value-added tax (VAT), goods and services tax (GST), and other applicable taxes. Taxes are calculated based on your billing address and added to your invoice where required by law. Learn more about taxes .\n ### Token Pass\n-Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per month. No hosting subscription required.\n-Learn more\n+Use featured open models on Token Pass for $5/team/month. Double your allowance and remove the 5-hour usage limit with Token Pass Plus for $20/team/month. No hosting subscription required.\n+Get Token Pass Learn more\n Included usage at list price\n+Includes a 5-hour usage limit\n+2× monthly usage · No 5-hour usage limit\n $5/mo\n Plus $20/mo\n@@ -51,4 +53,6 @@\n -\n DeepSeek V4.1 Flash 1214 up to $100 20×\n+-\n+GLM 5.4 $75 15×\n -\n Kimi / Kimi 3.1 $25 5×"
+  },
+  {
     "slug": "upstash-pricing",
     "name": "Upstash Pricing",
     "category": "Dev Pricing",
