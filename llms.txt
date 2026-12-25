@@ -12,6 +12,8 @@
 
 ## Fresh detected changes
 
+- [DeepSeek API Pricing change (2026-12-25)](changes/deepseek-api-pricing-2026-12-25.html) ([md](changes/deepseek-api-pricing-2026-12-25.md)) — 2026-12-14 to 2026-12-25. On 2026-12-25, DeepSeek API Pricing changed wording from "Search API (text) | Per 1,000 successful requests | $0.75" to "Search API (text and image search) | Per 1,000 successful requests | $0.75".
+- [Cloudflare Workers Pricing change (2026-12-25)](changes/cloudflare-workers-pricing-2026-12-25.html) ([md](changes/cloudflare-workers-pricing-2026-12-25.md)) — 2026-12-21 to 2026-12-25. On 2026-12-25, Cloudflare Workers Pricing changed wording from "Storage billing for SQLite-backed Durable Objects will be enabled in January 2026, with a " to "On Workers Paid, SQLite rows read, rows written, and stored data are billed after included".
 - [Vercel Pricing change (2026-12-25)](changes/vercel-pricing-2026-12-25.html) ([md](changes/vercel-pricing-2026-12-25.md)) — 2026-12-23 to 2026-12-25. On 2026-12-25, Vercel Pricing changed wording from "Use featured open models for $5 on Token Pass or $20 on Token Pass Plus per team, per mont" to "Use featured open models on Token Pass for $5/team/month. Double your allowance and remove".
 - [Upstash Pricing change (2026-12-24)](changes/upstash-pricing-2026-12-24.html) ([md](changes/upstash-pricing-2026-12-24.md)) — 2026-12-08 to 2026-12-24. On 2026-12-24, Upstash Pricing changed wording from "Max commands per second | 10,000 | 10,000 | 10,000 | Custom" to "Max commands per second | 10,000 | 20,000 | 10,000 | Custom".
 - [Together AI Pricing change (2026-12-24)](changes/together-pricing-2026-12-24.html) ([md](changes/together-pricing-2026-12-24.md)) — 2026-12-21 to 2026-12-24. On 2026-12-24, Together AI Pricing removed: "Price per mp".
@@ -40,8 +42,6 @@
 - [Anthropic Pricing change (2026-12-21)](changes/anthropic-pricing-2026-12-21.html) ([md](changes/anthropic-pricing-2026-12-21.md)) — 2026-12-18 to 2026-12-21. On 2026-12-21, Anthropic Pricing changed wording from "Daily driver for agentic coding and enterprise work" to "Claude 3D Builds (beta)".
 - [OpenAI Deprecations change (2026-12-21)](changes/openai-deprecations-2026-12-21.html) ([md](changes/openai-deprecations-2026-12-21.md)) — 2026-12-17 to 2026-12-21. On 2026-12-21, OpenAI Deprecations added: "The listed text-to-speech replacement can't run on /v1/audio/speech . If you choose this replacement, use the Realt".
 - [Anthropic Release Notes change (2026-12-21)](changes/anthropic-release-notes-2026-12-21.html) ([md](changes/anthropic-release-notes-2026-12-21.md)) — 2026-12-19 to 2026-12-21. On 2026-12-21, Anthropic Release Notes changed wording from "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e" to "If your fast mode requests can fall back to Claude Opus 4.8, check that model's fallback e".
-- [Cloudflare Workers Pricing change (2026-12-21)](changes/cloudflare-workers-pricing-2026-12-21.html) ([md](changes/cloudflare-workers-pricing-2026-12-21.md)) — 2026-12-08 to 2026-12-21. On 2026-12-21, Cloudflare Workers Pricing changed wording from "Vectorize is currently only available on the Workers paid plan." to "Vectorize is available on both the Workers Free and Workers Paid plans.".
-- [Render Pricing change (2026-12-19)](changes/render-pricing-2026-12-19-fc738e.html) ([md](changes/render-pricing-2026-12-19-fc738e.md)) — 2026-12-19 to 2026-12-19. On 2026-12-19, Render Pricing added: "Start for free".
 
 ## Archived proof examples
 

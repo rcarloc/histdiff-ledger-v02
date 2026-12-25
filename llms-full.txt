@@ -4,6 +4,50 @@
 
 ## Fresh detected changes
 
+### DeepSeek API Pricing change (2026-12-25) (2026-12-14 to 2026-12-25)
+- URL: https://api-docs.deepseek.com/quick_start/pricing
+- Receipt: changes/deepseek-api-pricing-2026-12-25.html (Markdown: changes/deepseek-api-pricing-2026-12-25.md)
+- Summary: On 2026-12-25, DeepSeek API Pricing changed wording from "Search API (text) | Per 1,000 successful requests | $0.75" to "Search API (text and image search) | Per 1,000 successful requests | $0.75".
+
+```diff
+--- a
++++ b
+@@ -35,7 +35,7 @@
+ The Search and Fetch APIs are billed per use.
+ Item | Unit | Price
+-Search API (text) | Per 1,000 successful requests | $0.75
++Search API (text and image search) | Per 1,000 successful requests | $0.75
+ Fetch API | Per 1,000 successful requests | $0.75
+-For the billing rules, see Search & Fetch .
++For the billing rules, see Web Search and Web Fetch .
+ Starting 12:00 on November 18, 2026 (Beijing Time, UTC+8), the server-side search and web fetch tool calls triggered when calling the model are no longer billed; the results they return are appended to the model context and billed as model token usage. Server-side search is triggered when you use the web tools , the web_search tool in the Anthropic API or the web_search tool in the Responses API .
+ ## File Parsing & OCR Pricing ​
+```
+
+### Cloudflare Workers Pricing change (2026-12-25) (2026-12-21 to 2026-12-25)
+- URL: https://developers.cloudflare.com/workers/platform/pricing/
+- Receipt: changes/cloudflare-workers-pricing-2026-12-25.html (Markdown: changes/cloudflare-workers-pricing-2026-12-25.md)
+- Summary: On 2026-12-25, Cloudflare Workers Pricing changed wording from "Storage billing for SQLite-backed Durable Objects will be enabled in January 2026, with a " to "On Workers Paid, SQLite rows read, rows written, and stored data are billed after included".
+
+```diff
+--- a
++++ b
+@@ -217,5 +217,5 @@
+ SQLite storage backend
+ Storage billing on SQLite-backed Durable Objects
+-Storage billing for SQLite-backed Durable Objects will be enabled in January 2026, with a target date of January 7, 2026 (no earlier). Only SQLite storage usage on and after the billing target date will incur charges. For more information, refer to Billing for SQLite Storage .
++On Workers Paid, SQLite rows read, rows written, and stored data are billed after included usage. Workers Free has separate storage limits. For current allowances and rates, refer to SQLite storage pricing .
+ Workers Free plan | Workers Paid plan
+ Rows reads 1,2 | 5 million / day | First 25 billion / month included + $0.001 / million rows
+@@ -251,5 +251,5 @@
+ ### Calculating vector dimensions
+ To calculate your potential usage, calculate the queried vector dimensions and the stored vector dimensions, and multiply by the unit price. The formula is defined as ((queried vectors + stored vectors) * dimensions * ($0.01 / 1,000,000)) + (stored vectors * dimensions * ($0.05 / 100,000,000))
+-- For example, inserting 10,000 vectors of 768 dimensions each, and querying those 1,000 times per day (30,000 times per month) would be calculated as ((30,000 + 10,000) * 768) = 30,720,000 queried dimensions and (10,000 * 768) = 7,680,000 stored dimensions (within the included monthly allocation)
++- For example, an index with 10,000 vectors of 768 dimensions each and 30,000 queries in a month uses (30,000 + 10,000) * 768 = 30,720,000 queried dimensions and 10,000 * 768 = 7,680,000 stored dimensions. Both totals fit within the Workers Paid allowances and exceed the Workers Free limits.
+ - Separately, and excluding the included monthly allocation, this would be calculated as (30,000 + 10,000) * 768 * ($0.01 / 1,000,000) + (10,000 * 768 * ($0.05 / 100,000,000)) and sum to $0.31 per month.
+ ## R2
+```
+
 ### Vercel Pricing change (2026-12-25) (2026-12-23 to 2026-12-25)
 - URL: https://vercel.com/pricing
 - Receipt: changes/vercel-pricing-2026-12-25.html (Markdown: changes/vercel-pricing-2026-12-25.md)
@@ -355,112 +399,6 @@
 +Copy for LLM View Markdown Ask AI about this page
  ## Request a limit increase
  You can raise many of the limits on this page. The process depends on your plan:
-```
-
-### Mistral AI Pricing change (2026-12-22) (2026-12-14 to 2026-12-22)
-- URL: https://mistral.ai/pricing
-- Receipt: changes/mistral-pricing-2026-12-22.html (Markdown: changes/mistral-pricing-2026-12-22.md)
-- Summary: On 2026-12-22, Mistral AI Pricing changed wording from "Private deployments powered by custom models, UI, and tools." to "Mistral 5 Flash and Nano, our newest models.".
-
-```diff
---- a
-+++ b
-@@ -29,4 +29,6 @@
- Subject to fair usage limits and Mistral's Terms of Service .
- -
-+Mistral 5 Flash and Nano, our newest models.
-+-
- More access and usage.
- -
-@@ -43,4 +45,19 @@
- Chat and email support.
- Get Pro
-+Max
-+For heavy, all-day use of Vibe.
-+$74.99
-+/mo
-+Excluding taxes
-+Including taxes
-+-
-+Mistral 5 Flash and Nano, our newest models.
-+-
-+Everything in Pro.
-+-
-+Faster responses and priority access at peak times.
-+-
-+5x Pro's usage in Vibe, in the CLI, IDE, or on web.
-+Upgrade to Max
- Team
- Secure, collaborative workspace for teams building with AI.
-@@ -51,4 +68,6 @@
- Subject to fair usage limits and Mistral's Terms of Service .
- -
-+Mistral 5 Flash and Nano, our newest models.
-+-
- Even higher limits.
- -
-@@ -64,19 +83,4 @@
- Users
- Get Team
--Enterprise
--Private deployments powered by custom models, UI, and tools.
---
--Custom models.
---
--Custom agents.
---
--Custom workflows.
---
--Audit logs.
---
--SAML SSO.
---
--White label.
--Contact Sales
- ## API Pricing
- Pay-as-you-go pricing across all Mistral models, from frontier reasoning to edge and specialized APIs.
-@@ -86,8 +90,8 @@
- Pro
- Get Pro
-+Max
-+Upgrade to Max
- Team
- Get Team
--Enterprise
--Contact Sales
- Interfaces.
- Vibe on web
-@@ -103,4 +107,5 @@
- Up to 6x free
- Up to 6x free
-+Up to 6x free
- Voice mode
- Record or upload audio, get transcriptions, ask questions, or generate summaries.
-@@ -110,7 +115,9 @@
- Up to 5x free
- Up to 5x free
-+Up to 5x free
- Libraries and document upload
- Organize and include information for your chats. Supported file formats: PDF, images, CSV, all text files (.json...), Office Suite (ppt, xls, docx).
- Limited
-```
-
-### Anthropic Release Notes change (2026-12-22) (2026-12-22 to 2026-12-22)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-22-53ed61.html (Markdown: changes/anthropic-release-notes-2026-12-22-53ed61.md)
-- Summary: On 2026-12-22, Anthropic Release Notes added: "December 22, 2026".
-
-```diff
---- a
-+++ b
-@@ -6,4 +6,7 @@
- For release notes on Claude Apps, see the Release notes for Claude Apps in the Claude Help Center .
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
-+### December 22, 2026
-+- The Claude Tag API can now manage a Claude Tag Bundle's service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle's credentials and Manage a Claude Tag Bundle's domains .
-+- We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
- ### December 21, 2026
- - We've launched Claude Opus 5.6 ( claude-opus-5-6 ), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock ( bedrock-runtime ) , Claude Platform on AWS , Claude Models on Google Cloud (Anthropic managed) , Claude Models on Google Cloud (Google managed) , and Claude in Microsoft Foundry . To get started, see What's new in Claude Opus 5.6 and Prompting Claude Opus 5.6 .
 ```
 
 
