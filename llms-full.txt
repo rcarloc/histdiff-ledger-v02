@@ -4,6 +4,23 @@
 
 ## Fresh detected changes
 
+### Anthropic Pricing change (2026-12-27) (2026-12-21 to 2026-12-27)
+- URL: https://www.anthropic.com/pricing
+- Receipt: changes/anthropic-pricing-2026-12-27.html (Markdown: changes/anthropic-pricing-2026-12-27.md)
+- Summary: On 2026-12-27, Anthropic Pricing changed wording from "For large businesses operating at scale" to "For teams of 20+ with security or compliance needs".
+
+```diff
+--- a
++++ b
+@@ -378,5 +378,5 @@
+ - Up to $500 per month in pooled API credits†
+ ### Enterprise
+-For large businesses operating at scale
++For teams of 20+ with security or compliance needs
+ Get Enterprise plan Chat about your plan
+ Seat price + usage at API rates
+```
+
 ### DeepSeek API Pricing change (2026-12-25) (2026-12-14 to 2026-12-25)
 - URL: https://api-docs.deepseek.com/quick_start/pricing
 - Receipt: changes/deepseek-api-pricing-2026-12-25.html (Markdown: changes/deepseek-api-pricing-2026-12-25.md)
@@ -382,23 +399,6 @@
 +Review agent Beta
  Usage-based
  Usage-based
-```
-
-### Vercel Limits change (2026-12-23) (2026-12-21 to 2026-12-23)
-- URL: https://vercel.com/docs/limits
-- Receipt: changes/vercel-limits-2026-12-23.html (Markdown: changes/vercel-limits-2026-12-23.md)
-- Summary: On 2026-12-23, Vercel Limits changed wording from "Copy for LLM View Markdown" to "Copy for LLM View Markdown Ask AI about this page".
-
-```diff
---- a
-+++ b
-@@ -2,5 +2,5 @@
- Ask AI about this page
- # Limits
--Copy for LLM View Markdown
-+Copy for LLM View Markdown Ask AI about this page
- ## Request a limit increase
- You can raise many of the limits on this page. The process depends on your plan:
 ```
 
 

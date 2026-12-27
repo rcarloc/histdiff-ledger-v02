@@ -1,5 +1,30 @@
 [
   {
+    "slug": "anthropic-pricing",
+    "name": "Anthropic Pricing",
+    "category": "AI Pricing",
+    "url": "https://www.anthropic.com/pricing",
+    "file": "changes/anthropic-pricing-2026-12-27.html",
+    "summary": "On 2026-12-27, Anthropic Pricing changed wording from \"For large businesses operating at scale\" to \"For teams of 20+ with security or compliance needs\".",
+    "timestamp_a": "2026-12-21T21:25:16+00:00",
+    "timestamp_b": "2026-12-27T06:41:54+00:00",
+    "sha256_a": "b20afe0ff87e7f44e00b7043b6e966b6452617c96338dbaa025ba8326f7e28af",
+    "sha256_b": "238e9c3f2a27d6d552bc113f9944cfeb02151dccdc79dd89f97317ef52eb6844",
+    "wayback_a": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "wayback_b": {
+      "timestamp": "20250916142141",
+      "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+      "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+    },
+    "word_count_b": 3637,
+    "change_ratio": 0.0021,
+    "unified_diff": "--- a\n+++ b\n@@ -378,5 +378,5 @@\n - Up to $500 per month in pooled API credits†\n ### Enterprise\n-For large businesses operating at scale\n+For teams of 20+ with security or compliance needs\n Get Enterprise plan Chat about your plan\n Seat price + usage at API rates"
+  },
+  {
     "slug": "deepseek-api-pricing",
     "name": "DeepSeek API Pricing",
     "category": "AI Pricing",

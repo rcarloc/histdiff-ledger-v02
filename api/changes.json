@@ -1,7 +1,33 @@
 {
-  "generated_utc": "2026-12-26T17:54:46+00:00",
-  "count": 166,
+  "generated_utc": "2026-12-27T06:41:54+00:00",
+  "count": 167,
   "changes": [
+    {
+      "slug": "anthropic-pricing",
+      "name": "Anthropic Pricing",
+      "category": "AI Pricing",
+      "headline": "Anthropic Pricing change (2026-12-27)",
+      "summary": "On 2026-12-27, Anthropic Pricing changed wording from \"For large businesses operating at scale\" to \"For teams of 20+ with security or compliance needs\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://www.anthropic.com/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-27.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-27.md",
+      "timestamp_a": "2026-12-21T21:25:16+00:00",
+      "timestamp_b": "2026-12-27T06:41:54+00:00",
+      "wayback_a": {
+        "timestamp": "20250916142141",
+        "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+        "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+      },
+      "wayback_b": {
+        "timestamp": "20250916142141",
+        "archive_url": "https://web.archive.org/web/20250916142141id_/https://www.anthropic.com/pricing",
+        "cdx_digest": "WWXF5QRMG6HQXLVFMYKIEE66T7OKGPYI"
+      },
+      "word_count_b": 3637,
+      "change_ratio": 0.0021
+    },
     {
       "slug": "deepseek-api-pricing",
       "name": "DeepSeek API Pricing",
