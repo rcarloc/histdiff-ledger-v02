@@ -4,7 +4,21 @@
   <link href="https://histdiff-ledger.pages.dev/feed.xml" rel="self"/>
   <link href="https://histdiff-ledger.pages.dev/"/>
   <id>https://histdiff-ledger.pages.dev/</id>
-  <updated>2026-12-29T20:36:29+00:00</updated>
+  <updated>2026-12-30T07:27:02+00:00</updated>
+  <entry>
+    <title>Cloudflare R2 Pricing change (2026-12-30)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-30.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-30.html</id>
+    <updated>2026-12-30T07:27:02+00:00</updated>
+    <summary>On 2026-12-30, Cloudflare R2 Pricing changed wording from &quot;Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/3&quot; to &quot;Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-mont&quot;.</summary>
+  </entry>
+  <entry>
+    <title>Neon Pricing change (2026-12-30)</title>
+    <link href="https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-30.html"/>
+    <id>https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-30.html</id>
+    <updated>2026-12-30T07:27:02+00:00</updated>
+    <summary>On 2026-12-30, Neon Pricing added: &quot;Migration Assistance&quot;.</summary>
+  </entry>
   <entry>
     <title>Anthropic Pricing change (2026-12-27)</title>
     <link href="https://histdiff-ledger.pages.dev/changes/anthropic-pricing-2026-12-27.html"/>
@@ -130,19 +144,5 @@
     <id>https://histdiff-ledger.pages.dev/changes/anthropic-release-notes-2026-12-22-53ed61.html</id>
     <updated>2026-12-22T19:47:31+00:00</updated>
     <summary>On 2026-12-22, Anthropic Release Notes added: &quot;December 22, 2026&quot;.</summary>
-  </entry>
-  <entry>
-    <title>Linear Pricing change (2026-12-22)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-22.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/linear-pricing-2026-12-22.html</id>
-    <updated>2026-12-22T19:47:31+00:00</updated>
-    <summary>On 2026-12-22, Linear Pricing updated 4 lines of page text.</summary>
-  </entry>
-  <entry>
-    <title>Cloudflare Workers Limits change (2026-12-22)</title>
-    <link href="https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html"/>
-    <id>https://histdiff-ledger.pages.dev/changes/cloudflare-workers-limits-2026-12-22-2a6b8c.html</id>
-    <updated>2026-12-22T19:47:31+00:00</updated>
-    <summary>On 2026-12-22, Cloudflare Workers Limits changed wording from &quot;Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for &quot; to &quot;Cloudflare does not enforce response body size limits. CDN cache limits apply: 512 MB for &quot;.</summary>
   </entry>
 </feed>

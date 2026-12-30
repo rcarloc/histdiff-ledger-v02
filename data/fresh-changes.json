@@ -1,5 +1,43 @@
 [
   {
+    "slug": "cloudflare-r2-pricing",
+    "name": "Cloudflare R2 Pricing",
+    "category": "Cloud Pricing",
+    "url": "https://developers.cloudflare.com/r2/pricing/",
+    "file": "changes/cloudflare-r2-pricing-2026-12-30.html",
+    "summary": "On 2026-12-30, Cloudflare R2 Pricing changed wording from \"Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/3\" to \"Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-mont\".",
+    "timestamp_a": "2026-12-16T06:18:55+00:00",
+    "timestamp_b": "2026-12-30T07:27:02+00:00",
+    "sha256_a": "94edba063527b146eee5fb25e4f03221cb5d7a32c827971dc6a469c29cfadd03",
+    "sha256_b": "d45e95d231ee48504b75a27a79b2ead8dbfb305d378795bae39d28bb4d645271",
+    "wayback_a": null,
+    "wayback_b": null,
+    "word_count_b": 1802,
+    "change_ratio": 0.0667,
+    "unified_diff": "--- a\n+++ b\n@@ -43,5 +43,5 @@\n - Storing 1 GB constantly for 30 days will be charged as 1 GB-month.\n - Storing 3 GB constantly for 30 days will be charged as 3 GB-month.\n-- Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/30 month + 3 GB * 25/30 month = 2.66 GB-month\n+- Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-month ( (1 GB × 5 + 3 GB × 25) / 30 ). Cloudflare rounds this up to 3 GB-month before applying included usage and rates.\n For objects stored in Infrequent Access storage, you will be charged for the object for the minimum storage duration even if the object was deleted or moved before the duration specified.\n ### Class A operations\n@@ -86,11 +86,11 @@\n TOTAL | $18.32\n ### Infrequent access example\n-If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read 1,000 times, the estimated cost for the month would be:\n+If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read in full directly from R2 1,000 times, the estimated cost for the month would be:\n Usage | Free Tier | Billable Quantity | Price\n Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | NA | 1,000 GB-months | $10.00\n Class A Operations | (1,000 objects) * (1 write per object) = 1,000 writes | NA | 1,000 | $9.00\n Class B Operations | (1,000 objects) * (1,000 reads per object) = 1 million reads | NA | 1 million | $0.90\n-Data retrieval (processing) | (1,000 objects) * (1 GB per object) = 1,000 GB | NA | 1,000 GB | $10.00\n-TOTAL | $29.90\n+Data retrieval (processing) | (1,000 objects) * (1,000 reads per object) * (1 GB per read) = 1,000,000 GB | NA | 1,000,000 GB | $10,000.00\n+TOTAL | $10,019.90\n Note that the minimal storage duration for infrequent access storage is 30 days, which means the billable quantity is 1,000 GB-months, rather than 167 GB-months.\n ### Asset hosting"
+  },
+  {
+    "slug": "neon-pricing",
+    "name": "Neon Pricing",
+    "category": "Dev Pricing",
+    "url": "https://neon.tech/pricing",
+    "file": "changes/neon-pricing-2026-12-30.html",
+    "summary": "On 2026-12-30, Neon Pricing added: \"Migration Assistance\".",
+    "timestamp_a": "2026-12-23T19:26:44+00:00",
+    "timestamp_b": "2026-12-30T07:27:02+00:00",
+    "sha256_a": "6d4189ef51f9e78907742ffcf0111f295a9b309c23146b53479333da0a79f85d",
+    "sha256_b": "a82a611e646f63cd7a6fa17d3accf3496af6adce15447c375b4a7b4316e5ec8a",
+    "wayback_a": null,
+    "wayback_b": {
+      "timestamp": "20250518053555",
+      "archive_url": "https://web.archive.org/web/20250518053555id_/https://neon.tech/pricing",
+      "cdx_digest": "KPOBMH2NTCBVECYLHW2PIHI6RBJ6VTNX"
+    },
+    "word_count_b": 6643,
+    "change_ratio": 0.012,
+    "unified_diff": "--- a\n+++ b\n@@ -104,4 +104,8 @@\n Sponsorship for the open source you maintain.\n Learn more about Open source projects\n+Migration Assistance\n+### Large production databases\n+A migration plan and help with the cutover.\n+Learn more about Large production databases\n ## What a full backend costs on Neon\n Neon charges for usage, with no monthly minimum or per-project fee. These five estimates cover Postgres, Auth, Object Storage, Functions, and egress.\n@@ -736,4 +740,9 @@\n - Agent platforms: platforms that provision databases for their users can apply to the Agent Plan , with sponsored free-tier infrastructure and up to $25,000 in paid-tier credits.\n - Open source: the Open Source Program offers monthly sponsorships for maintainers.\n+- Migrations: teams moving a production database to Neon can request migration assistance . Qualifying migrations can get credits toward migration costs.\n+-\n+### Can Neon help me migrate a large production database?\n+Yes. Request migration assistance with your current database and its size, and Neon sends a migration plan for that source. For larger migrations, the Neon team helps you plan the cutover and can offer credits toward the cost of running both databases while you move.\n+Most production migrations use logical replication , which keeps the source serving traffic until you switch over. Storage on paid plans grows with your data at $0.35 per GB-month, with no volume to provision.\n ASK AI\n ## Still have questions? Ask our AI."
+  },
+  {
     "slug": "anthropic-pricing",
     "name": "Anthropic Pricing",
     "category": "AI Pricing",

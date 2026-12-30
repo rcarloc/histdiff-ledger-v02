@@ -4,6 +4,67 @@
 
 ## Fresh detected changes
 
+### Cloudflare R2 Pricing change (2026-12-30) (2026-12-16 to 2026-12-30)
+- URL: https://developers.cloudflare.com/r2/pricing/
+- Receipt: changes/cloudflare-r2-pricing-2026-12-30.html (Markdown: changes/cloudflare-r2-pricing-2026-12-30.md)
+- Summary: On 2026-12-30, Cloudflare R2 Pricing changed wording from "Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/3" to "Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-mont".
+
+```diff
+--- a
++++ b
+@@ -43,5 +43,5 @@
+ - Storing 1 GB constantly for 30 days will be charged as 1 GB-month.
+ - Storing 3 GB constantly for 30 days will be charged as 3 GB-month.
+-- Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/30 month + 3 GB * 25/30 month = 2.66 GB-month
++- Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-month ( (1 GB × 5 + 3 GB × 25) / 30 ). Cloudflare rounds this up to 3 GB-month before applying included usage and rates.
+ For objects stored in Infrequent Access storage, you will be charged for the object for the minimum storage duration even if the object was deleted or moved before the duration specified.
+ ### Class A operations
+@@ -86,11 +86,11 @@
+ TOTAL | $18.32
+ ### Infrequent access example
+-If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read 1,000 times, the estimated cost for the month would be:
++If a user writes 1,000 objects in R2 Infrequent Access storage with an average size of 1 GB, stores them for 5 days, and then deletes them (delete operations are free), and during those 5 days each object is read in full directly from R2 1,000 times, the estimated cost for the month would be:
+ Usage | Free Tier | Billable Quantity | Price
+ Storage | (1,000 objects) * (1 GB per object) = 1,000 GB-months | NA | 1,000 GB-months | $10.00
+ Class A Operations | (1,000 objects) * (1 write per object) = 1,000 writes | NA | 1,000 | $9.00
+ Class B Operations | (1,000 objects) * (1,000 reads per object) = 1 million reads | NA | 1 million | $0.90
+-Data retrieval (processing) | (1,000 objects) * (1 GB per object) = 1,000 GB | NA | 1,000 GB | $10.00
+-TOTAL | $29.90
++Data retrieval (processing) | (1,000 objects) * (1,000 reads per object) * (1 GB per read) = 1,000,000 GB | NA | 1,000,000 GB | $10,000.00
++TOTAL | $10,019.90
+ Note that the minimal storage duration for infrequent access storage is 30 days, which means the billable quantity is 1,000 GB-months, rather than 167 GB-months.
+ ### Asset hosting
+```
+
+### Neon Pricing change (2026-12-30) (2026-12-23 to 2026-12-30)
+- URL: https://neon.tech/pricing
+- Receipt: changes/neon-pricing-2026-12-30.html (Markdown: changes/neon-pricing-2026-12-30.md)
+- Summary: On 2026-12-30, Neon Pricing added: "Migration Assistance".
+
+```diff
+--- a
++++ b
+@@ -104,4 +104,8 @@
+ Sponsorship for the open source you maintain.
+ Learn more about Open source projects
++Migration Assistance
++### Large production databases
++A migration plan and help with the cutover.
++Learn more about Large production databases
+ ## What a full backend costs on Neon
+ Neon charges for usage, with no monthly minimum or per-project fee. These five estimates cover Postgres, Auth, Object Storage, Functions, and egress.
+@@ -736,4 +740,9 @@
+ - Agent platforms: platforms that provision databases for their users can apply to the Agent Plan , with sponsored free-tier infrastructure and up to $25,000 in paid-tier credits.
+ - Open source: the Open Source Program offers monthly sponsorships for maintainers.
++- Migrations: teams moving a production database to Neon can request migration assistance . Qualifying migrations can get credits toward migration costs.
++-
++### Can Neon help me migrate a large production database?
++Yes. Request migration assistance with your current database and its size, and Neon sends a migration plan for that source. For larger migrations, the Neon team helps you plan the cutover and can offer credits toward the cost of running both databases while you move.
++Most production migrations use logical replication , which keeps the source serving traffic until you switch over. Storage on paid plans grows with your data at $0.35 per GB-month, with no volume to provision.
+ ASK AI
+ ## Still have questions? Ask our AI.
+```
+
 ### Anthropic Pricing change (2026-12-27) (2026-12-21 to 2026-12-27)
 - URL: https://www.anthropic.com/pricing
 - Receipt: changes/anthropic-pricing-2026-12-27.html (Markdown: changes/anthropic-pricing-2026-12-27.md)
@@ -351,54 +412,6 @@
 +Token Pass bills DeepSeek off-peak during peak hours , worth $50 if all spent off-peak or $100 if all spent on-peak ($100/$200 on Plus).
  Learn about Fluid Compute
  ### No idle, no waste
-```
-
-### Anthropic Release Notes change (2026-12-23) (2026-12-22 to 2026-12-23)
-- URL: https://docs.anthropic.com/en/release-notes/overview
-- Receipt: changes/anthropic-release-notes-2026-12-23.html (Markdown: changes/anthropic-release-notes-2026-12-23.md)
-- Summary: On 2026-12-23, Anthropic Release Notes changed wording from "On models later than Claude 5.5, a response with structured outputs or strict tool calls c" to "Claude Enterprise cost and usage reports can now have null in model , product , and contex".
-
-```diff
---- a
-+++ b
-@@ -7,4 +7,6 @@
- For updates to Claude Code, see the complete CHANGELOG.md in the claude-code repository.
- ### December 22, 2026
-+- Claude Enterprise cost and usage reports can now have null in model , product , and context_window . This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API . Update your integration to accept these values. See Working with the API .
-+- These reports now show some costs during the month instead of after it closes. They aren't new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.
- - The Claude Tag API can now manage a Claude Tag Bundle's service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle's credentials and Manage a Claude Tag Bundle's domains .
- - We've launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens , at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages .
-@@ -16,5 +18,5 @@
- - On Claude Sonnet 5.6, thinking is always on and the default effort is medium . If you rely on Claude Sonnet 5.5's high default, test several levels and set one explicitly.
- - Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation's system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends , so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist .
--- On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed . It means that the output never matched your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Structured outputs on later models .
-+- In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed . It means that the output didn't match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords .
- - Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn't available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API .
- - On Claude Models on Google Cloud (Anthropic managed) , we've launched fast mode for Claude Opus 5.6. To get faster output at premium pricing , set speed: "fast" .
-```
-
-### Linear Pricing change (2026-12-23) (2026-12-22 to 2026-12-23)
-- URL: https://linear.app/pricing
-- Receipt: changes/linear-pricing-2026-12-23.html (Markdown: changes/linear-pricing-2026-12-23.md)
-- Summary: On 2026-12-23, Linear Pricing changed wording from "Review agent" to "Workbench Beta".
-
-```diff
---- a
-+++ b
-@@ -151,5 +151,5 @@
- Included
- Code
--Workbench
-+Workbench Beta
- Included
- Included
-@@ -182,5 +182,5 @@
- Included
- Included
--Review agent
-+Review agent Beta
- Usage-based
- Usage-based
 ```
 
 

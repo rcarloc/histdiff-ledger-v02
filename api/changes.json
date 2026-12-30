@@ -1,7 +1,47 @@
 {
-  "generated_utc": "2026-12-29T20:36:29+00:00",
-  "count": 167,
+  "generated_utc": "2026-12-30T07:27:02+00:00",
+  "count": 169,
   "changes": [
+    {
+      "slug": "cloudflare-r2-pricing",
+      "name": "Cloudflare R2 Pricing",
+      "category": "Cloud Pricing",
+      "headline": "Cloudflare R2 Pricing change (2026-12-30)",
+      "summary": "On 2026-12-30, Cloudflare R2 Pricing changed wording from \"Storing 1 GB for 5 days, then 3 GB for the remaining 25 days will be charged as 1 GB * 5/3\" to \"Storing 1 GB for 5 days and 3 GB for the remaining 25 days uses approximately 2.67 GB-mont\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://developers.cloudflare.com/r2/pricing/",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-30.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/cloudflare-r2-pricing-2026-12-30.md",
+      "timestamp_a": "2026-12-16T06:18:55+00:00",
+      "timestamp_b": "2026-12-30T07:27:02+00:00",
+      "wayback_a": null,
+      "wayback_b": null,
+      "word_count_b": 1802,
+      "change_ratio": 0.0667
+    },
+    {
+      "slug": "neon-pricing",
+      "name": "Neon Pricing",
+      "category": "Dev Pricing",
+      "headline": "Neon Pricing change (2026-12-30)",
+      "summary": "On 2026-12-30, Neon Pricing added: \"Migration Assistance\".",
+      "bullets": [],
+      "context": "",
+      "url": "https://neon.tech/pricing",
+      "html_url": "https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-30.html",
+      "md_url": "https://histdiff-ledger.pages.dev/changes/neon-pricing-2026-12-30.md",
+      "timestamp_a": "2026-12-23T19:26:44+00:00",
+      "timestamp_b": "2026-12-30T07:27:02+00:00",
+      "wayback_a": null,
+      "wayback_b": {
+        "timestamp": "20250518053555",
+        "archive_url": "https://web.archive.org/web/20250518053555id_/https://neon.tech/pricing",
+        "cdx_digest": "KPOBMH2NTCBVECYLHW2PIHI6RBJ6VTNX"
+      },
+      "word_count_b": 6643,
+      "change_ratio": 0.012
+    },
     {
       "slug": "anthropic-pricing",
       "name": "Anthropic Pricing",
